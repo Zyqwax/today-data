@@ -1,0 +1,14 @@
+{
+  "name": "today-data",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build-index": "node scripts/build-index.mjs",
+    "check": "node scripts/validate.mjs && node scripts/build-index.mjs"
+  },
+  "dependencies": {
+    "zod": "^3.24.2"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-15",
+  "status": "draft",
+  "generatedBy": "agent-research-v1",
+  "onThisDay": {
+    "events": [
+      {
+        "year": 1791,
+        "text": {
+          "tr-TR": "Virginia'nın onayıyla Amerika Birleşik Devletleri Anayasası'nın ilk on ek maddesinden oluşan Haklar Bildirgesi (Bill of Rights) yürürlüğe girdi.",
+          "en-US": "The United States Bill of Rights—the first ten amendments to the U.S. Constitution—took effect after ratification by Virginia.",
+          "en-GB": "The United States Bill of Rights, comprising the first ten amendments to the US Constitution, came into force following Virginia's ratification."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/United_States_Bill_of_Rights"
+      },
+      {
+        "year": 1965,
+        "text": {
+          "tr-TR": "NASA'nın Gemini 6A ve Gemini 7 uzay araçları, yörüngede birbirine yaklaşık 30 santimetre kadar yaklaşarak tarihteki ilk insanlı uzay buluşmasını (randevu) gerçekleştirdi.",
+          "en-US": "NASA's Gemini 6A and Gemini 7 spacecraft performed the first crewed orbital rendezvous, flying within about one foot (30 cm) of each other.",
+          "en-GB": "NASA's Gemini 6A and Gemini 7 spacecraft achieved the first crewed rendezvous in space, manoeuvring within roughly 30 cm of each other."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Gemini_6A"
+      },
+      {
+        "year": 1970,
+        "text": {
+          "tr-TR": "Sovyet uzay aracı Venera 7, Venüs yüzeyine yumuşak iniş yaparak başka bir gezegenden Dünya'ya veri ileten ilk uzay aracı oldu.",
+          "en-US": "The Soviet spacecraft Venera 7 made the first successful soft landing on another planet and transmitted data back to Earth from Venus.",
+          "en-GB": "The Soviet probe Venera 7 achieved the first soft landing on another planet, transmitting telemetry back to Earth from the surface of Venus."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Venera_7"
+      }
+    ],
+    "births": [
+      {
+        "year": 1832,
+        "name": "Gustave Eiffel",
+        "note": {
+          "tr-TR": "Eyfel Kulesi'nin ve Özgürlük Heykeli'nin iç iskeletinin tasarımına imza atan Fransız inşaat mühendisi ve mimar.",
+          "en-US": "French civil engineer and architect best known for the Eiffel Tower and the internal iron framework of the Statue of Liberty.",
+          "en-GB": "French civil engineer and architect celebrated for the Eiffel Tower and the structural ironwork of the Statue of Liberty."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Gustave_Eiffel"
+      },
+      {
+        "year": 1907,
+        "name": "Oscar Niemeyer",
+        "note": {
+          "tr-TR": "Brezilya'nın başkenti Brasília'daki pek çok kamu yapısını tasarlayan modern mimarlık öncüsü Brezilyalı mimar.",
+          "en-US": "Pioneering Brazilian modernist architect famous for designing key civic buildings in Brasília and contributing to the UN headquarters.",
+          "en-GB": "Influential Brazilian modernist architect renowned for the civic landmarks of Brasília and his work on the United Nations headquarters."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Oscar_Niemeyer"
+      }
+    ],
+    "deaths": [
+      {
+        "year": 1675,
+        "name": "Johannes Vermeer",
+        "note": {
+          "tr-TR": "İnci Küpeli Kız gibi eserleriyle tanınan Hollandalı Barok dönem ressamı.",
+          "en-US": "Dutch Baroque painter celebrated for domestic interior scenes such as Girl with a Pearl Earring.",
+          "en-GB": "Dutch Baroque painter admired for luminous interior scenes including Girl with a Pearl Earring."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Johannes_Vermeer"
+      },
+      {
+        "year": 1966,
+        "name": "Walt Disney",
+        "note": {
+          "tr-TR": "Amerikalı animatör, film yapımcısı ve The Walt Disney Company'nin kurucu ortağı.",
+          "en-US": "American animator, film producer, and co-founder of The Walt Disney Company.",
+          "en-GB": "American animator, film producer, and co-founder of The Walt Disney Company."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Walt_Disney"
+      }
+    ]
+  },
+  "scienceFact": {
+    "category": "Planetary Science",
+    "sourceName": "Wikipedia · Venera 7",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Venera_7",
+    "text": {
+      "tr-TR": {
+        "title": "Başka bir gezegenden veri ileten ilk iniş: Venera 7",
+        "summary": "15 Aralık 1970'te Sovyet uzay aracı Venera 7, Venüs atmosferinden geçerek yüzeye ulaştı ve başka bir gezegene yumuşak iniş yapan ilk araç oldu. Paraşütü iniş sırasında kısmen yırtılıp sert bir düşüş yaşamasına rağmen, 180 bar basınca ve 580 °C sıcaklığa dayanacak şekilde üretilen kapsül, yüzeyden 23 dakika boyunca zayıf da olsa radyo sinyali göndermeyi sürdürdü.",
+        "whyItMatters": "Kayıtlardan çıkarılan veriler Venüs yüzeyinin yaklaşık 475 °C sıcaklıkta ve Dünya'nın yaklaşık 90 katı atmosfer basıncında olduğunu doğrulayarak gezegende sıvı su veya insan yaşamı olamayacağını kesinleştirdi."
+      },
+      "en-US": {
+        "title": "Venera 7: First soft landing and data transmission from another planet",
+        "summary": "On December 15, 1970, the Soviet Venera 7 probe became the first spacecraft to soft-land on another planet and transmit data back to Earth. Although its parachute partially failed and it landed hard, the pressure vessel—engineered for up to 180 bar and 580 °C—survived to broadcast weak telemetry from the Venusian surface for 23 minutes.",
+        "whyItMatters": "Analysis of the recorded signals confirmed surface temperatures near 475 °C (887 °F) and pressures roughly 90 times Earth's, proving that liquid water could not exist on the surface of Venus."
+      },
+      "en-GB": {
+        "title": "Venera 7 made the first soft landing and transmission from another planet",
+        "summary": "On 15 December 1970, the Soviet Venera 7 lander became the first spacecraft to soft-land on another planet and return telemetry to Earth. Despite a partial parachute failure during descent, its reinforced hull—built to endure 180 bar and 580 °C—continued transmitting faint signals from the surface of Venus for 23 minutes.",
+        "whyItMatters": "Decoded measurements revealed surface temperatures around 475 °C and atmospheric pressure roughly 90 times that of Earth, settling long-standing questions about Venus's extreme environment."
+      }
+    }
+  },
+  "geography": {
+    "countryCode": "AR",
+    "coordinates": {
+      "lat": -50.5,
+      "lng": -73.1333
+    },
+    "sourceUrl": "https://en.wikipedia.org/wiki/Perito_Moreno_Glacier",
+    "text": {
+      "tr-TR": {
+        "place": "Perito Moreno Buzulu",
+        "region": "Santa Cruz, Arjantin · Patagonya",
+        "summary": "Arjantin'in güneybatısındaki Los Glaciares Ulusal Parkı'nda yer alan Perito Moreno Buzulu, Güney Patagonya Buzul Alanı'ndan beslenir ve yaklaşık 250 km² alana ve 30 km uzunluğa sahiptir. Uç noktasında 5 km genişliğe ve 170 m buz derinliğine ulaşır.",
+        "funFact": "Buzul dönem dönem Argentino Gölü'nün dar kanalını tıkayarak doğal bir buz barajı oluşturur; arkasında yükselen suyun basıncı buzda tünel açtığında dev buz köprüsü gürültüyle çöker."
+      },
+      "en-US": {
+        "place": "Perito Moreno Glacier",
+        "region": "Santa Cruz Province, Argentina · Patagonia",
+        "summary": "Located in Los Glaciares National Park in southwestern Argentina, the Perito Moreno Glacier is fed by the Southern Patagonian Ice Field and covers about 250 km² (97 sq mi). Stretching 30 km (19 mi) in length, it reaches 5 km (3 mi) wide at its terminus with an ice depth of 170 m (560 ft).",
+        "funFact": "Periodically, the advancing glacier dams an arm of Lake Argentino until trapped water carves a subglacial tunnel and causes a dramatic collapse of the ice bridge."
+      },
+      "en-GB": {
+        "place": "Perito Moreno Glacier",
+        "region": "Santa Cruz Province, Argentina · Patagonia",
+        "summary": "Situated in Los Glaciares National Park in south-western Argentina, the Perito Moreno Glacier descends from the Southern Patagonian Ice Field across roughly 250 km². Measuring 30 km long, its face spans 5 km in width with an ice thickness of 170 m.",
+        "funFact": "Every few years, the glacier advances across a narrow channel of Lake Argentino to form a natural ice dam, which eventually ruptures in a spectacular collapse as trapped water tunnels underneath."
+      }
+    }
+  }
+}

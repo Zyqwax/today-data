@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-18",
+  "status": "draft",
+  "generatedBy": "agent-research-v1",
+  "onThisDay": {
+    "events": [
+      {
+        "year": 1865,
+        "text": {
+          "tr-TR": "ABD Dışişleri Bakanı William H. Seward, köleliği kaldıran 13. Anayasa Değişikliği'nin onaylandığını ve yürürlüğe girdiğini resmen ilan etti.",
+          "en-US": "U.S. Secretary of State William H. Seward issued a formal proclamation certifying that the Thirteenth Amendment, abolishing slavery, had been ratified and adopted into the Constitution.",
+          "en-GB": "US Secretary of State William H. Seward issued a formal proclamation certifying that the Thirteenth Amendment, abolishing slavery, had been ratified and incorporated into the US Constitution."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Thirteenth_Amendment_to_the_United_States_Constitution"
+      },
+      {
+        "year": 1958,
+        "text": {
+          "tr-TR": "Dünyanın ilk amaca yönelik iletişim uydusu olan Project SCORE, Atlas-B roketiyle fırlatıldı ve ertesi gün uzaydan ilk kez insan sesi yayını yaptı.",
+          "en-US": "Project SCORE, the world's first purpose-built communications satellite, launched aboard an Atlas-B rocket and soon broadcast the first human voice from space.",
+          "en-GB": "Project SCORE, the world's first purpose-built communications satellite, was launched aboard an Atlas-B rocket and subsequently broadcast the first human voice from space."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Project_SCORE"
+      },
+      {
+        "year": 1969,
+        "text": {
+          "tr-TR": "Birleşik Krallık Lordlar Kamarası, cinayet suçunda ölüm cezasını kalıcı olarak kaldıran yasayı onayladı.",
+          "en-US": "The British House of Lords voted to make the Murder (Abolition of Death Penalty) Act 1965 permanent, ending capital punishment for murder in Great Britain.",
+          "en-GB": "The House of Lords voted to make the Murder (Abolition of Death Penalty) Act 1965 permanent, formally abolishing capital punishment for murder in Great Britain."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Murder_(Abolition_of_Death_Penalty)_Act_1965"
+      }
+    ],
+    "births": [
+      {
+        "year": 1856,
+        "name": "J. J. Thomson",
+        "note": {
+          "tr-TR": "Elektronu keşfeden Nobel ödüllü Britanyalı fizikçi.",
+          "en-US": "British physicist and Nobel laureate who discovered the electron.",
+          "en-GB": "British physicist and Nobel laureate celebrated for discovering the electron."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/J._J._Thomson"
+      },
+      {
+        "year": 1879,
+        "name": "Paul Klee",
+        "note": {
+          "tr-TR": "Bauhaus okulunda ders vermiş, dışavurumcu ve sürrealist eserleriyle tanınan İsviçre-Alman ressam.",
+          "en-US": "Swiss-German painter and Bauhaus instructor noted for his individual blend of expressionism, cubism, and surrealism.",
+          "en-GB": "Swiss-German artist and Bauhaus teacher known for his distinctive fusion of expressionism, cubism, and surrealism."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Paul_Klee"
+      }
+    ],
+    "deaths": [
+      {
+        "year": 1829,
+        "name": "Jean-Baptiste Lamarck",
+        "note": {
+          "tr-TR": "Biyolojik evrimin doğa yasaları çerçevesinde gerçekleştiğini erken dönemde savunan Fransız doğa bilimci.",
+          "en-US": "French naturalist and biologist who was an early proponent of biological evolution.",
+          "en-GB": "French naturalist and biologist remembered as an early proponent of biological evolution."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Jean-Baptiste_Lamarck"
+      }
+    ]
+  },
+  "scienceFact": {
+    "category": "Physics & Chemistry",
+    "sourceName": "Wikipedia · Properties of water",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Properties_of_water",
+    "text": {
+      "tr-TR": {
+        "title": "Su neden yaklaşık 4 °C'de en yoğun hâline ulaşır ve buz yüzer?",
+        "summary": "Çoğu sıvı soğudukça büzüşüp yoğunlaşırken su 3,98 °C (yaklaşık 4 °C) sıcaklığa kadar yoğunlaşır ve bu noktada en yüksek yoğunluğuna ulaşır. Sıcaklık 0 °C'ye doğru düştükçe hidrojen bağları su moleküllerini daha açık, altıgen bir kristal yapıya zorlar; bu nedenle katı buz sıvı sudan yaklaşık %9 daha az yoğundur ve yüzeyde yüzer.",
+        "whyItMatters": "Kışın 4 °C'deki yoğun su göllerin dibine çökerken buzun üstte yalıtkan bir tabaka oluşturması, göl ve nehirlerin tamamen donmasını önleyerek su altı yaşamının kışı atlatmasını sağlar."
+      },
+      "en-US": {
+        "title": "Why water reaches maximum density near 4 °C and ice floats",
+        "summary": "Unlike most liquids that steadily contract as they cool, liquid water reaches its maximum density at 3.98 °C (about 4 °C). As it cools further toward 0 °C and freezes, hydrogen bonds lock water molecules into an open hexagonal crystal lattice, making solid ice roughly 9% less dense than liquid water so it floats.",
+        "whyItMatters": "In winter, denser 4 °C water sinks to the bottom of lakes while floating ice forms an insulating cap on top, preventing freshwater habitats from freezing solid."
+      },
+      "en-GB": {
+        "title": "Why water is densest near 4 °C and why ice floats",
+        "summary": "Whereas most liquids contract continuously as they cool, liquid water reaches its maximum density at 3.98 °C (around 4 °C). Cooling further towards 0 °C causes hydrogen bonds to arrange molecules into an open hexagonal crystal structure, leaving solid ice roughly 9% less dense than liquid water so it floats.",
+        "whyItMatters": "Because 4 °C water sinks and surface ice acts as an insulating lid, lakes and ponds freeze from the top down, allowing aquatic life to survive beneath."
+      }
+    }
+  },
+  "geography": {
+    "countryCode": "JP",
+    "coordinates": {
+      "lat": 35.0117,
+      "lng": 135.7683
+    },
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kyoto",
+    "text": {
+      "tr-TR": {
+        "place": "Kyoto",
+        "region": "Kansai · Japonya",
+        "summary": "794 yılında Heian-kyō adıyla imparatorluk başkenti ilan edilen Kyoto, bin yılı aşkın süre boyunca Japonya'nın başkenti olmuştur. Geleneksel ahşap mimarisi, bahçeleri ve tarihî dokusuyla ülkenin kültürel kalbi sayılır.",
+        "funFact": "UNESCO tarafından 1994'te Dünya Mirası ilan edilen Antik Kyoto'nun Tarihi Anıtları, şehir ve çevresindeki 13 Budist tapınağı, 3 Şinto tapınağı ve Nijō Kalesi olmak üzere 17 yapıyı kapsar."
+      },
+      "en-US": {
+        "place": "Kyoto",
+        "region": "Kansai · Japan",
+        "summary": "Established as the imperial capital Heian-kyō in 794 AD, Kyoto served as Japan's capital for more than a thousand years. Today it remains celebrated for its preserved wooden architecture, classical gardens, and traditional arts.",
+        "funFact": "Inscribed by UNESCO in 1994, the Historic Monuments of Ancient Kyoto encompass 17 sites across the region: 13 Buddhist temples, 3 Shinto shrines, and Nijō Castle."
+      },
+      "en-GB": {
+        "place": "Kyoto",
+        "region": "Kansai · Japan",
+        "summary": "Founded as the imperial capital Heian-kyō in 794 AD, Kyoto remained Japan's capital for over a millennium. It is renowned for its classical gardens, preserved wooden quarters, and enduring cultural traditions.",
+        "funFact": "Designated a UNESCO World Heritage Site in 1994, the Historic Monuments of Ancient Kyoto comprise 17 properties: 13 Buddhist temples, 3 Shinto shrines, and Nijō Castle."
+      }
+    }
+  }
+}

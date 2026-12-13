@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-17",
+  "locale": "tr-TR",
+  "word": {
+    "term": "imece",
+    "pronunciation": "i-me-ce",
+    "partOfSpeech": "isim",
+    "definition": "Birçok kimsenin toplanıp el birliğiyle bir kişinin veya bir topluluğun işini görmesi ve böylece işlerin sıra ile bitirilmesi; kırsal topluluklarda ortak emek birliği.",
+    "example": "Köydeki hasat zamanı tüm komşuların katıldığı bir imeceyle kısa sürede tamamlandı.",
+    "origin": "Anadolu Türkçesinde toplumsal dayanışma ve ortaklaşa çalışma geleneğini karşılayan köklü bir sözcüktür.",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "idiom": {
+    "expression": "etekleri zil çalmak",
+    "meaning": "Alınan sevinçli bir haber veya durum karşısında çok sevinmek, büyük bir heyecan ve coşkuya kapılmak.",
+    "example": "Üniversiteyi kazandığını öğrendiği an etekleri zil çalarak eve koştu.",
+    "origin": "Büyük sevinçle yerinde duramayıp hareketlenen bir kimsenin giysisinin eteklerinin şıngırdaması benzetmesinden Türkçeye yerleşmiştir.",
+    "equivalentInOtherLang": "jump for joy / be over the moon",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "proverb": {
+    "text": "Komşu komşunun külüne muhtaçtır",
+    "meaning": "Yan yana yaşayan insanlar günlük hayatta en küçük ve önemsiz görünen bir şey için bile birbirlerinin yardımına ihtiyaç duyarlar.",
+    "usage": "Komşuluk ilişkilerinin değerini ve toplumsal dayanışmanın önemini hatırlatmak için kullanılır.",
+    "equivalentInOtherLang": "A good neighbor is a priceless treasure",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "quote": {
+    "text": "Ne atom bombası, ne Londra Konferansı; bir elinde cımbız, bir elinde ayna; umurunda mı dünya!",
+    "author": "Orhan Veli Kanık",
+    "authorNote": "Garip akımının öncüsü Türk şair (1914–1950), 'Cımbızlı Şiir'",
+    "sourceUrl": "https://tr.wikiquote.org/wiki/Orhan_Veli_Kan%C4%B1k"
+  },
+  "etymology": {
+    "word": "masa",
+    "rootLanguage": "İtalyanca / Latince",
+    "chain": [
+      "Latince 'mēnsa' (sofra, masa)",
+      "İtalyanca 'mensa' / Balkan dilleri",
+      "Türkiye Türkçesi 'masa'"
+    ],
+    "explanation": "Latince 'mēnsa' (sofra) kökünden İtalyanca 'mensa' ve Balkan dilleri aracılığıyla 19. yüzyılda Türkçeye geçmiştir; Osmanlı kent yaşamında masada yemek yeme alışkanlığının yaygınlaşmasıyla yerleşmiştir.",
+    "sourceUrl": "https://www.nisanyansozluk.com/kelime/masa"
+  },
+  "quiz": {
+    "question": "17 Aralık 1903'te Wilbur Wright'ın Wright Flyer ile gerçekleştirdiği günün dördüncü ve en uzun uçuşu ne kadar sürdü?",
+    "options": [
+      "12 saniye",
+      "35 saniye",
+      "59 saniye",
+      "2 dakika"
+    ],
+    "correctIndex": 2,
+    "explanation": "İlk uçuş Orville Wright yönetiminde 12 saniye sürerken, Wilbur Wright'ın gerçekleştirdiği dördüncü uçuş 59 saniyede 260 metre (852 fit) mesafe katetti."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Rüzgâra Karşı Uçuş",
+    "prompt": "Küçük bir pervaneli uçak, 360 km'lik bir rotayı karşı rüzgârla 3 saatte uçuyor. Aynı rüzgâr hızıyla dönüşte rüzgârı arkasına alarak aynı 360 km'yi 2 saatte tamamlıyor. Uçağın durgun havadaki hızı kaç km/saattir? (Sadece sayıyı yaz)",
+    "hints": [
+      "Gidiş hızı (uçak - rüzgâr) = 360 / 3 = 120 km/saat; dönüş hızı (uçak + rüzgâr) = 360 / 2 = 180 km/saat.",
+      "İki hızın ortalamasını alarak rüzgâr etkisini eleyebilirsin."
+    ],
+    "answer": "150",
+    "acceptedAnswers": [
+      "150",
+      "150 km/sa",
+      "150 km/h",
+      "150 km/saat"
+    ],
+    "explanation": "Karşı rüzgârla hız 360 / 3 = 120 km/sa, arka rüzgârla hız 360 / 2 = 180 km/sa olur. İki denklemi toplarsak 2 × uçak hızı = 300, yani durgun havadaki hız 150 km/saattir (rüzgâr hızı 30 km/sa)."
+  },
+  "wordGame": {
+    "answer": "KANAT",
+    "hint": "Wright Kardeşler'in 1903'teki uçuşunda kaldırma kuvvetini üreten ana yapı."
+  }
+}

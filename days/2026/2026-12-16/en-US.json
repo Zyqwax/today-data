@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-16",
+  "locale": "en-US",
+  "word": {
+    "term": "meticulous",
+    "pronunciation": "/məˈtɪk.jə.ləs/",
+    "partOfSpeech": "adjective",
+    "definition": "Marked by extreme or excessive care in the consideration or treatment of details.",
+    "example": "The archivist kept meticulous notes on every nineteenth-century letter in the collection.",
+    "origin": "From Latin 'metīculōsus' (fearful), derived from 'metus' (fear); revived in the 19th century via French 'méticuleux' to mean painstakingly careful.",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/meticulous"
+  },
+  "idiom": {
+    "expression": "piece of cake",
+    "meaning": "Something that is very easy to accomplish.",
+    "example": "After practicing the route all week, the driving test felt like a piece of cake.",
+    "origin": "First recorded in 1916 according to Merriam-Webster, playing on the idea that eating a slice of cake requires little effort.",
+    "equivalentInOtherLang": "çocuk oyuncağı",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/piece%20of%20cake"
+  },
+  "proverb": {
+    "text": "Rome wasn't built in a day",
+    "meaning": "Important or large-scale achievements take time, patience, and steady effort rather than happening overnight.",
+    "usage": "Used to encourage persistence when a complex project or skill progresses slowly.",
+    "equivalentInOtherLang": "Sabreden derviş muradına ermiş",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/rome-wasn-t-built-in-a-day"
+  },
+  "quote": {
+    "text": "Nothing great was ever achieved without enthusiasm.",
+    "author": "Ralph Waldo Emerson",
+    "authorNote": "American essayist, lecturer, and poet, from 'Circles' in Essays: First Series (1841)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Ralph_Waldo_Emerson"
+  },
+  "etymology": {
+    "word": "denim",
+    "rootLanguage": "French",
+    "chain": [
+      "French 'serge de Nîmes' (serge fabric from Nîmes)",
+      "English 'denim' (1690s)"
+    ],
+    "explanation": "Shortened from the French phrase 'serge de Nîmes'—a sturdy twilled fabric originally woven in the southern French city of Nîmes—and used by 1850 in American English for coarse cotton workwear cloth.",
+    "sourceUrl": "https://www.etymonline.com/word/denim"
+  },
+  "quiz": {
+    "question": "Which copper-based protein gives octopus blood its blue color and carries oxygen?",
+    "options": [
+      "Hemoglobin",
+      "Hemocyanin",
+      "Myoglobin",
+      "Chlorophyll"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unlike human blood, which relies on iron-based hemoglobin, octopus blood uses copper-containing hemocyanin, which turns blue when oxygenated."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Three Harbor Ships",
+    "prompt": "Three ships carry a total of 342 chests of tea. The second ship holds 18 more chests than the first, and the third holds 24 more chests than the first. How many chests are on the first ship?",
+    "hints": [
+      "Let x be the number of chests on the first ship; the other two hold x + 18 and x + 24.",
+      "Solve 3x + 42 = 342."
+    ],
+    "answer": "100",
+    "acceptedAnswers": ["100", "100 chests"],
+    "explanation": "Setting x + (x + 18) + (x + 24) = 342 gives 3x + 42 = 342, so 3x = 300 and x = 100 chests."
+  },
+  "wordGame": {
+    "answer": "HEART",
+    "hint": "An octopus has three of these organs to circulate its blue blood."
+  }
+}

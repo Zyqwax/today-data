@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-14",
+  "status": "draft",
+  "generatedBy": "agent-research-v1",
+  "onThisDay": {
+    "events": [
+      {
+        "year": 1900,
+        "text": {
+          "tr-TR": "Alman fizikçi Max Planck, Berlin'de Alman Fizik Derneği'ne kara cisim ışıması üzerine çalışmasını sunarak kuantum kuramının temelini attı.",
+          "en-US": "German physicist Max Planck presented his blackbody radiation law to the German Physical Society in Berlin, marking the birth of quantum theory.",
+          "en-GB": "German physicist Max Planck presented his blackbody radiation law to the German Physical Society in Berlin, marking the birth of quantum theory."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Max_Planck"
+      },
+      {
+        "year": 1911,
+        "text": {
+          "tr-TR": "Norveçli kâşif Roald Amundsen ve dört kişilik ekibi, coğrafi Güney Kutbu'na ulaşan ilk insanlar oldu.",
+          "en-US": "Norwegian explorer Roald Amundsen and his four companions became the first humans to reach the geographic South Pole.",
+          "en-GB": "Norwegian explorer Roald Amundsen and his four companions became the first humans to reach the geographic South Pole."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Roald_Amundsen"
+      },
+      {
+        "year": 1972,
+        "text": {
+          "tr-TR": "Apollo 17'nin Ay Modülü Challenger, Ay yüzeyinden havalanarak Apollo programı kapsamındaki son insanlı Ay ayrılışını gerçekleştirdi.",
+          "en-US": "Apollo 17's Lunar Module Challenger lifted off from the lunar surface, marking the final human departure from the Moon during the Apollo program.",
+          "en-GB": "Apollo 17's Lunar Module Challenger lifted off from the lunar surface, marking the final human departure from the Moon in the Apollo programme."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Apollo_17"
+      }
+    ],
+    "births": [
+      {
+        "year": 1546,
+        "name": "Tycho Brahe",
+        "note": {
+          "tr-TR": "Teleskop öncesi dönemin en hassas gökbilimsel gözlemlerini yapan Danimarkalı astronom.",
+          "en-US": "Danish astronomer renowned for his accurate pre-telescope planetary observations.",
+          "en-GB": "Danish astronomer renowned for his accurate pre-telescope planetary observations."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Tycho_Brahe"
+      }
+    ],
+    "deaths": [
+      {
+        "year": 1799,
+        "name": "George Washington",
+        "note": {
+          "tr-TR": "Amerika Birleşik Devletleri'nin ilk başkanı ve kurucu önderi.",
+          "en-US": "American military leader, Founding Father, and first President of the United States.",
+          "en-GB": "American military leader, Founding Father, and first President of the United States."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/George_Washington"
+      }
+    ]
+  },
+  "scienceFact": {
+    "category": "Planetary Science",
+    "sourceName": "Wikipedia · Apollo 17",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apollo_17",
+    "text": {
+      "tr-TR": {
+        "title": "Apollo 17'nin Ay'da bulduğu 'turuncu toprak' aslında volkanik camdı",
+        "summary": "14 Aralık 1972'de Ay'dan ayrılan Apollo 17 görevinde astronot-jeolog Harrison Schmitt, Shorty Krateri'nde dikkat çekici turuncu bir toprak tabakası keşfetti. Sonradan yapılan incelemeler, bu 74220 numaralı örneğin sıradan bir toz değil, yaklaşık 3,6 milyar yıl önce Ay'daki patlayıcı bir volkanik püskürme sırasında hızla soğuyarak oluşan mikroskobik volkanik cam kürecikleri olduğunu ortaya koydu.",
+        "whyItMatters": "Bu cam kürecikler, Ay'ın iç yapısındaki uçucu gazlar ve erken dönem volkanik etkinlikleri hakkında doğrudan kimyasal kanıtlar sunar."
+      },
+      "en-US": {
+        "title": "Apollo 17's 'orange soil' on the Moon was actually ancient volcanic glass",
+        "summary": "During Apollo 17—whose Lunar Module Challenger lifted off the Moon on December 14, 1972—astronaut-geologist Harrison Schmitt spotted bright orange soil at Shorty Crater. Analysis of sample 74220 showed it was not weathered dirt, but microscopic beads of volcanic glass formed roughly 3.6 billion years ago during an explosive lunar lava fountain.",
+        "whyItMatters": "Preserved as tiny quenched droplets, these glass beads give planetary scientists direct clues about the Moon's early volcanic history and interior volatiles."
+      },
+      "en-GB": {
+        "title": "Apollo 17's 'orange soil' on the Moon was actually ancient volcanic glass",
+        "summary": "During Apollo 17—whose Lunar Module Challenger lifted off the Moon on 14 December 1972—astronaut-geologist Harrison Schmitt discovered bright orange soil at Shorty Crater. Laboratory analysis of sample 74220 revealed microscopic beads of volcanic glass formed roughly 3.6 billion years ago in an explosive lunar lava fountain.",
+        "whyItMatters": "Preserved as rapidly cooled droplets, these glass beads give planetary scientists direct evidence of the Moon's early volcanic activity and interior volatiles."
+      }
+    }
+  },
+  "geography": {
+    "countryCode": "TR",
+    "coordinates": {
+      "lat": 37.9239,
+      "lng": 29.1233
+    },
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pamukkale",
+    "text": {
+      "tr-TR": {
+        "place": "Pamukkale",
+        "region": "Denizli · Türkiye",
+        "summary": "Denizli'deki Pamukkale, kalsiyum açısından zengin sıcak su kaynaklarının yamaç boyunca bıraktığı beyaz traverten teraslarıyla tanınır. Su yüzeye çıkıp karbondioksitini kaybettikçe kalsiyum karbonat çökelerek basamaklı havuzlar oluşturur.",
+        "funFact": "Hemen üzerindeki antik Hierapolis kentiyle birlikte Pamukkale, hem doğal hem kültürel miras olarak 1988'de UNESCO Dünya Mirası Listesi'ne alındı."
+      },
+      "en-US": {
+        "place": "Pamukkale",
+        "region": "Denizli · Turkey",
+        "summary": "Located in southwestern Turkey, Pamukkale ('cotton castle') is famed for its gleaming white travertine terraces formed by mineral-rich hot springs. As calcium-laden thermal water flows down the slope and releases carbon dioxide, calcium carbonate precipitates into stepped pools.",
+        "funFact": "Together with the adjoining Greco-Roman spa city of Hierapolis, Pamukkale was inscribed as a mixed UNESCO World Heritage Site in 1988."
+      },
+      "en-GB": {
+        "place": "Pamukkale",
+        "region": "Denizli · Turkey",
+        "summary": "Located in south-western Turkey, Pamukkale ('cotton castle') is renowned for its gleaming white travertine terraces deposited by mineral-rich thermal springs. As calcium-rich water flows down the slope and loses carbon dioxide, calcium carbonate precipitates into stepped pools.",
+        "funFact": "Together with the adjacent ancient city of Hierapolis, Pamukkale was inscribed as a mixed UNESCO World Heritage Site in 1988."
+      }
+    }
+  }
+}

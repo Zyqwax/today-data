@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-14",
+  "locale": "tr-TR",
+  "word": {
+    "term": "vefa",
+    "pronunciation": "ve-fa",
+    "partOfSpeech": "isim",
+    "definition": "Sevgiyi sürdürme, sevgi bağlılığı; dostlukta sebat etme ve sözünde durma.",
+    "example": "Yıllar geçse de eski dostlarına karşı gösterdiği vefa hiç eksilmedi.",
+    "origin": "Arapça 'wafāˀ' (sözünü tutma, bağlılıkta süreklilik) sözcüğünden Türkçeye geçmiştir; Kutadgu Bilig'den beri yazılı metinlerde görülür.",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "idiom": {
+    "expression": "göz kulak olmak",
+    "meaning": "Gözetmek, korumak, kollamak, bakmak.",
+    "example": "Ben kısa bir iş için dışarı çıkıyorum, çantalara biraz göz kulak olur musun?",
+    "origin": "Hem görerek hem işiterek çevreyi dikkatle izleme eyleminden doğmuş, emanet edilen kişi veya eşyayı koruma anlamına yerleşmiştir.",
+    "equivalentInOtherLang": "keep an eye on",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "proverb": {
+    "text": "Bir elin nesi var, iki elin sesi var",
+    "meaning": "Tek başına insanın gücü sınırlıdır; büyük veya zor işlerin üstesinden ancak yardımlaşma ve iş birliğiyle gelinebilir.",
+    "usage": "Dayanışma, ekip çalışması ve ortak çabanın değerini vurgulamak için kullanılır.",
+    "equivalentInOtherLang": "Many hands make light work",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "quote": {
+    "text": "Sen yanmasan, ben yanmasan, biz yanmasak nasıl çıkar karanlıklar aydınlığa?",
+    "author": "Nazım Hikmet",
+    "authorNote": "Türk şair ve oyun yazarı (1902–1963), 'Kerem Gibi' şiirinden",
+    "sourceUrl": "https://tr.wikiquote.org/wiki/N%C3%A2z%C4%B1m_Hikmet"
+  },
+  "etymology": {
+    "word": "kahve",
+    "rootLanguage": "Arapça",
+    "chain": [
+      "Arapça 'ḳahwa(t)'",
+      "Osmanlı Türkçesi 'kahve'",
+      "Türkiye Türkçesi 'kahve'"
+    ],
+    "explanation": "Türkçeye Arapçadan geçen sözcüğün Arapça kökeni tartışmalıdır; 15. yüzyılda Yemen'de kaydedilmiş, 16. yüzyılda İstanbul'a ve ardından Avrupa dillerine yayılmıştır.",
+    "sourceUrl": "https://www.nisanyansozluk.com/kelime/kahve"
+  },
+  "quiz": {
+    "question": "14 Aralık 1900'de Alman Fizik Derneği'ne sunduğu çalışmayla kuantum kuramının temelini atan ve adını taşıyan evrensel sabiti (h) tanımlayan fizikçi kimdir?",
+    "options": [
+      "Albert Einstein",
+      "Max Planck",
+      "Niels Bohr",
+      "Werner Heisenberg"
+    ],
+    "correctIndex": 1,
+    "explanation": "Max Planck, 14 Aralık 1900'de kara cisim ışıması üzerine yaptığı sunumda enerjinin kesikli paketler hâlinde taşındığını öne sürerek Planck sabitini (h) tanıttı."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Pamukkale Teras Akışı",
+    "prompt": "Pamukkale travertenlerinde bir termal kaynak dakikada 15 litre su akıtıyor. Bu suyun %40'ı üst havuzda toplanıyor, kalan kısmı alt teraslara akıyor. 20 dakika boyunca alt teraslara toplam kaç litre su akar?",
+    "hints": [
+      "Önce 20 dakikada kaynaktan çıkan toplam su miktarını hesapla.",
+      "Suyun %40'ı üst havuzda kaldığına göre %60'ı alt teraslara akar."
+    ],
+    "answer": "180",
+    "acceptedAnswers": ["180", "180 litre", "180 L", "180 lt"],
+    "explanation": "20 dakikada toplam 15 × 20 = 300 litre su akar. Bunun %60'ı alt teraslara ulaştığı için 300 × 0,60 = 180 litre olur."
+  },
+  "wordGame": {
+    "answer": "KUTUP",
+    "hint": "Roald Amundsen'in 14 Aralık 1911'de ilk kez ulaştığı dünyanın en güney noktası."
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-18",
+  "locale": "tr-TR",
+  "word": {
+    "term": "sükûnet",
+    "pronunciation": "sü-kû-net",
+    "partOfSpeech": "isim",
+    "definition": "Sakinlik, durgunluk, dinginlik; huzur ve rahat olma durumu.",
+    "example": "Sabahın erken saatlerinde tapınak bahçesine derin bir sükûnet hâkimdi.",
+    "origin": "Arapça 'durmak, sakinleşmek' anlamındaki s-k-n kökünden türeyen 'sukûn' sözcüğünden Türkçeye geçmiştir.",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "idiom": {
+    "expression": "pire için yorgan yakmak",
+    "meaning": "Önemsiz bir durum veya küçük bir sorun karşısında öfkelenerek kendisinden çok daha büyük bir zarara yol açacak orantısız bir tepki vermek.",
+    "example": "Küçük bir tartışma yüzünden yıllardır süren ortaklığı bozmak pire için yorgan yakmaktan farksızdır.",
+    "origin": "Küçük ve önemsiz bir rahatsızlıktan kurtulmak uğruna eldeki çok daha değerli bir şeyi feda etme benzetmesine dayanır.",
+    "equivalentInOtherLang": "burn down the house to roast a pig / cut off one's nose to spite one's face",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "proverb": {
+    "text": "Sütten ağzı yanan yoğurdu üfleyerek yer",
+    "meaning": "Bir olaydan zarar gören veya kötü bir tecrübe yaşayan kimse, benzer bir durumla karşılaştığında aşırı derecede tedbirli ve temkinli davranır.",
+    "usage": "Geçmişteki bir hata ya da hayal kırıklığı yüzünden yeni bir adımda fazlasıyla ihtiyatlı davranan birini anlatmak için kullanılır.",
+    "equivalentInOtherLang": "Once bitten, twice shy",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "quote": {
+    "text": "Korku, en beşeri duygudur. Benim iktidarlara başkaldırışımı görenlerden kimi beni korkusuz insan sandılar. Oysa ben korkarım. Ne var ki, bende, başkalarına yararlı olacaksa, doğru bildiğimi, inandığımı söylemek, açıklamak duygusu, korku duygusuna her zaman üstün gelmiştir. Korkarım, yine söylerim.",
+    "author": "Aziz Nesin",
+    "authorNote": "Türk mizah yazarı, şair ve düşünür (1915–1995)",
+    "sourceUrl": "https://tr.wikiquote.org/wiki/Aziz_Nesin"
+  },
+  "etymology": {
+    "word": "bayram",
+    "rootLanguage": "Eski Türkçe / Orta Farsça",
+    "chain": [
+      "Orta Farsça 'paḏrām' / Soğdca 'patrām' (neşe, huzur)",
+      "Eski Türkçe 'badrām' / 'bayram' (neşe, kutlama günü)",
+      "Türkiye Türkçesi 'bayram'"
+    ],
+    "explanation": "Nişanyan Sözlük'e göre Eski Türkçe 'bayram' (festival, kutlama günü) sözcüğü, Eski Türkçe 'badrām' (neşe, coşku) ile eş kökenli olup Orta Farsça 'paḏrām' veya Soğdca 'patrām' (neşe, huzur, sükûn) sözcüğünden alıntıdır.",
+    "sourceUrl": "https://www.nisanyansozluk.com/kelime/bayram"
+  },
+  "quiz": {
+    "question": "18 Aralık 1958'de fırlatılan dünyanın ilk iletişim uydusu Project SCORE üzerinden uzaydan yayımlanan ilk insan sesi hangi ABD başkanına aitti?",
+    "options": [
+      "Harry S. Truman",
+      "Dwight D. Eisenhower",
+      "John F. Kennedy",
+      "Lyndon B. Johnson"
+    ],
+    "correctIndex": 1,
+    "explanation": "Project SCORE uydusu, 19 Aralık 1958'de ABD Başkanı Dwight D. Eisenhower'ın önceden kaydedilmiş barış mesajını dünyaya yayımladı."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Kyoto Fener Çemberi",
+    "prompt": "Kyoto'daki bir tapınak bahçesinde 24 taş fener saat yönünde 1'den 24'e kadar numaralandırılarak çember hâlinde dizilmiştir. Bir görevli 1 numaralı feneri yakıp her seferinde saat yönünde 5 fener ilerleyerek (1'den 6'ya, 6'dan 11'e gibi) sıradaki feneri yakmaktadır. 1 numaralı feneri ilk yaktığı fener sayarsak, 7. sırada yaktığı fenerin numarası kaçtır?",
+    "hints": [
+      "1. fener 1 numaralı fenerdir; 7. fenere ulaşmak için 6 kez 5 fener ilerlenir.",
+      "1 + (6 × 5) = 31 olur; 24 fenerlik çemberde mod 24 alınır."
+    ],
+    "answer": "7",
+    "acceptedAnswers": ["7", "7."],
+    "explanation": "1'den başlayıp 6 kez 5 ilerlediğimizde 1 + 30 = 31 elde edilir. 24 fenerlik çemberde 31 - 24 = 7 olduğundan 7. fener 7 numaralı fenerdir (sırasıyla: 1, 6, 11, 16, 21, 2, 7)."
+  },
+  "wordGame": {
+    "answer": "HUZUR",
+    "hint": "Günün kelimesi 'sükûnet' ile yakından ilişkili, iç dinginliği anlatan 5 harfli sözcük."
+  }
+}

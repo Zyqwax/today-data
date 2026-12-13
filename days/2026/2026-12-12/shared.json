@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-12",
+  "status": "reviewed",
+  "generatedBy": "seed-manual-v1",
+  "onThisDay": {
+    "events": [
+      {
+        "year": 1901,
+        "text": {
+          "tr-TR": "Guglielmo Marconi, İngiltere'nin Cornwall bölgesinden gönderilen ilk transatlantik radyo sinyalini (Mors alfabesiyle 'S' harfi) Kanada'nın Newfoundland eyaletinde başarıyla aldı.",
+          "en-US": "Guglielmo Marconi received the first transatlantic radio signal—the letter 'S' in Morse code—at Signal Hill in St. John's, Newfoundland, sent from Cornwall, England.",
+          "en-GB": "Guglielmo Marconi received the first transatlantic wireless signal—the letter 'S' in Morse code—in Newfoundland, transmitted from Poldhu in Cornwall."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Guglielmo_Marconi"
+      },
+      {
+        "year": 1963,
+        "text": {
+          "tr-TR": "Kenya, Birleşik Krallık'tan bağımsızlığını ilan etti; ülke bu günü her yıl Jamhuri Günü olarak kutlar.",
+          "en-US": "Kenya gained formal independence from the United Kingdom, a milestone commemorated annually as Jamhuri Day.",
+          "en-GB": "Kenya gained formal independence from the United Kingdom, celebrated each year as Jamhuri Day."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kenya"
+      },
+      {
+        "year": 2015,
+        "text": {
+          "tr-TR": "Birleşmiş Milletler İklim Değişikliği Konferansı'nda (COP21) küresel ısınmayı sınırlandırmayı hedefleyen Paris Anlaşması 196 tarafça kabul edildi.",
+          "en-US": "Nearly 200 nations adopted the landmark Paris Agreement at COP21, committing to limit global warming well below 2 °C.",
+          "en-GB": "At COP21 in Paris, 196 parties adopted the Paris Agreement, setting a global framework to curb climate warming well below 2 °C."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Paris_Agreement"
+      }
+    ],
+    "births": [
+      {
+        "year": 1863,
+        "name": "Edvard Munch",
+        "note": {
+          "tr-TR": "Çığlık tablosuyla tanınan Norveçli dışavurumcu ressam.",
+          "en-US": "Norwegian Expressionist painter renowned for The Scream.",
+          "en-GB": "Norwegian Expressionist painter best known for The Scream."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Edvard_Munch"
+      },
+      {
+        "year": 1915,
+        "name": "Frank Sinatra",
+        "note": {
+          "tr-TR": "Amerikalı şarkıcı ve Oscar ödüllü sinema oyuncusu.",
+          "en-US": "American singer and Academy Award–winning actor.",
+          "en-GB": "American vocalist and Academy Award–winning film actor."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Frank_Sinatra"
+      }
+    ],
+    "deaths": [
+      {
+        "year": 2020,
+        "name": "John le Carré",
+        "note": {
+          "tr-TR": "Soğuk Savaş casusluk romanlarının usta Britanyalı yazarı.",
+          "en-US": "British author celebrated for Cold War espionage novels such as Tinker Tailor Soldier Spy.",
+          "en-GB": "British novelist celebrated for Cold War espionage classics including Tinker Tailor Soldier Spy."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/John_le_Carr%C3%A9"
+      }
+    ]
+  },
+  "scienceFact": {
+    "category": "Astrobiology",
+    "sourceName": "Wikipedia · FOTON-M3 / TARDIS",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tardigrades_in_space",
+    "text": {
+      "tr-TR": {
+        "title": "Uzay boşluğunda hayatta kalabilen ilk hayvanlar: Tardigradlar",
+        "summary": "2007'deki Avrupa Uzay Ajansı (ESA) FOTON-M3 görevinde, 'su ayısı' olarak da bilinen mikroskobik tardigradlar kurutulmuş uyku durumundayken (kriptobiyoz) 10 gün boyunca doğrudan uzay boşluğuna ve güneş radyasyonuna maruz bırakıldı. Dünya'ya dönüp suyla temas ettiklerinde birçoğu yeniden canlandı.",
+        "whyItMatters": "Karmakarışık ve aşırı ortamlarda DNA onarımı ve hücresel koruma mekanizmalarını anlamak, hem uzay biyolojisi hem de aşıların susuz saklanması gibi tıp teknolojileri için ipuçları sunuyor."
+      },
+      "en-US": {
+        "title": "Tardigrades were the first animals known to survive open space",
+        "summary": "During the 2007 European Space Agency FOTON-M3 mission, dehydrated tardigrades ('water bears') spent 10 days exposed directly to the vacuum of outer space and solar radiation. Once rehydrated back on Earth, many revived and even laid viable eggs.",
+        "whyItMatters": "Studying their cryptobiotic cellular protection helps scientists design better ways to stabilize vaccines, enzymes, and biological samples without refrigeration."
+      },
+      "en-GB": {
+        "title": "Tardigrades were the first animals known to survive the vacuum of space",
+        "summary": "Aboard the 2007 European Space Agency FOTON-M3 mission, dehydrated tardigrades ('water bears') spent 10 days exposed directly to outer-space vacuum and radiation. Rehydrated back on Earth, a remarkable share revived and produced viable eggs.",
+        "whyItMatters": "Understanding how they shield cells and DNA under extreme dehydration offers clues for preserving medicines and biological samples without cold chains."
+      }
+    }
+  },
+  "geography": {
+    "countryCode": "IS",
+    "coordinates": {
+      "lat": 64.1466,
+      "lng": -21.9426
+    },
+    "sourceUrl": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+    "text": {
+      "tr-TR": {
+        "place": "Reykjavík",
+        "region": "İzlanda · Kuzey Atlantik",
+        "summary": "64° Kuzey enleminde yer alan Reykjavík, bağımsız bir devletin dünyadaki en kuzeydeki başkentidir. Adı Eski Norsçada 'Dumanlı Koy' anlamına gelir ve ilk yerleşimcilerin bölgedeki jeotermal sıcak su kaynaklarından yükselen buharı görmesinden türemiştir.",
+        "funFact": "Kışın gün ışığı yaklaşık 4 saate kadar düşse de şehirdeki evlerin ve açık yüzme havuzlarının neredeyse tamamı yeraltı jeotermal enerjisiyle ısıtılır."
+      },
+      "en-US": {
+        "place": "Reykjavík",
+        "region": "Iceland · North Atlantic",
+        "summary": "Sitting at 64° North latitude, Reykjavík is the world's northernmost capital of a sovereign state. Its name means 'Smoky Bay' in Old Norse, inspired by steam rising from coastal geothermal hot springs.",
+        "funFact": "Even when December daylight shrinks to roughly four hours, nearly all of the city's homes—and even outdoor swimming pools—are heated by geothermal water."
+      },
+      "en-GB": {
+        "place": "Reykjavík",
+        "region": "Iceland · North Atlantic",
+        "summary": "Located at 64° North latitude, Reykjavík is the world's northernmost capital of a sovereign state. Its name derives from Old Norse for 'Smoky Bay', prompted by steam rising from natural geothermal springs.",
+        "funFact": "Although mid-December daylight lasts barely four hours, nearly every home and outdoor swimming pool in the city is warmed by geothermal energy."
+      }
+    }
+  }
+}

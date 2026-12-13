@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-16",
+  "locale": "tr-TR",
+  "word": {
+    "term": "ferah",
+    "pronunciation": "fe-rah",
+    "partOfSpeech": "sıfat",
+    "definition": "Bol, geniş; havadar, aydınlık ve iç açıcı olan.",
+    "example": "Yüksek tavanlı, gün ışığı alan ferah bir çalışma odası kurmuştu.",
+    "origin": "Arapça 'faraḥ' (sevinç, gönül açıklığı) kökünden Türkçeye geçmiştir.",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "idiom": {
+    "expression": "eli kulağında",
+    "meaning": "Neredeyse gerçekleşmek üzere olan, çok yakında olması beklenen.",
+    "example": "Haftalardır beklenen sınav sonuçlarının açıklanması artık eli kulağında.",
+    "origin": "Kökeni kesin olarak bilinmemekle birlikte ezan okumak veya bir işareti beklemek için elini kulağına götürme hazırlığından deyimleştiği düşünülür.",
+    "equivalentInOtherLang": "just around the corner",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "proverb": {
+    "text": "Üzüm üzüme baka baka kararır",
+    "meaning": "Her zaman bir arada bulunan, arkadaşlık eden kimseler zamanla birbirlerine huy ve alışkanlık aşılar.",
+    "usage": "Çevrenin ve yakın arkadaşlıkların insan davranışları üzerindeki etkisini vurgulamak için kullanılır.",
+    "equivalentInOtherLang": "Birds of a feather flock together",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "quote": {
+    "text": "Yalnızlık dünyayı doldurmuş. Sevmek, bir insanı sevmekle başlar her şey. Burada her şey bir insanı sevmekle bitiyor.",
+    "author": "Sait Faik Abasıyanık",
+    "authorNote": "Modern Türk öykücülüğünün öncü yazarı, Alemdağ'da Var Bir Yılan (1954)",
+    "sourceUrl": "https://tr.wikiquote.org/wiki/Sait_Faik_Abas%C4%B1yan%C4%B1k"
+  },
+  "etymology": {
+    "word": "çay",
+    "rootLanguage": "Çince (Kanton lehçesi)",
+    "chain": [
+      "Çince 'ça' (茶, yapraklarından içecek yapılan bitki)",
+      "Farsça 'çāy' (چای)",
+      "Osmanlı Türkçesi 'çāy'",
+      "Türkiye Türkçesi 'çay'"
+    ],
+    "explanation": "Türkçeye Farsça aracılığıyla giren sözcük, köken olarak Çin'in Kanton bölgesindeki 'ça' telaffuzuna dayanır; 17. yüzyılda Evliya Çelebi'nin Seyahatname'sinde de geçer.",
+    "sourceUrl": "https://www.nisanyansozluk.com/kelime/%C3%A7ay"
+  },
+  "quiz": {
+    "question": "Ahtapotların kanına mavi rengi veren ve oksijen taşımasını sağlayan bakır temelli protein hangisidir?",
+    "options": [
+      "Hemoglobin",
+      "Hemosiyanin",
+      "Miyoglobin",
+      "Klorofil"
+    ],
+    "correctIndex": 1,
+    "explanation": "İnsanlardaki demir temelli hemoglobinin aksine ahtapot kanı bakır içeren hemosiyanin taşır; oksijenle bağlandığında mavi renk alır."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Limandaki Üç Gemi",
+    "prompt": "Üç gemide toplam 342 sandık çay bulunuyor. İkinci gemide birinciden 18 sandık fazla, üçüncü gemide ise birinciden 24 sandık fazla çay vardır. Birinci gemide kaç sandık çay vardır?",
+    "hints": [
+      "Birinci gemideki sandık sayısına x de; diğer ikisi x + 18 ve x + 24 olur.",
+      "3x + 42 = 342 denklemini çöz."
+    ],
+    "answer": "100",
+    "acceptedAnswers": ["100", "100 sandık"],
+    "explanation": "x + (x + 18) + (x + 24) = 342 olduğundan 3x + 42 = 342 olur. Buradan 3x = 300 ve x = 100 bulunur."
+  },
+  "wordGame": {
+    "answer": "ROMAN",
+    "hint": "16 Aralık'ta doğan Jane Austen ile Arthur C. Clarke'ın ustalaştığı uzun kurgu türü."
+  }
+}

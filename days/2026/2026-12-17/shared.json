@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-17",
+  "status": "draft",
+  "generatedBy": "agent-research-v1",
+  "onThisDay": {
+    "events": [
+      {
+        "year": 1790,
+        "text": {
+          "tr-TR": "Meksiko'daki ana meydanda (Zócalo) yürütülen kazı ve onarım çalışmaları sırasında devasa Aztek Güneş Taşı (Piedra del Sol) yeniden gün yüzüne çıkarıldı.",
+          "en-US": "The monumental Aztec sun stone (Piedra del Sol) was rediscovered during excavation and repair work in Mexico City's main square (the Zócalo).",
+          "en-GB": "The monumental Aztec sun stone (Piedra del Sol) was rediscovered during excavation work in Mexico City's main square (the Zócalo)."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Aztec_sun_stone"
+      },
+      {
+        "year": 1903,
+        "text": {
+          "tr-TR": "Orville ve Wilbur Wright kardeşler, Kuzey Karolina'daki Kitty Hawk yakınlarında Wright Flyer ile ilk kontrollü, motorlu ve havadan ağır insanlı uçuşları gerçekleştirdi.",
+          "en-US": "Orville and Wilbur Wright achieved the first sustained, controlled, powered heavier-than-air flights with the Wright Flyer near Kitty Hawk, North Carolina.",
+          "en-GB": "Orville and Wilbur Wright made the first sustained, controlled, powered heavier-than-air flights with the Wright Flyer near Kitty Hawk, North Carolina."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Wright_Flyer"
+      },
+      {
+        "year": 1969,
+        "text": {
+          "tr-TR": "ABD Hava Kuvvetleri, tanımlanamayan uçan cisimleri (UFO) incelediği uzun soluklu Project Blue Book programını resmen sonlandırdı.",
+          "en-US": "The United States Air Force officially terminated Project Blue Book, its long-running systematic study of unidentified flying objects (UFOs).",
+          "en-GB": "The United States Air Force officially ended Project Blue Book, its long-running investigation into unidentified flying objects (UFOs)."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Project_Blue_Book"
+      }
+    ],
+    "births": [
+      {
+        "year": 1778,
+        "name": "Humphry Davy",
+        "note": {
+          "tr-TR": "Sodyum, potasyum ve kalsiyum gibi elementleri izole eden ve madenci emniyet lambasını icat eden İngiliz kimyager ve mucit.",
+          "en-US": "English chemist and inventor who isolated several alkali and alkaline earth metals and invented the Davy safety lamp for miners.",
+          "en-GB": "Cornish chemist and inventor who isolated elements including sodium and potassium, and devised the miners' safety lamp."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Humphry_Davy"
+      }
+    ],
+    "deaths": [
+      {
+        "year": 1273,
+        "name": "Mevlânâ Celâleddîn-i Rûmî",
+        "note": {
+          "tr-TR": "Mesnevî eseriyle dünya edebiyatında derin iz bırakan mutasavvıf, şair ve düşünür.",
+          "en-US": "13th-century Persian poet, Islamic scholar, and Sufi mystic whose Masnavi shaped literature across the world.",
+          "en-GB": "13th-century Persian poet, jurist, and Sufi mystic celebrated worldwide for the Masnavi."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rumi"
+      },
+      {
+        "year": 1907,
+        "name": "Lord Kelvin (William Thomson)",
+        "note": {
+          "tr-TR": "Mutlak sıcaklık ölçeğine (Kelvin) adını veren ve termodinamiğin temel yasalarına öncülük eden İrlanda doğumlu Britanyalı fizikçi.",
+          "en-US": "British mathematical physicist and engineer who formulated key laws of thermodynamics and gave his name to the absolute temperature scale.",
+          "en-GB": "Belfast-born mathematical physicist and engineer who helped formulate the laws of thermodynamics and defined the Kelvin temperature scale."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lord_Kelvin"
+      }
+    ]
+  },
+  "scienceFact": {
+    "category": "Aerodynamics",
+    "sourceName": "NASA · Beginner's Guide to Aeronautics",
+    "sourceUrl": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-lift/",
+    "text": {
+      "tr-TR": {
+        "title": "Uçak kanatları kaldırma kuvvetini nasıl üretir?",
+        "summary": "Kaldırma kuvveti, katı bir kanadın akışkan (hava) ile doğrudan mekanik etkileşimi sonucu oluşur; bu nedenle boşlukta değil yalnızca hava ve görece hareket varken ortaya çıkar. Kanat profili ve hücum açısı, üst yüzeydeki havanın daha hızlı akıp daha düşük basınç oluşturmasına (Bernoulli ilkesi) yol açarken aynı zamanda hava akımını aşağı doğru saptırır (Newton'ın üçüncü yasası); iki yaklaşım da aynı toplam kaldırma kuvvetini açıklar.",
+        "whyItMatters": "Popüler 'eşit geçiş süresi' efsanesinin aksine kanadın üstündeki hava alttakinden çok daha hızlı akar; bu fiziği doğru modellemek Wright Kardeşler'in 1903 uçuşundan modern yolcu uçaklarına kadar güvenli kanat tasarımının temelidir."
+      },
+      "en-US": {
+        "title": "How airplane wings generate aerodynamic lift",
+        "summary": "Lift is a mechanical force created by direct contact between a solid wing and moving air, meaning it requires both a fluid and relative motion. A wing's shape and angle of attack speed up airflow over the upper surface—lowering pressure above it (Bernoulli's principle)—while also turning the oncoming air downward (Newton's third law); both descriptions account for the same total lift.",
+        "whyItMatters": "Contrary to the common 'equal transit time' myth, air over the top of a lifting wing arrives at the trailing edge well ahead of air underneath; understanding true flow turning drives every aircraft design since the 1903 Wright Flyer."
+      },
+      "en-GB": {
+        "title": "How aircraft wings generate aerodynamic lift",
+        "summary": "Lift is a mechanical force produced by physical interaction between a solid wing and moving air, so it cannot occur without both a fluid and relative motion. An aerofoil's shape and angle of attack accelerate airflow across its upper surface—reducing pressure above (Bernoulli's principle)—while deflecting the air stream downwards (Newton's third law); both perspectives describe the same total force.",
+        "whyItMatters": "Unlike the popular 'equal transit time' myth, air passing over a lifting wing reaches the trailing edge well before air underneath; accurate flow-turning physics underpins every wing from the 1903 Wright Flyer to modern airliners."
+      }
+    }
+  },
+  "geography": {
+    "countryCode": "ZM",
+    "coordinates": {
+      "lat": -17.9244,
+      "lng": 25.8567
+    },
+    "sourceUrl": "https://en.wikipedia.org/wiki/Victoria_Falls",
+    "text": {
+      "tr-TR": {
+        "place": "Victoria Şelalesi",
+        "region": "Zambiya ve Zimbabve · Zambezi Nehri",
+        "summary": "Zambiya ile Zimbabve sınırındaki Zambezi Nehri üzerinde yer alan Victoria Şelalesi, yaklaşık 1.708 metre genişliği ve 108 metreye ulaşan yüksekliğiyle dünyanın en görkemli çağlayanlarından biridir. Yerel Lozi dilinde 'Gürleyen Duman' anlamına gelen Mosi-oa-Tunya adıyla anılır.",
+        "funFact": "Şelaleden yükselen su serpintisi ve sis sütunu kilometrelerce öteden görülebilir; yüksek su dönemlerinde gürültüsü ve buharı dar bazalt kanyonun üzerinden gökyüzüne yükselir."
+      },
+      "en-US": {
+        "place": "Victoria Falls",
+        "region": "Zambia & Zimbabwe · Zambezi River",
+        "summary": "Straddling the Zambezi River on the border between Zambia and Zimbabwe, Victoria Falls spans 1,708 meters (5,604 feet) in width and drops up to 108 meters (355 feet) into a narrow basalt gorge. Locally it is known as Mosi-oa-Tunya, meaning 'The Smoke That Thunders.'",
+        "funFact": "Its combined width and height create a towering curtain of falling water whose mist plume can be spotted from miles away."
+      },
+      "en-GB": {
+        "place": "Victoria Falls",
+        "region": "Zambia & Zimbabwe · Zambezi River",
+        "summary": "Situated on the Zambezi River along the border between Zambia and Zimbabwe, Victoria Falls stretches 1,708 metres wide and plunges up to 108 metres into a narrow basalt chasm. Known locally as Mosi-oa-Tunya ('The Smoke That Thunders'), it ranks among the world's largest sheets of falling water.",
+        "funFact": "During peak flow, the spray rising from the gorge forms a visible mist column that can be seen from kilometres away."
+      }
+    }
+  }
+}

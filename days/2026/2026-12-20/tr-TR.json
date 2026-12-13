@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-20",
+  "locale": "tr-TR",
+  "word": {
+    "term": "tutku",
+    "pronunciation": "tut-ku",
+    "partOfSpeech": "isim",
+    "definition": "İrade ve yargıları aşan güçlü coşku, ihtiras; güçlü istek ve eğilimin yöneldiği amaç.",
+    "example": "Çocukluğundan beri gökyüzünü izlemek onun en büyük tutkusu hâline gelmişti.",
+    "origin": "Türkiye Türkçesi 'tut-' fiilinden Yeni Türkçe döneminde '+gU' ekiyle türetilmiştir; ilk olarak 1942'de TDK terim çalışmalarında 'passion' karşılığı olarak yer almıştır.",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "idiom": {
+    "expression": "burnundan solumak",
+    "meaning": "Çok öfkelenmiş olmak, sinirden ne yapacağını bilemez hâle gelmek, öfkesini soluyuşundan belli etmek.",
+    "example": "Toplantıdaki haksız eleştirilerden sonra odadan burnundan soluyarak çıktı.",
+    "origin": "Aşırı öfke veya gerilim anında soluk alıp verişin hızlanıp sertleşmesi gözleminden Türkçeye yerleşmiştir.",
+    "equivalentInOtherLang": "fuming with anger",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "proverb": {
+    "text": "Acele işe şeytan karışır",
+    "meaning": "Düşünüp taşınmadan, yeterince tartmadan telaşla yapılan işlerden iyi sonuç alınmaz; aksilik ve hata olasılığı artar.",
+    "usage": "Önemli bir karar veya teknik çalışma öncesinde sabırlı ve özenli davranmayı öğütlemek için kullanılır.",
+    "equivalentInOtherLang": "Haste makes waste",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "quote": {
+    "text": "Haksızlığa sapıp çoğu insanın seninle beraber olmasını sağlamaktansa adaletle davranıp tek başına kalmak daha iyidir.",
+    "author": "Halide Edib Adıvar",
+    "authorNote": "Türk romancı, akademisyen ve Kurtuluş Savaşı dönemi düşünürü (1884–1964)",
+    "sourceUrl": "https://tr.wikiquote.org/wiki/Halide_Edib_Ad%C4%B1var"
+  },
+  "etymology": {
+    "word": "sokak",
+    "rootLanguage": "Akadca → Arapça",
+    "chain": [
+      "Akadca 'sūḳu' (çarşı sokağı) → 'sūḳāḳu'",
+      "Arapça 'zuḳāḳ' (dar geçit, sokak)",
+      "Osmanlı Türkçesi 'zuḳāḳ' / 'sokak'",
+      "Türkiye Türkçesi 'sokak'"
+    ],
+    "explanation": "Arapçadaki 'zuḳāḳ' (dar geçit) sözcüğü Akadca 'sūḳāḳu'dan alıntıdır. Osmanlıcada uzun süre 'zukak' biçiminde yazılsa da en az 16. yüzyıldan itibaren 'sokak' söylenişi yaygınlaşmıştır.",
+    "sourceUrl": "https://www.nisanyansozluk.com/kelime/sokak"
+  },
+  "quiz": {
+    "question": "20 Aralık 1999'da Makao'nun egemenliğini Çin Halk Cumhuriyeti'ne devreden Avrupa ülkesi hangisidir?",
+    "options": [
+      "İspanya",
+      "Portekiz",
+      "Birleşik Krallık",
+      "Fransa"
+    ],
+    "correctIndex": 1,
+    "explanation": "Portekiz, 20 Aralık 1999'da 442 yıllık yönetimin ardından Makao'nun egemenliğini Çin Halk Cumhuriyeti'ne devretti."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Kanyon Yürüyüşü",
+    "prompt": "Büyük Kanyon patikasında yürüyen bir gezgin ilk gün 6 km, sonraki her gün bir önceki günden 3 km daha fazla yürüyor. 4. günün sonunda toplam kaç km yürümüş olur? (Sadece sayıyı yaz)",
+    "hints": [
+      "Her günün mesafesini sırayla yaz: 1. gün 6 km, 2. gün 9 km...",
+      "Dört günün mesafeleri 6 + 9 + 12 + 15 şeklindedir."
+    ],
+    "answer": "42",
+    "acceptedAnswers": ["42", "42 km"],
+    "explanation": "1. gün 6 km, 2. gün 9 km, 3. gün 12 km ve 4. gün 15 km yürür. Toplam 6 + 9 + 12 + 15 = 42 km olur."
+  },
+  "wordGame": {
+    "answer": "GÜNEŞ",
+    "hint": "Aralık gündönümünde Dünya'nın eksen eğikliği nedeniyle Güney Yarımküre'ye daha dik vuran yıldız."
+  }
+}

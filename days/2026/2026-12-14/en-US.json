@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-14",
+  "locale": "en-US",
+  "word": {
+    "term": "gregarious",
+    "pronunciation": "/ɡrɪˈɡɛr.i.əs/",
+    "partOfSpeech": "adjective",
+    "definition": "Tending to associate with others of one's kind; fond of company and sociable.",
+    "example": "She was so gregarious at the conference that she knew half the room by lunch.",
+    "origin": "From Latin 'grex' (herd or flock); first applied in English to animals in the 17th century and extended to sociable people in the 18th century.",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/gregarious"
+  },
+  "idiom": {
+    "expression": "touch base",
+    "meaning": "To make brief contact or reconnect with someone to exchange updates or check progress.",
+    "example": "Let's touch base on Friday morning before we finalize the release schedule.",
+    "origin": "Derived from baseball, where a runner or fielder must physically touch a base to stay safe or make a play.",
+    "equivalentInOtherLang": "kısaca görüşüp haberleşmek",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/touch%20base"
+  },
+  "proverb": {
+    "text": "The early bird catches the worm",
+    "meaning": "Someone who acts promptly or arrives before others gains a clear advantage.",
+    "usage": "Used to encourage starting early on a project, booking tickets ahead of time, or seizing an opportunity first.",
+    "equivalentInOtherLang": "Erken kalkan yol alır",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/the-early-bird-catches-the-worm"
+  },
+  "quote": {
+    "text": "Life is going to give you just what you put in it. Put your whole heart in everything you do, and pray, then you can wait.",
+    "author": "Maya Angelou",
+    "authorNote": "American memoirist and poet, from 'I Know Why the Caged Bird Sings' (1969)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Maya_Angelou"
+  },
+  "etymology": {
+    "word": "robot",
+    "rootLanguage": "Czech",
+    "chain": [
+      "Old Church Slavonic 'rabota' (servitude)",
+      "Czech 'robota' (forced labor)",
+      "English 'robot'"
+    ],
+    "explanation": "Entered English in 1923 after Karel Čapek's 1920 Czech play 'R.U.R.' ('Rossum's Universal Robots'), using a term derived from 'robota' meaning compulsory labor.",
+    "sourceUrl": "https://www.etymonline.com/word/robot"
+  },
+  "quiz": {
+    "question": "What did laboratory analysis show Apollo 17's 'orange soil' (sample 74220) from Shorty Crater actually consists of?",
+    "options": [
+      "Iron-rich rust from ancient lunar lakes",
+      "Microscopic beads of ancient volcanic glass",
+      "Crushed copper ore from a meteorite impact",
+      "Frozen carbon dioxide mixed with regolith"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sample 74220 consisted of tiny volcanic glass spheres formed roughly 3.6 billion years ago in an explosive lunar lava fountain."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Lunar Rover Return",
+    "prompt": "Near Shorty Crater, a lunar rover drives 4.5 kilometers due east and then 6 kilometers due north. What is the straight-line distance in kilometers back to its starting point?",
+    "hints": [
+      "The eastward and northward legs form a right triangle.",
+      "Use the Pythagorean theorem: sqrt(4.5^2 + 6^2)."
+    ],
+    "answer": "7.5",
+    "acceptedAnswers": ["7.5", "7.5 km", "7.5 kilometers", "7.5 kilometres"],
+    "explanation": "4.5^2 + 6^2 = 20.25 + 36 = 56.25, and the square root of 56.25 is 7.5 kilometers."
+  },
+  "wordGame": {
+    "answer": "LUNAR",
+    "hint": "Relating to the Moon, where Apollo 17's Challenger lifted off on December 14, 1972."
+  }
+}

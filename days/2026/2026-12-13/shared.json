@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-13",
+  "status": "draft",
+  "generatedBy": "agent-research-v1",
+  "onThisDay": {
+    "events": [
+      {
+        "year": 1577,
+        "text": {
+          "tr-TR": "İngiliz kâşif ve denizci Sir Francis Drake, dünya çevresindeki ünlü yolculuğuna çıkmak üzere Plymouth'tan yelken açtı.",
+          "en-US": "English navigator Sir Francis Drake set sail from Plymouth, England, on the voyage that made him the first Englishman to circumnavigate the globe.",
+          "en-GB": "English navigator Sir Francis Drake departed from Plymouth on the expedition that would make him the first Englishman to circumnavigate the world."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Francis_Drake"
+      },
+      {
+        "year": 1642,
+        "text": {
+          "tr-TR": "Hollandalı denizci Abel Tasman ve mürettebatı, Yeni Zelanda kıyılarını gören ilk Avrupalılar oldu.",
+          "en-US": "Dutch explorer Abel Tasman and his crew sighted the northwest coast of New Zealand's South Island, becoming the first recorded Europeans to reach it.",
+          "en-GB": "Dutch navigator Abel Tasman and his crew sighted New Zealand's South Island, becoming the first recorded Europeans to reach the archipelago."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Abel_Tasman"
+      },
+      {
+        "year": 1974,
+        "text": {
+          "tr-TR": "Malta, anayasa değişikliğiyle parlamenter cumhuriyet rejimine geçti; bu tarih ülkede her yıl Cumhuriyet Günü olarak kutlanır.",
+          "en-US": "Malta became a republic following constitutional amendments, with Sir Anthony Mamo sworn in as its first president.",
+          "en-GB": "Malta formally became a republic through constitutional reform, with Sir Anthony Mamo taking office as its first president—commemorated annually as Republic Day."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Malta"
+      }
+    ],
+    "births": [
+      {
+        "year": 1797,
+        "name": "Heinrich Heine",
+        "note": {
+          "tr-TR": "Romantik dönemden gerçekçiliğe geçişte etkili olmuş Alman şair, yazar ve eleştirmen.",
+          "en-US": "German poet, writer, and literary critic celebrated for his lyric verse and biting satire.",
+          "en-GB": "German poet, essayist, and literary critic famed for his lyric poetry and sharp satire."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Heinrich_Heine"
+      },
+      {
+        "year": 1816,
+        "name": "Werner von Siemens",
+        "note": {
+          "tr-TR": "Elektrik mühendisliğinin öncülerinden Alman mucit ve sanayici.",
+          "en-US": "German electrical engineer, inventor, and industrialist who co-founded the Siemens company.",
+          "en-GB": "German electrical engineer, inventor, and industrialist who founded the company bearing his name."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Werner_von_Siemens"
+      }
+    ],
+    "deaths": [
+      {
+        "year": 1466,
+        "name": "Donatello",
+        "note": {
+          "tr-TR": "Erken Rönesans heykel sanatının öncü İtalyan ustası.",
+          "en-US": "Florentine sculptor whose expressive bronze and marble works helped launch the Early Renaissance.",
+          "en-GB": "Italian Renaissance sculptor from Florence renowned for his pioneering work in bronze and marble."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Donatello"
+      },
+      {
+        "year": 1944,
+        "name": "Wassily Kandinsky",
+        "note": {
+          "tr-TR": "Soyut sanatın öncülerinden kabul edilen Rus doğumlu ressam ve sanat kuramcısı.",
+          "en-US": "Russian-born painter and art theorist widely regarded as a pioneer of abstract art.",
+          "en-GB": "Russian-born painter and art theorist celebrated as one of the foremost pioneers of abstract art."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Wassily_Kandinsky"
+      }
+    ]
+  },
+  "scienceFact": {
+    "category": "Astronomy",
+    "sourceName": "Wikipedia · Geminids",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Geminids",
+    "text": {
+      "tr-TR": {
+        "title": "Kuyruklu yıldız değil, asteroit kaynaklı meteor yağmuru: Geminidler",
+        "summary": "Her yıl aralık ortasında (13–14 Aralık civarında) zirveye ulaşan ve karanlık gökyüzünde saatte 120 ila 160 meteora kadar çıkabilen Geminid yağmuru, çoğu meteor yağmurunun aksine buzlu bir kuyruklu yıldızdan değil, 3200 Phaethon adlı kayalık bir Apollo asteroidinden kopan parçacıklardan oluşur.",
+        "whyItMatters": "1983'te IRAS uydusuyla keşfedilen ve Güneş'e yaklaşık 21 milyon kilometreye kadar yaklaşan 3200 Phaethon'un nasıl toz saçtığını incelemek, asteroitler ile kuyruklu yıldızlar arasındaki sınırın sanılandan daha geçirgen olduğunu gösteriyor."
+      },
+      "en-US": {
+        "title": "The Geminid meteor shower comes from a rocky asteroid, not a comet",
+        "summary": "Peaking every mid-December around December 13–14 with 120 to 160 meteors per hour under dark skies, the Geminids are unusual because their parent body is not an icy comet. Instead, the debris stream comes from 3200 Phaethon, a roughly 5.8-kilometer-wide rocky Apollo asteroid discovered in 1983.",
+        "whyItMatters": "Phaethon swings within about 21 million kilometers of the Sun, where extreme heat may crack rock or vaporize sodium—revealing that the boundary between asteroids and comets is far blurrier than once thought."
+      },
+      "en-GB": {
+        "title": "The Geminid meteor shower originates from a rocky asteroid, not a comet",
+        "summary": "Peaking around 13–14 December with up to 120 to 160 meteors per hour in dark skies, the Geminids stand out because their parent body is not an icy comet. Their dust trail is shed by 3200 Phaethon, a roughly 5.8-kilometre rocky Apollo asteroid discovered in 1983.",
+        "whyItMatters": "Approaching within roughly 21 million kilometres of the Sun, Phaethon experiences intense solar heating that sheds debris—demonstrating that asteroids and comets form a continuum rather than two rigid classes."
+      }
+    }
+  },
+  "geography": {
+    "countryCode": "VN",
+    "coordinates": {
+      "lat": 20.9,
+      "lng": 107.2
+    },
+    "sourceUrl": "https://en.wikipedia.org/wiki/H%E1%BA%A1_Long_Bay",
+    "text": {
+      "tr-TR": {
+        "place": "Hạ Long Körfezi",
+        "region": "Quảng Ninh · Kuzeydoğu Vietnam",
+        "summary": "Tonkin Körfezi kıyısında yaklaşık 1.553 km² alana yayılan Hạ Long Körfezi, zümrüt yeşili sulardan yükselen binlerce kireçtaşı karst adası ve kayalığıyla tanınır. Olağanüstü doğal güzelliği nedeniyle 1994 yılında UNESCO Dünya Mirası Listesi'ne alınmıştır.",
+        "funFact": "Körfez sınırları içinde 1.969 ada ve adacık yer alır; Vietnamca 'Hạ Long' adı 'İnen Ejderha' anlamına gelir."
+      },
+      "en-US": {
+        "place": "Hạ Long Bay",
+        "region": "Quảng Ninh · Northeastern Vietnam",
+        "summary": "Spanning roughly 1,553 square kilometers along the Gulf of Tonkin, Hạ Long Bay is renowned for its emerald waters dotted with towering limestone karst islands and sea pillars. It was inscribed as a UNESCO World Heritage Site in 1994 for its exceptional natural beauty.",
+        "funFact": "The bay contains 1,969 islands and islets, and its Vietnamese name translates to 'Descending Dragon.'"
+      },
+      "en-GB": {
+        "place": "Hạ Long Bay",
+        "region": "Quảng Ninh · North-eastern Vietnam",
+        "summary": "Covering about 1,553 square kilometres in the Gulf of Tonkin, Hạ Long Bay is celebrated for its emerald waters punctuated by steep limestone karst islands and monoliths. UNESCO inscribed the bay as a World Heritage Site in 1994.",
+        "funFact": "The bay encompasses 1,969 islands and islets, and the name 'Hạ Long' translates in Vietnamese to 'Descending Dragon'."
+      }
+    }
+  }
+}

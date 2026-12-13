@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-15",
+  "locale": "en-US",
+  "word": {
+    "term": "ubiquitous",
+    "pronunciation": "/juːˈbɪk.wɪ.təs/",
+    "partOfSpeech": "adjective",
+    "definition": "Existing or being everywhere at the same time; constantly encountered; widespread.",
+    "example": "Portable chargers have become ubiquitous in coffee shops and airport lounges.",
+    "origin": "Entered English around 1830 from the earlier noun 'ubiquity' (late 16th century), derived from Latin 'ubique' meaning 'everywhere'.",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/ubiquitous"
+  },
+  "idiom": {
+    "expression": "go the extra mile",
+    "meaning": "To do more than one is required to do; to make an extra effort.",
+    "example": "The support team went the extra mile by delivering the replacement part before morning.",
+    "origin": "Alludes to the biblical teaching in Matthew 5:41 ('whoever compels you to go one mile, go with him two'), referencing Roman law allowing soldiers to require civilians to carry gear for one Roman mile.",
+    "equivalentInOtherLang": "elinden gelenin fazlasını yapmak",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/go%20the%20extra%20mile"
+  },
+  "proverb": {
+    "text": "Don't count your chickens before they hatch",
+    "meaning": "You should not make plans that depend on something good happening before you know that it has actually happened.",
+    "usage": "Used as a reminder not to assume success or spend expected gains before a deal or outcome is finalized.",
+    "equivalentInOtherLang": "Dereyi görmeden paçayı sıvama",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/don-t-count-your-chickens"
+  },
+  "quote": {
+    "text": "Injustice anywhere is a threat to justice everywhere.",
+    "author": "Martin Luther King Jr.",
+    "authorNote": "American minister and civil rights leader (1929–1968), from 'Letter from Birmingham Jail' (1963)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Martin_Luther_King_Jr."
+  },
+  "etymology": {
+    "word": "sandwich",
+    "rootLanguage": "English eponym (from Old English place name)",
+    "chain": [
+      "Old English 'sand' + 'wīc' (town of Sandwich, Kent)",
+      "Title: 4th Earl of Sandwich (John Montagu, 1718–1792)",
+      "English 'sandwich' (1762)"
+    ],
+    "explanation": "Recorded in 1762 and named after John Montagu, 4th Earl of Sandwich, who according to tradition ate slices of cold meat between bread so he could keep eating without leaving the gaming table.",
+    "sourceUrl": "https://www.etymonline.com/word/sandwich"
+  },
+  "quiz": {
+    "question": "On December 15, 1970, which planet did the Soviet Venera 7 probe land on to make the first soft-landing data transmission from another world?",
+    "options": [
+      "Mars",
+      "Venus",
+      "Mercury",
+      "Jupiter"
+    ],
+    "correctIndex": 1,
+    "explanation": "Venera 7 touched down on Venus on December 15, 1970, and transmitted surface telemetry back to Earth for 23 minutes."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Surface Telemetry Total",
+    "prompt": "A planetary lander transmits data from a planet's surface for 23 minutes. During the first 8 minutes it sends 12 kilobytes per minute, and during the remaining 15 minutes it sends 8 kilobytes per minute. How many kilobytes does it transmit in total? (Number only)",
+    "hints": [
+      "Multiply the rate by the duration for each phase, then add the two totals.",
+      "8 × 12 = 96 and 15 × 8 = 120."
+    ],
+    "answer": "216",
+    "acceptedAnswers": ["216", "216 KB", "216 kb", "216 kilobytes"],
+    "explanation": "The first 8 minutes yield 8 × 12 = 96 kilobytes, and the remaining 15 minutes yield 15 × 8 = 120 kilobytes. Together, 96 + 120 = 216 kilobytes."
+  },
+  "wordGame": {
+    "answer": "VENUS",
+    "hint": "The planet where Venera 7 made the first soft landing from Earth on December 15, 1970."
+  }
+}

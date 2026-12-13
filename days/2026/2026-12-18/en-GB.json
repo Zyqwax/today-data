@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-18",
+  "locale": "en-GB",
+  "word": {
+    "term": "kerfuffle",
+    "pronunciation": "/kəˈfʌf.əl/",
+    "partOfSpeech": "noun (British informal)",
+    "definition": "A commotion, fuss, or minor dispute involving unnecessary noise and excitement.",
+    "example": "There was a right kerfuffle at the station when the platform numbers were swapped at the last minute.",
+    "origin": "Entered general English around 1970 from earlier Scottish 'curfuffle' (disordered state, 1813), linked to the 16th-century Scottish verb 'fuffle' ('to throw into disorder').",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/kerfuffle"
+  },
+  "idiom": {
+    "expression": "not my cup of tea",
+    "meaning": "Not the sort of thing one likes, enjoys, or finds appealing—a polite way to express distaste.",
+    "example": "Thanks for the invite, but experimental jazz isn't really my cup of tea.",
+    "origin": "The affirmative phrase 'my cup of tea' emerged in late 19th-century British English for something agreeable; the negative form became widespread in the early 20th century, though its exact coiner is unknown.",
+    "equivalentInOtherLang": "bana göre değil / pek hoşuma gitmez",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/not-be-sb-s-cup-of-tea"
+  },
+  "proverb": {
+    "text": "Fortune favours the brave",
+    "meaning": "People who take calculated risks and act with courage are more likely to succeed than those who hold back.",
+    "usage": "Often spoken to encourage someone stepping out of their comfort zone—rooted in classical Roman maxims such as Terence's 'Fortes fortuna adiuvat'.",
+    "equivalentInOtherLang": "Cesur olana talih güler",
+    "sourceUrl": "https://www.collinsdictionary.com/dictionary/english/fortune-favours-the-brave"
+  },
+  "quote": {
+    "text": "We are all in the gutter, but some of us are looking at the stars.",
+    "author": "Oscar Wilde",
+    "authorNote": "Irish poet and playwright, from 'Lady Windermere's Fan' (1892), Act III",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Oscar_Wilde"
+  },
+  "etymology": {
+    "word": "bungalow",
+    "rootLanguage": "Hindi / Gujarati",
+    "chain": [
+      "Hindi 'bangla' / Gujarati 'bangalo' (Bengalese)",
+      "Anglo-Indian 'bungalow' (1670s)",
+      "British English 'bungalow'"
+    ],
+    "explanation": "Recorded in English in the 1670s as an Anglo-Indian term from Hindi 'bangla' and Gujarati 'bangalo' ('belonging to Bengal'), used elliptically for a single-storey house with a wide veranda built in the Bengal style.",
+    "sourceUrl": "https://www.etymonline.com/word/bungalow"
+  },
+  "quiz": {
+    "question": "Which US president's voice was broadcast from space by Project SCORE, the world's first communications satellite launched on 18 December 1958?",
+    "options": [
+      "Harry S. Truman",
+      "Dwight D. Eisenhower",
+      "John F. Kennedy",
+      "Lyndon B. Johnson"
+    ],
+    "correctIndex": 1,
+    "explanation": "On 19 December 1958, Project SCORE relayed a pre-recorded Christmas message of peace from US President Dwight D. Eisenhower."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Kyoto Lantern Circle",
+    "prompt": "Twenty-four stone lanterns are arranged in a circle numbered 1 to 24 clockwise. A caretaker lights lantern 1, then advances 5 places clockwise each time (from 1 to 6, 6 to 11, and so on). Counting lantern 1 as the first, which lantern number is the 7th one lit?",
+    "hints": [
+      "To reach the 7th lantern from the 1st, the caretaker makes 6 steps of 5 places.",
+      "Work out 1 + (6 × 5) = 31, then wrap around the 24-lantern circle."
+    ],
+    "answer": "7",
+    "acceptedAnswers": ["7", "#7", "lantern 7"],
+    "explanation": "Starting at 1 and making 6 steps of 5 gives 1 + 30 = 31. Wrapping around a circle of 24 lanterns gives 31 - 24 = 7 (the sequence is 1, 6, 11, 16, 21, 2, 7)."
+  },
+  "wordGame": {
+    "answer": "FROST",
+    "hint": "A thin layer of ice crystals formed when water vapour freezes on cold surfaces."
+  }
+}

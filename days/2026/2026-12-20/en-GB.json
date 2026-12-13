@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-20",
+  "locale": "en-GB",
+  "word": {
+    "term": "skint",
+    "pronunciation": "/skɪnt/",
+    "partOfSpeech": "adjective (British informal)",
+    "definition": "Having no money, or very little money, especially temporarily.",
+    "example": "By the last week of December, half the flat was completely skint after buying gifts.",
+    "origin": "Recorded from the 1920s in British informal usage as an altered form of 'skinned', in the sense of being stripped bare of cash.",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/skint"
+  },
+  "idiom": {
+    "expression": "a curate's egg",
+    "meaning": "Something that has both good and bad parts, often mostly disappointing despite a few redeeming features.",
+    "example": "The new drama was a bit of a curate's egg: sharp cinematography, but a muddled plot.",
+    "origin": "Coined from George du Maurier's 9 November 1895 Punch cartoon 'True Humility', in which a timid curate tells a bishop his rotten egg is 'excellent in parts.'",
+    "equivalentInOtherLang": "iyisi de var kötüsü de / yarı iyi yarı kötü",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/curate-s-egg"
+  },
+  "proverb": {
+    "text": "Least said, soonest mended",
+    "meaning": "Saying very little in a tense or awkward situation helps prevent making matters worse and speeds up reconciliation.",
+    "usage": "Often spoken after a minor disagreement when further argument would only prolong hard feelings.",
+    "equivalentInOtherLang": "Söz gümüşse sükût altındır",
+    "sourceUrl": "https://www.collinsdictionary.com/dictionary/english/least-said-soonest-mended"
+  },
+  "quote": {
+    "text": "Knowledge is of two kinds. We know a subject ourselves, or we know where we can find information upon it.",
+    "author": "Samuel Johnson",
+    "authorNote": "English lexicographer, essayist, and poet (1709–1784), recorded in Boswell's Life of Johnson",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Samuel_Johnson"
+  },
+  "etymology": {
+    "word": "gossip",
+    "rootLanguage": "Old English",
+    "chain": [
+      "Old English 'godsibb' (godrelative, baptismal sponsor)",
+      "Middle English 'gossip' (close friend, neighbour)",
+      "Modern English 'gossip' (idle talk, rumours)"
+    ],
+    "explanation": "Originally 'godsibb' ('God' + 'sibb', relative) meant a child's godparent. By 1300 it widened to close friends and neighbours—especially those gathered at a birth—and by the 1560s shifted to idle chatter and rumours.",
+    "sourceUrl": "https://www.etymonline.com/word/gossip"
+  },
+  "quiz": {
+    "question": "On 20 December 1999, which European country transferred sovereignty of Macau to China?",
+    "options": [
+      "Spain",
+      "Portugal",
+      "France",
+      "The Netherlands"
+    ],
+    "correctIndex": 1,
+    "explanation": "Portugal handed Macau back to the People's Republic of China on 20 December 1999 after 442 years of Portuguese administration."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Solstice Daylight Gain",
+    "prompt": "At a winter observatory, daylight increases by 3 minutes each day after the shortest day. If the shortest day has 450 minutes of daylight, how many minutes of daylight will there be 4 days later?",
+    "hints": [
+      "Multiply the daily gain of 3 minutes by 4 days.",
+      "Add 12 minutes to 450 minutes."
+    ],
+    "answer": "462",
+    "acceptedAnswers": ["462", "462 minutes"],
+    "explanation": "Over 4 days, daylight increases by 4 × 3 = 12 minutes, giving 450 + 12 = 462 minutes."
+  },
+  "wordGame": {
+    "answer": "EARTH",
+    "hint": "Our planet, whose 23.44° axial tilt brings about the seasons."
+  }
+}

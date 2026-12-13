@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-19",
+  "status": "draft",
+  "generatedBy": "agent-research-v1",
+  "onThisDay": {
+    "events": [
+      {
+        "year": 1932,
+        "text": {
+          "tr-TR": "BBC Dünya Servisi, 'BBC Empire Service' adıyla Daventry'deki kısa dalga vericilerinden ilk uluslararası radyo yayınını başlattı.",
+          "en-US": "The BBC World Service began broadcasting as the BBC Empire Service, transmitting shortwave radio programs from Daventry, England.",
+          "en-GB": "The BBC World Service launched as the BBC Empire Service, beginning shortwave radio broadcasts from Daventry in Northamptonshire."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/BBC_World_Service"
+      },
+      {
+        "year": 1972,
+        "text": {
+          "tr-TR": "NASA'nın Ay'a düzenlenen son insanlı görevi Apollo 17, Büyük Okyanus'a iniş yaparak başarıyla tamamlandı.",
+          "en-US": "Apollo 17 splashed down in the South Pacific Ocean, concluding NASA's final crewed mission to the Moon.",
+          "en-GB": "Apollo 17 splashed down in the South Pacific Ocean, bringing NASA's final crewed mission to the Moon to a close."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Apollo_17"
+      },
+      {
+        "year": 1984,
+        "text": {
+          "tr-TR": "Birleşik Krallık ve Çin, Hong Kong'un egemenliğinin 1997'de Çin'e devredilmesini öngören Çin-Britanya Ortak Bildirisi'ni Pekin'de imzaladı.",
+          "en-US": "The United Kingdom and China signed the Sino-British Joint Declaration in Beijing, setting the terms for Hong Kong's 1997 handover.",
+          "en-GB": "The United Kingdom and China signed the Sino-British Joint Declaration in Beijing, establishing the framework for Hong Kong's 1997 handover."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sino-British_Joint_Declaration"
+      }
+    ],
+    "births": [
+      {
+        "year": 1852,
+        "name": "Albert A. Michelson",
+        "note": {
+          "tr-TR": "Işık hızı ölçümleriyle tanınan Nobel Fizik Ödüllü Amerikalı fizikçi.",
+          "en-US": "American physicist and Nobel Prize laureate renowned for measuring the speed of light.",
+          "en-GB": "American physicist and Nobel Prize laureate famed for his precision measurements of the speed of light."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Albert_A._Michelson"
+      },
+      {
+        "year": 1915,
+        "name": "Édith Piaf",
+        "note": {
+          "tr-TR": "'La Vie en rose' ile hafızalara kazınan efsanevi Fransız şarkıcı.",
+          "en-US": "Iconic French singer celebrated worldwide for songs including 'La Vie en rose'.",
+          "en-GB": "Renowned French chanteuse celebrated for classics such as 'La Vie en rose'."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C3%89dith_Piaf"
+      }
+    ],
+    "deaths": [
+      {
+        "year": 1848,
+        "name": "Emily Brontë",
+        "note": {
+          "tr-TR": "'Uğultulu Tepeler' (Wuthering Heights) romanının yazarı İngiliz romancı ve şair.",
+          "en-US": "English novelist and poet best known for her classic novel Wuthering Heights.",
+          "en-GB": "English novelist and poet best remembered for Wuthering Heights."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Emily_Bront%C3%AB"
+      },
+      {
+        "year": 1915,
+        "name": "Alois Alzheimer",
+        "note": {
+          "tr-TR": "Kendi adını taşıyan nörolojik hastalığı tanımlayan Alman psikiyatrist ve nöropatolog.",
+          "en-US": "German psychiatrist and neuropathologist who identified the neurodegenerative condition later named Alzheimer's disease.",
+          "en-GB": "German psychiatrist and neuropathologist who first described the form of dementia that bears his name."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Alois_Alzheimer"
+      }
+    ]
+  },
+  "scienceFact": {
+    "category": "Atmospheric Physics",
+    "sourceName": "Wikipedia · Lightning / NOAA NWS",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lightning",
+    "text": {
+      "tr-TR": {
+        "title": "Yıldırım kanalı Güneş'in yüzeyinden yaklaşık 5 kat daha sıcaktır",
+        "summary": "Bir yıldırım boşalması sırasında elektrik akımı, içinden geçtiği dar hava kanalını mikrosaniyeler içinde yaklaşık 30.000 K (yaklaşık 30.000 °C / 50.000 °F) sıcaklığa kadar ısıtarak plazmaya dönüştürür. Güneş'in görünür yüzeyi olan fotosferin sıcaklığı ise yaklaşık 5.778 K (5.500 °C) düzeyindedir.",
+        "whyItMatters": "Havanın bu ani ve aşırı ısınması şok dalgası yaratarak gök gürültüsünü oluşturur; ancak yıldırım kanalı çok ince ve kısa ömürlü olduğu için toplam ısı enerjisi Güneş ile kıyaslanamayacak kadar küçüktür."
+      },
+      "en-US": {
+        "title": "A lightning channel is roughly five times hotter than the Sun's surface",
+        "summary": "During a lightning return stroke, electric current superheats a narrow channel of air into plasma at roughly 30,000 K (about 50,000 °F or 27,700–30,000 °C). By comparison, the Sun's visible surface—the photosphere—sits at about 5,778 K (roughly 10,000 °F or 5,500 °C).",
+        "whyItMatters": "That instantaneous heating causes the surrounding air to expand explosively, producing thunder—yet because a bolt is razor-thin and lasts microseconds, its total thermal energy is tiny next to the Sun."
+      },
+      "en-GB": {
+        "title": "A lightning channel is around five times hotter than the Sun's surface",
+        "summary": "During a lightning strike, electric current superheats a narrow channel of air into plasma at roughly 30,000 K (around 28,000–30,000 °C). By contrast, the Sun's visible surface—the photosphere—averages about 5,778 K (roughly 5,500 °C).",
+        "whyItMatters": "This rapid thermal expansion creates the shockwave we hear as thunder, though a bolt's microscopic width and microsecond lifespan mean it carries far less total heat energy than the Sun."
+      }
+    }
+  },
+  "geography": {
+    "countryCode": "JO",
+    "coordinates": {
+      "lat": 30.3286,
+      "lng": 35.4419
+    },
+    "sourceUrl": "https://en.wikipedia.org/wiki/Petra",
+    "text": {
+      "tr-TR": {
+        "place": "Petra",
+        "region": "Ürdün · Güney Levant",
+        "summary": "MÖ 4. yüzyıldan itibaren Nabatilerin başkenti olan Petra, güney Ürdün'deki pembe kumtaşı kayalıklarına oyulmuş görkemli yapılarıyla 'Gül Şehri' olarak bilinir. Kervan ticaret yollarının kesişiminde kurulan kent, gelişmiş su kanalı ve sarnıç sistemleriyle çöl ortasında gelişmiştir.",
+        "funFact": "UNESCO Dünya Mirası Listesi'ndeki kente doğudan girilen dar El-Siq kanyonu, ziyaretçileri doğrudan kaya cephesine oyulmuş ünlü El-Hazne (Hazine) yapısının önüne çıkarır."
+      },
+      "en-US": {
+        "place": "Petra",
+        "region": "Jordan · Southern Levant",
+        "summary": "Established as early as the 4th century BC as the capital of the Nabataean Kingdom, Petra is nicknamed the 'Rose City' for the pinkish sandstone cliffs into which its monuments are carved. Ingenious Nabataean water conduits and cisterns sustained a thriving caravan hub in an arid desert.",
+        "funFact": "Visitors approach the UNESCO World Heritage site through the Siq, a narrow natural gorge that opens dramatically onto the rock-carved facade of Al-Khazneh (The Treasury)."
+      },
+      "en-GB": {
+        "place": "Petra",
+        "region": "Jordan · Southern Levant",
+        "summary": "Founded as early as the 4th century BC as the Nabataean capital, Petra is known as the 'Rose City' after the rose-tinted sandstone cliffs into which its tombs and temples are hewn. Sophisticated water-harvesting channels allowed this desert caravan hub to flourish.",
+        "funFact": "The main eastern approach leads through the Siq, a narrow winding gorge that reveals the carved facade of Al-Khazneh (The Treasury) at its exit."
+      }
+    }
+  }
+}

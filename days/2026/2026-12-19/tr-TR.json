@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-19",
+  "locale": "tr-TR",
+  "word": {
+    "term": "azim",
+    "pronunciation": "a-zim",
+    "partOfSpeech": "isim",
+    "definition": "Bir işteki engelleri yenme kararlılığı, sebat.",
+    "example": "Yıllar süren zorluklara rağmen hedefinden vazgeçmeden büyük bir azimle çalıştı.",
+    "origin": "Arapça 'ʿazm' (kesin niyet, kararlılık) sözcüğünden Türkçeye geçmiştir.",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "idiom": {
+    "expression": "kılı kırk yarmak",
+    "meaning": "Titiz ve ayrıntılı bir biçimde incelemek, önemle üstünde durmak.",
+    "example": "Sözleşmedeki her maddeyi tek tek okuyarak adeta kılı kırk yardı.",
+    "origin": "Bir kılı kırk parçaya bölmeye çalışmak gibi olağanüstü bir dikkat ve titizlik gerektiren benzetmeden Türkçeye yerleşmiştir.",
+    "equivalentInOtherLang": "split hairs / go over with a fine-toothed comb",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "proverb": {
+    "text": "Bin bilsen de bir bilene danış",
+    "meaning": "Bir kişi bir konuyu ne kadar iyi bilirse bilsin, kendisinden daha deneyimli veya bilgili birine danışmaktan zarar görmez; karar öncesi görüş almak önemlidir.",
+    "usage": "Önemli kararlarda tek başına hareket etmek yerine uzman veya deneyimli kişilerin fikrini almanın değerini vurgulamak için kullanılır.",
+    "equivalentInOtherLang": "Two heads are better than one",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "quote": {
+    "text": "İnsan alemde hayal ettiği müddetçe yaşar.",
+    "author": "Yahya Kemal Beyatlı",
+    "authorNote": "Türk şair, yazar ve diplomat (1884–1958)",
+    "sourceUrl": "https://tr.wikiquote.org/wiki/Yahya_Kemal_Beyatl%C4%B1"
+  },
+  "etymology": {
+    "word": "kalem",
+    "rootLanguage": "Arapça (Eski Yunanca kökenli)",
+    "chain": [
+      "Eski Yunanca 'kálamos' (kamış)",
+      "Aramice/Süryanice 'ḳalamos'",
+      "Arapça 'ḳalam' (kamış kalem)",
+      "Türkiye Türkçesi 'kalem'"
+    ],
+    "explanation": "Eski çağlarda yazı yazmak için ucu yontulan kamışlar kullanıldığından, Yunancada 'kamış' anlamına gelen 'kálamos' sözcüğü Aramice ve Arapça üzerinden Türkçeye yazı aracı anlamıyla geçmiştir.",
+    "sourceUrl": "https://www.nisanyansozluk.com/kelime/kalem"
+  },
+  "quiz": {
+    "question": "19 Aralık 1972'de Büyük Okyanus'a inerek tamamlanan Apollo 17 görevi neden tarihî bir öneme sahiptir?",
+    "options": [
+      "Ay yörüngesine gönderilen ilk insansız araçtır",
+      "NASA'nın Ay'a düzenlediği son insanlı görevdir",
+      "Uluslararası Uzay İstasyonu'nun ilk modülünü taşımıştır",
+      "Mars yüzeyine ilk kez iniş yapan araçtır"
+    ],
+    "correctIndex": 1,
+    "explanation": "Eugene Cernan, Ronald Evans ve Harrison Schmitt'ten oluşan Apollo 17 ekibi, 19 Aralık 1972'de Dünya'ya dönerek insanlı Ay programının son görevini tamamladı."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "El-Siq Su Kanalı",
+    "prompt": "Petra'ya giden El-Siq kanyonundaki antik su kanalı boyunca her 120 metrede bir küçük bir dinlendirme havuzu vardır. İlk havuz girişten 120 metre içeride, son havuz ise 1.200 metrelik kanyonun tam çıkışında yer alıyor. Giriş noktasında (0. metrede) havuz yoksa toplam kaç dinlendirme havuzu vardır?",
+    "hints": [
+      "Havuzların bulunduğu konumlar 120'nin katlarıdır: 120, 240, ..., 1200.",
+      "1.200 sayısını 120'ye bölerek kaç adet aralık olduğunu bulabilirsin."
+    ],
+    "answer": "10",
+    "acceptedAnswers": ["10", "on"],
+    "explanation": "1.200 / 120 = 10 olduğu için 120. metreden başlayıp 1.200. metrede biten toplam 10 dinlendirme havuzu vardır."
+  },
+  "wordGame": {
+    "answer": "PETRA",
+    "hint": "Ürdün'de pembe kumtaşı kayalıklarına oyulmuş yapılarıyla ünlü antik Nabati kenti."
+  }
+}

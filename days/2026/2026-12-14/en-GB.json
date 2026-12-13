@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-14",
+  "locale": "en-GB",
+  "word": {
+    "term": "gobsmacked",
+    "pronunciation": "/ˈɡɒb.smækt/",
+    "partOfSpeech": "adjective (British informal)",
+    "definition": "So astonished or shocked that you cannot speak.",
+    "example": "He was completely gobsmacked when his local team won the cup.",
+    "origin": "From British dialect 'gob' (mouth, of Celtic origin) plus 'smacked', recorded in print in England from 1925.",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/gobsmacked"
+  },
+  "idiom": {
+    "expression": "a storm in a teacup",
+    "meaning": "A great deal of unnecessary anger or worry about a trivial matter.",
+    "example": "The argument over the office kettle turned out to be a storm in a teacup.",
+    "origin": "Modern phrasing recorded in 1838 by Scottish novelist Catherine Sinclair, echoing older classical metaphors about waves in a small vessel.",
+    "equivalentInOtherLang": "bir kaşık suda fırtına koparmak",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/a-storm-in-a-teacup"
+  },
+  "proverb": {
+    "text": "Don't put all your eggs in one basket",
+    "meaning": "Do not depend for your success on a single plan, person, or investment.",
+    "usage": "Used as practical advice to spread risk across multiple options rather than relying on one.",
+    "equivalentInOtherLang": "Bütün yumurtaları aynı sepete koyma",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/put-all-your-eggs-in-one-basket"
+  },
+  "quote": {
+    "text": "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.",
+    "author": "Jane Austen",
+    "authorNote": "English novelist, opening line of 'Pride and Prejudice' (1813)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Jane_Austen"
+  },
+  "etymology": {
+    "word": "marmalade",
+    "rootLanguage": "Portuguese via Middle French",
+    "chain": [
+      "Ancient Greek 'melimēlon' (sweet apple)",
+      "Portuguese 'marmelada' (quince jelly)",
+      "English 'marmalade'"
+    ],
+    "explanation": "Entered English in the 1530s via Middle French from Portuguese 'marmelada', originally a preserve made from quince ('marmelo') before expanding to citrus.",
+    "sourceUrl": "https://www.etymonline.com/word/marmalade"
+  },
+  "quiz": {
+    "question": "On 14 December 1911, which Norwegian explorer led the first expedition to reach the geographic South Pole?",
+    "options": [
+      "Robert Falcon Scott",
+      "Roald Amundsen",
+      "Ernest Shackleton",
+      "Fridtjof Nansen"
+    ],
+    "correctIndex": 1,
+    "explanation": "Roald Amundsen and his four companions reached the geographic South Pole on 14 December 1911, 33 days ahead of Robert Falcon Scott's British expedition."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Polar Sled Progress",
+    "prompt": "A polar sled team covers 24 kilometres on day one and increases its daily distance by 3 kilometres each subsequent day (24 km, 27 km, 30 km, and so on). How many kilometres does the team travel in total over the first 5 days?",
+    "hints": [
+      "List the distances for all 5 days and add them together.",
+      "With a constant increase, the 5-day total is 5 times the middle (day 3) distance."
+    ],
+    "answer": "150",
+    "acceptedAnswers": ["150", "150 km", "150 kilometres", "150 kilometers"],
+    "explanation": "The daily distances are 24, 27, 30, 33, and 36 kilometres, which sum to 5 × 30 = 150 kilometres."
+  },
+  "wordGame": {
+    "answer": "POLAR",
+    "hint": "Relating to the Earth's poles, such as the South Pole reached by Roald Amundsen on 14 December 1911."
+  }
+}

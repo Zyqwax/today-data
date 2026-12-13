@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-17",
+  "locale": "en-GB",
+  "word": {
+    "term": "brolly",
+    "pronunciation": "/ˈbrɒl.i/",
+    "partOfSpeech": "noun (British informal)",
+    "definition": "An informal British word for an umbrella.",
+    "example": "You'd better grab a brolly before heading out—the forecast says drizzle all afternoon.",
+    "origin": "Recorded in Britain from the early 1870s as a colloquial clipping and alteration of 'umbrella' with the diminutive '-y' suffix.",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/brolly"
+  },
+  "idiom": {
+    "expression": "the full monty",
+    "meaning": "Everything that is available, needed, or expected; the complete set or the works.",
+    "example": "On Sunday mornings the café serves the full monty—eggs, bacon, sausages, toast, and beans.",
+    "origin": "Origin is uncertain; it first appeared in British print in the 1980s, with popular theories linking it to tailor Sir Montague Burton's full three-piece suits or Field Marshal Montgomery's hearty breakfasts.",
+    "equivalentInOtherLang": "tam teşekküllü / eksiksiz her şey",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/the-full-monty"
+  },
+  "proverb": {
+    "text": "Still waters run deep",
+    "meaning": "People who appear quiet, calm, or reserved on the surface often have complex thoughts, strong feelings, or deep knowledge.",
+    "usage": "Said of someone who speaks little in meetings yet surprises everyone with thoughtful insight.",
+    "equivalentInOtherLang": "Sakin görünenin içi derindir",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/still-waters-run-deep"
+  },
+  "quote": {
+    "text": "Who controls the past controls the future: who controls the present controls the past.",
+    "author": "George Orwell",
+    "authorNote": "English novelist and essayist, from 'Nineteen Eighty-Four' (1949)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/George_Orwell"
+  },
+  "etymology": {
+    "word": "shampoo",
+    "rootLanguage": "Hindi / Sanskrit",
+    "chain": [
+      "Sanskrit 'capayati' (pounds, kneads)",
+      "Hindi 'chā̃pō' (imperative of 'chā̃pnā', to press or knead muscles)",
+      "Anglo-Indian English 'shampoo' (1762, body massage)"
+    ],
+    "explanation": "Entered English in 1762 from Hindi 'chā̃pō' meaning 'to press or knead' as a term for a therapeutic body massage; the modern sense of lathering and washing hair emerged by 1860.",
+    "sourceUrl": "https://www.etymonline.com/word/shampoo"
+  },
+  "quiz": {
+    "question": "On 17 December 1903, how long did the fourth and longest flight of the Wright Flyer—piloted by Wilbur Wright—last?",
+    "options": [
+      "12 seconds",
+      "35 seconds",
+      "59 seconds",
+      "2 minutes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Orville Wright's initial hop lasted 12 seconds (36.6 metres), while Wilbur Wright's fourth flight covered 260 metres (852 feet) in 59 seconds."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Headwind and Tailwind",
+    "prompt": "A light propeller aircraft flies 360 km against a steady headwind in 3 hours. On the return leg of 360 km with the same wind behind it as a tailwind, the flight takes 2 hours. What is the aircraft's airspeed in still air (in km/h)?",
+    "hints": [
+      "Work out the ground speed in each direction: 360 / 3 = 120 km/h and 360 / 2 = 180 km/h.",
+      "The still-air speed is the average of the two ground speeds."
+    ],
+    "answer": "150",
+    "acceptedAnswers": [
+      "150",
+      "150 km/h",
+      "150 kmh",
+      "150 kph"
+    ],
+    "explanation": "With aircraft speed p and wind speed w: p − w = 360 / 3 = 120 km/h and p + w = 360 / 2 = 180 km/h. Adding them gives 2p = 300, so p = 150 km/h (and the wind is 30 km/h)."
+  },
+  "wordGame": {
+    "answer": "GLIDE",
+    "hint": "To fly smoothly through the air without engine power, relying on wing lift."
+  }
+}

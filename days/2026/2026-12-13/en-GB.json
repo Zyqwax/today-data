@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-13",
+  "locale": "en-GB",
+  "word": {
+    "term": "knackered",
+    "pronunciation": "/ˈnæk.əd/",
+    "partOfSpeech": "adjective (British informal)",
+    "definition": "Extremely tired and exhausted; or, of an object or machine, worn out and broken.",
+    "example": "After staying up past midnight to watch the Geminids, he was completely knackered the next morning.",
+    "origin": "British slang originally linked to 'knacker' (someone who buys old or worn-out horses), extended in the 19th–20th centuries to mean exhausted or broken.",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/knackered"
+  },
+  "idiom": {
+    "expression": "Bob's your uncle",
+    "meaning": "Used at the end of instructions to mean 'and there you have it—it's done quickly and easily.'",
+    "example": "Just tighten that final screw, flip the switch, and Bob's your uncle—the lamp works.",
+    "origin": "Exact origin is uncertain: popular tradition links it to Prime Minister Lord Salisbury ('Bob') appointing his nephew Arthur Balfour in 1887, though the earliest known print examples date from the 1920s.",
+    "equivalentInOtherLang": "işte bu kadar basit",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/bob-s-your-uncle"
+  },
+  "proverb": {
+    "text": "Every cloud has a silver lining",
+    "meaning": "Every difficult or unpleasant situation contains some positive aspect or hopeful outcome.",
+    "usage": "Said to comfort someone going through a setback or delay.",
+    "equivalentInOtherLang": "Her şerde bir hayır vardır",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/every-cloud-has-a-silver-lining"
+  },
+  "quote": {
+    "text": "We shape our buildings, thereafter they shape us.",
+    "author": "Winston Churchill",
+    "authorNote": "British Prime Minister, House of Commons speech on rebuilding the Commons Chamber (28 October 1943)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Winston_Churchill"
+  },
+  "etymology": {
+    "word": "curfew",
+    "rootLanguage": "Old French",
+    "chain": [
+      "Old French 'cuevrefeu' (cover fire)",
+      "Anglo-French 'coeverfu'",
+      "Middle English 'curfeu'",
+      "Modern English 'curfew'"
+    ],
+    "explanation": "Entered English in the early 14th century from Old French 'cuevrefeu' ('cover fire'), referring to the medieval evening bell signalling townsfolk to bank their hearth fires for the night to prevent house fires.",
+    "sourceUrl": "https://www.etymonline.com/word/curfew"
+  },
+  "quiz": {
+    "question": "Which type of astronomical object produces the annual Geminid meteor shower?",
+    "options": [
+      "A long-period icy comet",
+      "A rocky Apollo asteroid (3200 Phaethon)",
+      "A moon orbiting Jupiter",
+      "A dwarf planet in the Kuiper Belt"
+    ],
+    "correctIndex": 1,
+    "explanation": "Whereas most meteor showers are spawned by comets, the Geminids come from 3200 Phaethon, a rocky Apollo asteroid discovered in 1983."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Geminid Skywatch Count",
+    "prompt": "Watching the Geminid meteor shower, an astronomer counts 24 meteors in the first hour. In each of the following two hours, the hourly count rises by 50% over the previous hour. How many meteors does she count in total across the 3 hours?",
+    "hints": [
+      "In the second hour, add 50% of 24 (12) to 24.",
+      "In the third hour, add 50% of the second hour's count, then total all three hours."
+    ],
+    "answer": "114",
+    "acceptedAnswers": ["114", "114 meteors"],
+    "explanation": "Hour 1: 24. Hour 2: 24 + 12 = 36. Hour 3: 36 + 18 = 54. Total across 3 hours: 24 + 36 + 54 = 114 meteors."
+  },
+  "wordGame": {
+    "answer": "KARST",
+    "hint": "Limestone landscape type that forms the towering islets of Hạ Long Bay."
+  }
+}

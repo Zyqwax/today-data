@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-16",
+  "status": "draft",
+  "generatedBy": "agent-research-v1",
+  "onThisDay": {
+    "events": [
+      {
+        "year": 1773,
+        "text": {
+          "tr-TR": "Boston Çay Partisi eyleminde Özgürlüğün Oğulları üyeleri, Doğu Hindistan Şirketi'ne ait 342 sandık çayı Boston Limanı'na dökerek Çay Yasası'nı protesto etti.",
+          "en-US": "In the Boston Tea Party, members of the Sons of Liberty dumped 342 chests of East India Company tea into Boston Harbor to protest the Tea Act.",
+          "en-GB": "During the Boston Tea Party, members of the Sons of Liberty tipped 342 chests of East India Company tea into Boston Harbour to protest against the Tea Act."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Boston_Tea_Party"
+      },
+      {
+        "year": 1944,
+        "text": {
+          "tr-TR": "II. Dünya Savaşı'nda Almanya, Ardenler Ormanı üzerinden Batı Cephesi'ndeki son büyük taarruzu olan Bulge Muharebesi'ni başlattı.",
+          "en-US": "During World War II, Germany launched the Battle of the Bulge, its last major offensive on the Western Front, through the Ardennes forest.",
+          "en-GB": "In the Second World War, Germany launched the Battle of the Bulge through the Ardennes forest, its final major offensive on the Western Front."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_the_Bulge"
+      },
+      {
+        "year": 1971,
+        "text": {
+          "tr-TR": "Dakka'da imzalanan teslim belgesiyle Bangladeş Kurtuluş Savaşı ve 1971 Hindistan-Pakistan Savaşı sona erdi; gün Bangladeş'te Zafer Günü olarak kutlanır.",
+          "en-US": "The Pakistani Instrument of Surrender was signed in Dacca (now Dhaka), ending the Bangladesh Liberation War and the Indo-Pakistani War of 1971.",
+          "en-GB": "The Pakistani Instrument of Surrender was signed in Dacca (now Dhaka), bringing the Bangladesh Liberation War and the 1971 Indo-Pakistani War to an end."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pakistani_Instrument_of_Surrender"
+      }
+    ],
+    "births": [
+      {
+        "year": 1775,
+        "name": "Jane Austen",
+        "note": {
+          "tr-TR": "Gurur ve Önyargı ile Sağduyu ve Duyarlılık romanlarıyla tanınan İngiliz yazar.",
+          "en-US": "English novelist celebrated for classics such as Pride and Prejudice and Sense and Sensibility.",
+          "en-GB": "English novelist celebrated for classics including Pride and Prejudice and Sense and Sensibility."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Jane_Austen"
+      },
+      {
+        "year": 1917,
+        "name": "Arthur C. Clarke",
+        "note": {
+          "tr-TR": "2001: Bir Uzay Destanı eseriyle tanınan İngiliz bilimkurgu yazarı ve fütürist.",
+          "en-US": "English science fiction writer and futurist best known for 2001: A Space Odyssey.",
+          "en-GB": "English science-fiction author and futurist best known for 2001: A Space Odyssey."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Arthur_C._Clarke"
+      }
+    ],
+    "deaths": [
+      {
+        "year": 1921,
+        "name": "Camille Saint-Saëns",
+        "note": {
+          "tr-TR": "Hayvanlar Karnavalı süitiyle tanınan Fransız besteci, orgcu ve piyanist.",
+          "en-US": "French Romantic composer, organist, and pianist renowned for The Carnival of the Animals.",
+          "en-GB": "French Romantic composer, organist, and pianist renowned for The Carnival of the Animals."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Camille_Saint-Sa%C3%ABns"
+      }
+    ]
+  },
+  "scienceFact": {
+    "category": "Marine Biology",
+    "sourceName": "Wikipedia · Octopus",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Octopus",
+    "text": {
+      "tr-TR": {
+        "title": "Ahtapotların üç kalbi ve bakır temelli mavi kanı vardır",
+        "summary": "Ahtapotların dolaşım sisteminde üç kalp bulunur: İki solungaç kalbi oksijensiz kanı solungaçlara pompalarken, bir ana (sistemik) kalp oksijenlenmiş kanı vücuda dağıtır; yüzerken bu ana kalp geçici olarak durur. Kanları ise insanlardaki demir temelli hemoglobin yerine bakır içeren hemosiyanin proteini taşıdığı için oksijenle bağlandığında mavi görünür.",
+        "whyItMatters": "Hemosiyanin, soğuk ve oksijeni düşük derin deniz sularında oksijen taşımada hemoglobinden daha verimli çalışır; bu da ahtapotların zorlu deniz yaşamına uyumunu açıklar."
+      },
+      "en-US": {
+        "title": "Octopuses have three hearts and copper-based blue blood",
+        "summary": "An octopus circulates blood with three hearts: two branchial hearts pump deoxygenated blood through the gills, while one systemic heart delivers oxygenated blood to the body—pausing briefly whenever the animal swims. Instead of iron-based hemoglobin, octopus blood uses copper-rich hemocyanin, which turns blue when oxygenated.",
+        "whyItMatters": "Hemocyanin binds and releases oxygen more effectively than hemoglobin in cold, low-oxygen ocean water, helping octopuses thrive in deep-sea habitats."
+      },
+      "en-GB": {
+        "title": "Octopuses have three hearts and copper-based blue blood",
+        "summary": "An octopus relies on three hearts: two branchial hearts pump deoxygenated blood through the gills, and one systemic heart circulates oxygenated blood to the rest of the body—temporarily stopping when it swims. Rather than iron-based haemoglobin, its blood uses copper-containing haemocyanin, turning blue when oxygenated.",
+        "whyItMatters": "Haemocyanin transports oxygen more effectively than haemoglobin in cold, low-oxygen marine environments, explaining how octopuses thrive in deep waters."
+      }
+    }
+  },
+  "geography": {
+    "countryCode": "AU",
+    "coordinates": {
+      "lat": -25.345,
+      "lng": 131.0361
+    },
+    "sourceUrl": "https://en.wikipedia.org/wiki/Uluru",
+    "text": {
+      "tr-TR": {
+        "place": "Uluru",
+        "region": "Kuzey Toprakları · Avustralya",
+        "summary": "Avustralya'nın merkezindeki çölde yükselen devasa kumtaşı monolit Uluru, çevresindeki ovadan 348 metre yükselir ve deniz seviyesinden 863 metre yüksekliğe ulaşır. Yerel Anangu halkı için kutsal bir alan olan kaya oluşumu, UNESCO Dünya Mirası Listesi'nde yer alır.",
+        "funFact": "Kayaçtaki demir minerallerinin yüzeyde oksitlenmesi nedeniyle Uluru, gün doğumu ve gün batımında koyu turuncudan kızıla dönen çarpıcı renk değişimleri sergiler."
+      },
+      "en-US": {
+        "place": "Uluru",
+        "region": "Northern Territory · Australia",
+        "summary": "Rising abruptly from central Australia's arid plain, Uluru is a massive sandstone monolith standing 348 meters above the surrounding desert and 863 meters above sea level. Sacred to the local Anangu people, it is a UNESCO World Heritage site.",
+        "funFact": "Because iron-bearing minerals in its arkose sandstone oxidize at the surface, Uluru appears to glow from deep orange to vivid red at sunrise and sunset."
+      },
+      "en-GB": {
+        "place": "Uluru",
+        "region": "Northern Territory · Australia",
+        "summary": "Rising steeply from the arid plain of central Australia, Uluru is an enormous sandstone monolith reaching 348 metres above the surrounding desert and 863 metres above sea level. Sacred to the local Anangu people, it is a UNESCO World Heritage site.",
+        "funFact": "Surface oxidation of iron minerals in the sandstone gives Uluru its striking colour shifts, glowing from burnt orange to deep red at dawn and dusk."
+      }
+    }
+  }
+}

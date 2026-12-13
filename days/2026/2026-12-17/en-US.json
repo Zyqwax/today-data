@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-17",
+  "locale": "en-US",
+  "word": {
+    "term": "candor",
+    "pronunciation": "/ˈkæn.dər/",
+    "partOfSpeech": "noun",
+    "definition": "Unreserved, honest, or sincere expression; forthrightness in speech or attitude.",
+    "example": "Colleagues appreciated the candor with which she addressed the project's delays.",
+    "origin": "Borrowed via French 'candeur' from Latin 'candor' (brightness, whiteness, fairness), derived from 'candēre' (to shine).",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/candor"
+  },
+  "idiom": {
+    "expression": "cut corners",
+    "meaning": "To do something in the quickest, easiest, or cheapest way, often by skipping important steps and compromising quality or safety.",
+    "example": "Cutting corners during code review usually creates twice as much debugging work later.",
+    "origin": "Originated in the 19th century from literal carriage driving and navigation—steering tightly around a corner rather than taking the full, proper turn.",
+    "equivalentInOtherLang": "kolaya kaçmak / işten çalmak",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/cut%20corners"
+  },
+  "proverb": {
+    "text": "Where there's a will, there's a way",
+    "meaning": "If someone is determined enough to achieve a goal, they will find a method to overcome obstacles and succeed.",
+    "usage": "Used to encourage persistence when facing a tough technical challenge or tight deadline.",
+    "equivalentInOtherLang": "Azmin elinden hiçbir şey kurtulmaz",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/where-there-s-a-will-there-s-a-way"
+  },
+  "quote": {
+    "text": "The mass of men lead lives of quiet desperation.",
+    "author": "Henry David Thoreau",
+    "authorNote": "American essayist and philosopher, from 'Walden' (1854)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Henry_David_Thoreau"
+  },
+  "etymology": {
+    "word": "boycott",
+    "rootLanguage": "Irish English (eponym)",
+    "chain": [
+      "Captain Charles C. Boycott (English land agent in Ireland, 1880)",
+      "Irish Land League ostracism campaign",
+      "English 'boycott'"
+    ],
+    "explanation": "Coined in 1880 after the Irish Land League organized total social and economic isolation against land agent Captain Charles C. Boycott when he refused to lower rents and evicted tenant farmers in County Mayo.",
+    "sourceUrl": "https://www.etymonline.com/word/boycott"
+  },
+  "quiz": {
+    "question": "On December 17, 1903, how long did the fourth and longest flight of the Wright Flyer—piloted by Wilbur Wright—last?",
+    "options": [
+      "12 seconds",
+      "35 seconds",
+      "59 seconds",
+      "2 minutes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Orville Wright's first flight lasted 12 seconds (120 feet), whereas Wilbur Wright's fourth flight covered 852 feet (260 meters) in 59 seconds."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Headwind and Tailwind",
+    "prompt": "A small propeller plane flies 360 miles against a steady headwind in 3 hours. Flying back along the same 360-mile route with the same wind now behind it as a tailwind, the trip takes 2 hours. What is the plane's speed in still air (in mph)?",
+    "hints": [
+      "Find the ground speed each way: 360 / 3 = 120 mph against the wind, and 360 / 2 = 180 mph with the wind.",
+      "The still-air speed sits halfway between the headwind and tailwind ground speeds."
+    ],
+    "answer": "150",
+    "acceptedAnswers": [
+      "150",
+      "150 mph",
+      "150 miles per hour"
+    ],
+    "explanation": "With p as plane speed and w as wind speed: p − w = 360 / 3 = 120 mph, and p + w = 360 / 2 = 180 mph. Adding the equations gives 2p = 300, so p = 150 mph (with a 30 mph wind)."
+  },
+  "wordGame": {
+    "answer": "WINGS",
+    "hint": "Airfoil surfaces that kept the Wright Flyer aloft on December 17, 1903."
+  }
+}

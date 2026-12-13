@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-13",
+  "locale": "tr-TR",
+  "word": {
+    "term": "dirayet",
+    "pronunciation": "di-ra-yet",
+    "partOfSpeech": "isim",
+    "definition": "İnce şeyleri kavrayış, zekâ, beceriklilik; deneyim ve akılla iş bitirme gücü.",
+    "example": "Kriz anlarında sergilediği dirayet sayesinde ekip kısa sürede toparlandı.",
+    "origin": "Arapça 'dirāya(t)' (bilme, farkında olma) sözcüğünden Türkçeye geçmiştir.",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "idiom": {
+    "expression": "ağzı kulaklarına varmak",
+    "meaning": "Çok sevinmek, sevinci yüzündeki geniş gülümsemeden açıkça belli olmak.",
+    "example": "Beklediği burs haberini alınca sevincinden ağzı kulaklarına vardı.",
+    "origin": "İnsanın aşırı mutlu olduğunda yüzünde beliren geniş gülümsemeyi abartılı biçimde betimleyen deyimleşmiş bir ifadedir.",
+    "equivalentInOtherLang": "grin from ear to ear",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "proverb": {
+    "text": "Ağaç yaş iken eğilir",
+    "meaning": "İnsanlar küçük yaşta kolay eğitilir; kişilik ve alışkanlıklar erken yaşta şekillenir.",
+    "usage": "Çocuk eğitiminin, disiplinin veya erken yaşta kazanılan iyi alışkanlıkların önemini vurgularken kullanılır.",
+    "equivalentInOtherLang": "You can't teach an old dog new tricks",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "quote": {
+    "text": "Dünyada her şey için, maddiyat için, maneviyat için, hayat için, muvaffakiyet için en hakiki mürşit ilimdir, fendir.",
+    "author": "Mustafa Kemal Atatürk",
+    "authorNote": "Türkiye Cumhuriyeti'nin kurucusu ve ilk cumhurbaşkanı (22 Eylül 1924, Samsun konuşması)",
+    "sourceUrl": "https://tr.wikiquote.org/wiki/Mustafa_Kemal_Atat%C3%BCrk"
+  },
+  "etymology": {
+    "word": "kitap",
+    "rootLanguage": "Arapça",
+    "chain": [
+      "Arapça 'kataba' (yazı yazdı)",
+      "Arapça 'kitāb' (yazılı şey, belge)",
+      "Türkiye Türkçesi 'kitap'"
+    ],
+    "explanation": "Arapça yazı yazmak anlamındaki 'kataba' fiilinden türeyen 'kitāb' sözcüğünden alıntıdır; Sami dillerindeki √ktb kökü erken dönemlerde dikiş dikmek ve bağlamak anlamlarıyla da ilişkilendirilmiştir.",
+    "sourceUrl": "https://www.nisanyansozluk.com/kelime/kitap"
+  },
+  "quiz": {
+    "question": "Aralık ortasında zirveye ulaşan Geminid meteor yağmurunun kaynağı olan 3200 Phaethon gök cismi hangi türdendir?",
+    "options": [
+      "Buzlu bir kuyruklu yıldız",
+      "Kayalık bir Apollo asteroidi",
+      "Jüpiter'in bir uydusu",
+      "Cüce gezegen"
+    ],
+    "correctIndex": 1,
+    "explanation": "Çoğu meteor yağmuru kuyruklu yıldızlardan kaynaklansa da Geminid meteor yağmurunun ana cismi 1983'te keşfedilen 3200 Phaethon adlı kayalık bir Apollo asteroididir."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Geminid Gözlem Sayacı",
+    "prompt": "Bir gökbilimci Geminid meteor yağmuru sırasında ilk saat 24 meteor sayıyor. Sonraki iki saatin her birinde meteor sayısı bir önceki saate göre %50 artıyor. 3 saatin sonunda toplam kaç meteor saymış olur?",
+    "hints": [
+      "İkinci saatteki sayıyı bulmak için 24'e yarısını (12) ekle.",
+      "Üçüncü saatteki sayıyı bulmak için ikinci saatin sonucuna yine yarısını ekle ve üç saati topla."
+    ],
+    "answer": "114",
+    "acceptedAnswers": ["114", "114 meteor"],
+    "explanation": "1. saat: 24. 2. saat: 24 + 12 = 36. 3. saat: 36 + 18 = 54. Toplam: 24 + 36 + 54 = 114 meteor."
+  },
+  "wordGame": {
+    "answer": "KAYAN",
+    "hint": "Meteor yağmuru sırasında gökyüzünde iz bırakan '... yıldız' ifadesindeki sözcük."
+  }
+}

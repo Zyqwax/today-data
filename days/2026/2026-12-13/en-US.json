@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-13",
+  "locale": "en-US",
+  "word": {
+    "term": "ephemeral",
+    "pronunciation": "/ɪˈfɛm.ər.əl/",
+    "partOfSpeech": "adjective",
+    "definition": "Lasting a very short time; fleeting or transitory.",
+    "example": "The Geminid meteors are ephemeral streaks of light that vanish in less than a second.",
+    "origin": "From Ancient Greek 'ephēmeros' ('lasting a day', from 'epi-' + 'hēmera' meaning 'day'); entered English in the late 16th century.",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/ephemeral"
+  },
+  "idiom": {
+    "expression": "ballpark figure",
+    "meaning": "A rough numerical estimate or educated guess that is close enough for practical planning.",
+    "example": "I don't have the final invoice yet, but a ballpark figure for the repairs is around $1,200.",
+    "origin": "Derived from American baseball stadiums ('ballparks'); by the mid-20th century, 'in the ballpark' meant within a reasonable range, leading to 'ballpark figure' by the late 1960s.",
+    "equivalentInOtherLang": "yaklaşık tahmin / kaba hesap",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/ballpark"
+  },
+  "proverb": {
+    "text": "Actions speak louder than words",
+    "meaning": "What a person actually does reveals their true intentions and character far better than what they promise.",
+    "usage": "Used to remind someone that follow-through matters more than grand promises.",
+    "equivalentInOtherLang": "Ayinesi iştir kişinin lafa bakılmaz",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/actions-speak-louder-than-words"
+  },
+  "quote": {
+    "text": "Well done is better than well said.",
+    "author": "Benjamin Franklin",
+    "authorNote": "American polymath and Founding Father, from 'Poor Richard's Almanack' (1737)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Benjamin_Franklin"
+  },
+  "etymology": {
+    "word": "salary",
+    "rootLanguage": "Latin",
+    "chain": [
+      "Latin 'sal' (salt)",
+      "Latin 'salarium' (allowance, stipend)",
+      "Old French 'salaire'",
+      "Middle English 'salarie'"
+    ],
+    "explanation": "Entered English in the late 13th century from Anglo-French and Latin 'salarium'—traditionally traced to 'salt-money,' an allowance given to Roman soldiers for purchasing salt.",
+    "sourceUrl": "https://www.etymonline.com/word/salary"
+  },
+  "quiz": {
+    "question": "What kind of celestial body is 3200 Phaethon, the parent object of the annual Geminid meteor shower?",
+    "options": [
+      "An icy long-period comet",
+      "A rocky Apollo asteroid",
+      "A moon of Jupiter",
+      "A Kuiper Belt dwarf planet"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unlike most meteor showers caused by comets, the Geminids originate from 3200 Phaethon, a rocky Apollo asteroid discovered in 1983."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Geminid Skywatch Count",
+    "prompt": "During the Geminid meteor shower, a stargazer spots 24 meteors in her first hour. In each of the next two hours, the count increases by 50% over the previous hour. How many meteors does she spot in total across all 3 hours?",
+    "hints": [
+      "For hour 2, add half of 24 (which is 12) to 24.",
+      "For hour 3, add half of hour 2's count, then sum all three hours."
+    ],
+    "answer": "114",
+    "acceptedAnswers": ["114", "114 meteors"],
+    "explanation": "Hour 1: 24. Hour 2: 24 + 12 = 36. Hour 3: 36 + 18 = 54. Total: 24 + 36 + 54 = 114 meteors."
+  },
+  "wordGame": {
+    "answer": "ORBIT",
+    "hint": "The elliptical path 3200 Phaethon follows around the Sun."
+  }
+}

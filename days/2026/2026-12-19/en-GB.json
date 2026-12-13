@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-19",
+  "locale": "en-GB",
+  "word": {
+    "term": "peckish",
+    "pronunciation": "/ˈpek.ɪʃ/",
+    "partOfSpeech": "adjective (British informal)",
+    "definition": "Slightly hungry; in the mood for a small snack rather than a full meal.",
+    "example": "I'm feeling a bit peckish after that walk—shall we stop for tea and a scone?",
+    "origin": "Recorded around 1785 from the verb 'peck' (to nibble or eat lightly) plus '-ish', literally 'disposed to peck'.",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/peckish"
+  },
+  "idiom": {
+    "expression": "cost a bomb",
+    "meaning": "To be extremely expensive or cost a great deal of money.",
+    "example": "Replacing the Victorian sash windows properly is going to cost a bomb.",
+    "origin": "Emerged in mid-20th-century British slang (around the 1960s), likely drawing on the immense cost of wartime ordnance; exact origin remains uncertain.",
+    "equivalentInOtherLang": "ateş pahası olmak / servete mal olmak",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/cost-a-bomb"
+  },
+  "proverb": {
+    "text": "Absence makes the heart grow fonder",
+    "meaning": "Being separated from someone or something you care about often strengthens your affection for them.",
+    "usage": "Often said when friends, partners, or travellers are apart for a spell.",
+    "equivalentInOtherLang": "Gözden ırak olan gönülde yer eder",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/absence-makes-the-heart-grow-fonder"
+  },
+  "quote": {
+    "text": "If more of us valued food and cheer and song above hoarded gold, it would be a merrier world.",
+    "author": "J. R. R. Tolkien",
+    "authorNote": "English writer and philologist, from 'The Hobbit' (1937)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/J._R._R._Tolkien"
+  },
+  "etymology": {
+    "word": "mortgage",
+    "rootLanguage": "Old French",
+    "chain": [
+      "Old French 'mort' (dead) + 'gage' (pledge)",
+      "Old French 'mort gaige' / 'morgage'",
+      "Middle English 'mortgage'"
+    ],
+    "explanation": "Entered English in the late 14th century from Old French 'mort gaige', literally 'dead pledge'—so called because the pledge dies either when the loan is repaid or when default forfeits the property.",
+    "sourceUrl": "https://www.etymonline.com/word/mortgage"
+  },
+  "quiz": {
+    "question": "Which international broadcaster launched on 19 December 1932 from Daventry as the BBC Empire Service?",
+    "options": [
+      "BBC Radio 4",
+      "BBC World Service",
+      "Channel 4",
+      "ITV News"
+    ],
+    "correctIndex": 1,
+    "explanation": "The BBC Empire Service began shortwave broadcasts from Daventry on 19 December 1932 and later became the BBC World Service."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Counting the Thunder",
+    "prompt": "A storm watcher sees a flash of lightning and hears the thunder 12 seconds later. Taking the speed of sound in air as roughly 1 kilometre every 3 seconds, approximately how many kilometres away did the lightning strike?",
+    "hints": [
+      "Divide the 12-second delay by 3 seconds per kilometre.",
+      "12 ÷ 3 gives the approximate distance in kilometres."
+    ],
+    "answer": "4",
+    "acceptedAnswers": ["4", "4 km", "4 kilometres", "four", "four kilometres"],
+    "explanation": "At roughly 3 seconds per kilometre, a 12-second gap between flash and thunder places the strike about 12 ÷ 3 = 4 kilometres away."
+  },
+  "wordGame": {
+    "answer": "FLASH",
+    "hint": "Sudden burst of light from a lightning channel hotter than the Sun's surface."
+  }
+}

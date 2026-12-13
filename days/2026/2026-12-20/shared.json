@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-20",
+  "status": "draft",
+  "generatedBy": "agent-research-v1",
+  "onThisDay": {
+    "events": [
+      {
+        "year": 1803,
+        "text": {
+          "tr-TR": "Louisiana Satın Alımı'nın resmî devir töreni New Orleans'ta gerçekleştirildi; Fransa'dan alınan topraklar genç ABD'nin yüzölçümünü iki katına çıkardı.",
+          "en-US": "The formal transfer of the Louisiana Purchase territory from France to the United States took place in New Orleans, doubling the size of the young nation.",
+          "en-GB": "The formal transfer of the Louisiana Purchase territory from France to the United States was completed in New Orleans, doubling the young republic's area."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Louisiana_Purchase"
+      },
+      {
+        "year": 1915,
+        "text": {
+          "tr-TR": "I. Dünya Savaşı'nda Anzak ve Suvla Koyu cephelerindeki son birliklerin tahliyesi şafak öncesi tamamlandı ve Gelibolu Yarımadası'nın bu kesiminden çekilme sona erdi.",
+          "en-US": "During World War I, the final Anzac and Suvla Bay troops evacuated Gallipoli before dawn, completing the withdrawal from those sectors.",
+          "en-GB": "During the First World War, the last Anzac and Suvla Bay parties evacuated Gallipoli before dawn, concluding the withdrawal from those sectors."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Gallipoli_campaign"
+      },
+      {
+        "year": 1999,
+        "text": {
+          "tr-TR": "Portekiz, Makao'nun egemenliğini Çin Halk Cumhuriyeti'ne devretti; 442 yıllık Portekiz yönetimi sona erdi ve Makao Özel İdari Bölgesi kuruldu.",
+          "en-US": "Portugal transferred sovereignty of Macau to the People's Republic of China, ending 442 years of Portuguese rule and establishing a Special Administrative Region.",
+          "en-GB": "Portugal handed sovereignty of Macau over to the People's Republic of China, ending 442 years of Portuguese administration as it became a Special Administrative Region."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Handover_of_Macau"
+      }
+    ],
+    "births": [
+      {
+        "year": 1894,
+        "name": "Robert Menzies",
+        "note": {
+          "tr-TR": "Avustralya'nın 12. ve en uzun süre görev yapan başbakanı.",
+          "en-US": "Australian statesman who served as the 12th Prime Minister of Australia.",
+          "en-GB": "Australian statesman who served as the 12th Prime Minister of Australia."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Robert_Menzies"
+      },
+      {
+        "year": 1998,
+        "name": "Kylian Mbappé",
+        "note": {
+          "tr-TR": "Dünya Kupası şampiyonu Fransız millî futbolcu.",
+          "en-US": "French professional soccer player and World Cup winner.",
+          "en-GB": "French professional footballer and World Cup winner."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9"
+      }
+    ],
+    "deaths": [
+      {
+        "year": 1968,
+        "name": "John Steinbeck",
+        "note": {
+          "tr-TR": "Gazap Üzümleri ve Fareler ve İnsanlar romanlarıyla tanınan Nobel Edebiyat Ödüllü Amerikalı yazar.",
+          "en-US": "Nobel Prize–winning American novelist renowned for The Grapes of Wrath and Of Mice and Men.",
+          "en-GB": "Nobel Prize–winning American novelist celebrated for The Grapes of Wrath and Of Mice and Men."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/John_Steinbeck"
+      }
+    ]
+  },
+  "scienceFact": {
+    "category": "Astronomy",
+    "sourceName": "Wikipedia · Axial tilt",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Axial_tilt",
+    "text": {
+      "tr-TR": {
+        "title": "Mevsimleri yaratan şey Güneş'e uzaklık değil, 23,44°'lik eksen eğikliğidir",
+        "summary": "Dünya'nın dönme ekseni, yörünge düzlemine göre yaklaşık 23,44° eğiktir. Bu eğiklik 41.000 yıllık bir döngü içinde 22,1° ile 24,5° arasında salınır. Aralık gündönümünde (21–22 Aralık) Güney Yarımküre Güneş'e doğru eğilirken Kuzey Yarımküre yılın en kısa gününü yaşar.",
+        "whyItMatters": "Eksen eğikliği olmasaydı Dünya'da mevsimler oluşmaz, ekvator ile kutuplar arasındaki güneş ışığı dağılımı yıl boyunca sabit kalırdı."
+      },
+      "en-US": {
+        "title": "Earth's 23.44° axial tilt—not distance from the Sun—drives the seasons",
+        "summary": "Earth's rotational axis is tilted about 23.44° relative to its orbital plane, oscillating slowly between 22.1° and 24.5° over a roughly 41,000-year cycle. Around the December solstice, the Southern Hemisphere tilts toward the Sun while the Northern Hemisphere experiences its shortest day.",
+        "whyItMatters": "Understanding axial obliquity explains seasonal sunlight shifts and helps paleoclimatologists model long-term ice age cycles."
+      },
+      "en-GB": {
+        "title": "Earth's 23.44° axial tilt—not solar distance—creates the seasons",
+        "summary": "Earth's rotational axis tilts at roughly 23.44° to its orbital plane, varying between 22.1° and 24.5° over a 41,000-year cycle. At the December solstice, the Southern Hemisphere tilts towards the Sun while the Northern Hemisphere has its shortest day of the year.",
+        "whyItMatters": "Tracking axial obliquity explains how sunlight is distributed across latitudes and underpins models of long-term climate cycles."
+      }
+    }
+  },
+  "geography": {
+    "countryCode": "US",
+    "coordinates": {
+      "lat": 36.3000,
+      "lng": -112.7500
+    },
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Canyon",
+    "text": {
+      "tr-TR": {
+        "place": "Büyük Kanyon (Grand Canyon)",
+        "region": "Arizona · Amerika Birleşik Devletleri",
+        "summary": "Kolorado Nehri'nin Arizona'da oyduğu Büyük Kanyon, 446 km uzunluğa, 29 km'ye varan genişliğe ve yaklaşık 1.857 metre derinliğe ulaşır. Dik yamaçları milyonlarca yıllık jeolojik katmanları açık bir kitap gibi sergiler.",
+        "funFact": "Kanyonun en derin tabanında yer alan Vishnu Temel Kayaçları yaklaşık 1,7 ila 1,8 milyar yıl yaşındadır."
+      },
+      "en-US": {
+        "place": "Grand Canyon",
+        "region": "Arizona · United States",
+        "summary": "Carved by the Colorado River in northern Arizona, the Grand Canyon stretches 277 miles long, reaches up to 18 miles wide, and plunges over a mile deep (about 6,093 feet). Its exposed cliffs preserve an extraordinary vertical record of Earth's geology.",
+        "funFact": "At the bottom of the Inner Gorge lie the Vishnu Basement Rocks, metamorphic formations roughly 1.7 to 1.8 billion years old."
+      },
+      "en-GB": {
+        "place": "Grand Canyon",
+        "region": "Arizona · United States",
+        "summary": "Carved by the Colorado River in northern Arizona, the Grand Canyon runs 446 km long, up to 29 km wide, and reaches roughly 1,857 metres in depth. Its sheer walls expose millions of years of layered geological history.",
+        "funFact": "Deep in the Inner Gorge sit the Vishnu Basement Rocks, ancient metamorphic formations dated to around 1.7 to 1.8 billion years ago."
+      }
+    }
+  }
+}

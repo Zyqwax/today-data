@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-15",
+  "locale": "tr-TR",
+  "word": {
+    "term": "hoşgörü",
+    "pronunciation": "hoş-gö-rü",
+    "partOfSpeech": "isim",
+    "definition": "Yapılan yanlış veya kötü davranışları anlayışla karşılayarak affetme, sert ve katı hükümlü olmama, müsamaha, tolerans.",
+    "example": "Farklı görüşlere duyulan hoşgörü, sağlıklı bir tartışma ortamının temelidir.",
+    "origin": "Farsça kökenli 'hoş' (güzel, memnun edici) ile Türkçe 'gör-' fiilinden türemiş 'görü' sözcüğünün birleşiminden oluşmuştur.",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "idiom": {
+    "expression": "dili tutulmak",
+    "meaning": "Sevinç, korku, şaşkınlık vb. sebeplerle birdenbire söz söyleyemez olmak.",
+    "example": "Yıllardır görmediği arkadaşını karşısında görünce bir an dili tutuldu.",
+    "origin": "Türkçe deyim geleneğinde ani duygu yoğunluğunun konuşma yetisini geçici olarak durdurmasını betimleyen mecazlı anlatımdan yerleşmiştir.",
+    "equivalentInOtherLang": "be tongue-tied / struck dumb",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "proverb": {
+    "text": "Sakla samanı, gelir zamanı",
+    "meaning": "Gereksiz görülen şey ileride gerekli olabilir.",
+    "usage": "Bugün önemsiz veya işlevsiz görünen bir eşyayı, bilgiyi ya da imkânı elden çıkarmadan önce tedbirli davranmayı öğütlemek için kullanılır.",
+    "equivalentInOtherLang": "Waste not, want not",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "quote": {
+    "text": "Yaş otuz beş! yolun yarısı eder. Dante gibi ortasındayız ömrün.",
+    "author": "Cahit Sıtkı Tarancı",
+    "authorNote": "Türk şair ve yazar (1910–1956), 'Otuz Beş Yaş' şiirinden",
+    "sourceUrl": "https://tr.wikiquote.org/wiki/Cahit_S%C4%B1tk%C4%B1_Taranc%C4%B1"
+  },
+  "etymology": {
+    "word": "şeker",
+    "rootLanguage": "Sanskritçe / Farsça",
+    "chain": [
+      "Sanskritçe 'śárkarā' (çakıltaşı, kristal şeker)",
+      "Pali 'śakkharā'",
+      "Orta Farsça / Farsça 'şakar'",
+      "Türkiye Türkçesi 'şeker'"
+    ],
+    "explanation": "Sözcüğün kökeni Sanskritçede 'çakıltaşı' ve 'kristal şeker' anlamına gelen 'śárkarā' kelimesine dayanır; Farsça 'şakar' aracılığıyla veya doğrudan Hintçeden Türkçeye geçmiştir (1069 tarihli Kutadgu Bilig'de de 'şakar' biçiminde geçer).",
+    "sourceUrl": "https://www.nisanyansozluk.com/kelime/%C5%9Feker"
+  },
+  "quiz": {
+    "question": "15 Aralık 1970'te başka bir gezegenin yüzeyine yumuşak iniş yaparak Dünya'ya veri ileten ilk uzay aracı olan Venera 7 hangi gezegene inmiştir?",
+    "options": [
+      "Mars",
+      "Venüs",
+      "Merkür",
+      "Jüpiter"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sovyet uzay aracı Venera 7, 15 Aralık 1970'te Venüs'e yumuşak iniş yaparak yüzeyden 23 dakika boyunca veri iletmiştir."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Yüzeyden Veri İletimi",
+    "prompt": "Bir gezegen keşif sondası yüzeyden 23 dakika boyunca veri iletiyor. İlk 8 dakikada dakikada 12 kilobayt, kalan 15 dakikada ise dakikada 8 kilobayt veri gönderiyor. Sonda toplam kaç kilobayt veri iletmiştir? (Sadece sayıyı yaz)",
+    "hints": [
+      "İki ayrı zaman diliminde gönderilen veriyi ayrı ayrı çarpıp toplayabilirsin.",
+      "8 × 12 = 96 ve 15 × 8 = 120."
+    ],
+    "answer": "216",
+    "acceptedAnswers": ["216", "216 KB", "216 kb", "216 kilobayt"],
+    "explanation": "İlk 8 dakikada 8 × 12 = 96 kilobayt, kalan 15 dakikada 15 × 8 = 120 kilobayt veri gönderilir. Toplamda 96 + 120 = 216 kilobayt veri iletilmiş olur."
+  },
+  "wordGame": {
+    "answer": "VENÜS",
+    "hint": "15 Aralık 1970'te Venera 7 uzay aracının yumuşak iniş yaptığı gezegen."
+  }
+}

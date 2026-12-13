@@ -1,0 +1,194 @@
+{
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "region": "TR",
+      "name": { "tr": "Yılbaşı", "en": "New Year's Day" },
+      "type": "public",
+      "note": { "tr": "Resmî tatil.", "en": "Public holiday in Turkey." }
+    },
+    {
+      "date": "2026-03-20",
+      "region": "TR",
+      "name": { "tr": "Ramazan Bayramı (1. Gün)", "en": "Eid al-Fitr (Day 1)" },
+      "type": "religious",
+      "note": { "tr": "19 Mart öğleden sonra arefe; 20–22 Mart bayram.", "en": "3.5-day public holiday in Turkey (20–22 March)." }
+    },
+    {
+      "date": "2026-04-23",
+      "region": "TR",
+      "name": { "tr": "Ulusal Egemenlik ve Çocuk Bayramı", "en": "National Sovereignty and Children's Day" },
+      "type": "public",
+      "note": { "tr": "TBMM'nin açılışının yıl dönümü.", "en": "Commemorates the opening of the Turkish Grand National Assembly in 1920." }
+    },
+    {
+      "date": "2026-05-01",
+      "region": "TR",
+      "name": { "tr": "Emek ve Dayanışma Günü", "en": "Labor and Solidarity Day" },
+      "type": "public",
+      "note": { "tr": "Resmî tatil.", "en": "Public holiday." }
+    },
+    {
+      "date": "2026-05-19",
+      "region": "TR",
+      "name": { "tr": "Atatürk'ü Anma, Gençlik ve Spor Bayramı", "en": "Commemoration of Atatürk, Youth and Sports Day" },
+      "type": "public",
+      "note": { "tr": "19 Mayıs 1919'un yıl dönümü.", "en": "Marks 19 May 1919." }
+    },
+    {
+      "date": "2026-05-27",
+      "region": "TR",
+      "name": { "tr": "Kurban Bayramı (1. Gün)", "en": "Eid al-Adha (Day 1)" },
+      "type": "religious",
+      "note": { "tr": "26 Mayıs öğleden sonra arefe; 27–30 Mayıs bayram.", "en": "4.5-day public holiday in Turkey (27–30 May)." }
+    },
+    {
+      "date": "2026-07-15",
+      "region": "TR",
+      "name": { "tr": "Demokrasi ve Millî Birlik Günü", "en": "Democracy and National Unity Day" },
+      "type": "public",
+      "note": { "tr": "Resmî tatil.", "en": "Public holiday." }
+    },
+    {
+      "date": "2026-08-30",
+      "region": "TR",
+      "name": { "tr": "Zafer Bayramı", "en": "Victory Day" },
+      "type": "public",
+      "note": { "tr": "30 Ağustos 1922 Büyük Taarruz zaferi.", "en": "Commemorates the 1922 Battle of Dumlupınar." }
+    },
+    {
+      "date": "2026-10-29",
+      "region": "TR",
+      "name": { "tr": "Cumhuriyet Bayramı", "en": "Republic Day" },
+      "type": "public",
+      "note": { "tr": "Türkiye Cumhuriyeti'nin ilanının yıl dönümü.", "en": "Marks the proclamation of the Republic of Turkey in 1923." }
+    },
+    {
+      "date": "2026-12-12",
+      "region": "TR",
+      "name": { "tr": "Tutum, Yatırım ve Türk Malları Haftası", "en": "Domestic Goods & Thrift Week" },
+      "type": "observance",
+      "note": { "tr": "12–18 Aralık tarihleri arasında kutlanan geleneksel hafta (Yerli Malı Haftası).", "en": "Traditional week-long observance in Turkey (12–18 December)." }
+    },
+    {
+      "date": "2026-01-01",
+      "region": "US",
+      "name": { "tr": "Yılbaşı", "en": "New Year's Day" },
+      "type": "public",
+      "note": { "tr": "ABD federal tatili.", "en": "U.S. federal holiday." }
+    },
+    {
+      "date": "2026-01-19",
+      "region": "US",
+      "name": { "tr": "Martin Luther King Jr. Günü", "en": "Martin Luther King Jr. Day" },
+      "type": "public",
+      "note": { "tr": "Ocak ayının üçüncü pazartesisi.", "en": "Observed on the third Monday of January." }
+    },
+    {
+      "date": "2026-05-25",
+      "region": "US",
+      "name": { "tr": "Anma Günü (Memorial Day)", "en": "Memorial Day" },
+      "type": "public",
+      "note": { "tr": "Mayıs ayının son pazartesisi.", "en": "Observed on the last Monday of May." }
+    },
+    {
+      "date": "2026-06-19",
+      "region": "US",
+      "name": { "tr": "Juneteenth", "en": "Juneteenth National Independence Day" },
+      "type": "public",
+      "note": { "tr": "ABD'de köleliğin sona erişini anan federal tatil.", "en": "Commemorates the emancipation of enslaved African Americans." }
+    },
+    {
+      "date": "2026-07-04",
+      "region": "US",
+      "name": { "tr": "ABD Bağımsızlık Günü", "en": "Independence Day" },
+      "type": "public",
+      "note": { "tr": "4 Temmuz 1776 Bağımsızlık Bildirgesi.", "en": "Marks the Declaration of Independence (1776)." }
+    },
+    {
+      "date": "2026-09-07",
+      "region": "US",
+      "name": { "tr": "İşçi Bayramı (Labor Day)", "en": "Labor Day" },
+      "type": "public",
+      "note": { "tr": "Eylül ayının ilk pazartesisi.", "en": "First Monday of September." }
+    },
+    {
+      "date": "2026-11-26",
+      "region": "US",
+      "name": { "tr": "Şükran Günü (Thanksgiving)", "en": "Thanksgiving Day" },
+      "type": "public",
+      "note": { "tr": "Kasım ayının dördüncü perşembesi.", "en": "Fourth Thursday of November." }
+    },
+    {
+      "date": "2026-12-25",
+      "region": "US",
+      "name": { "tr": "Noel", "en": "Christmas Day" },
+      "type": "public",
+      "note": { "tr": "ABD federal tatili.", "en": "U.S. federal holiday." }
+    },
+    {
+      "date": "2026-01-01",
+      "region": "GB",
+      "name": { "tr": "Yılbaşı", "en": "New Year's Day" },
+      "type": "public",
+      "note": { "tr": "Birleşik Krallık Bank Holiday.", "en": "UK bank holiday." }
+    },
+    {
+      "date": "2026-04-03",
+      "region": "GB",
+      "name": { "tr": "Kutsal Cuma (Good Friday)", "en": "Good Friday" },
+      "type": "public",
+      "note": { "tr": "Birleşik Krallık Bank Holiday.", "en": "UK bank holiday." }
+    },
+    {
+      "date": "2026-04-06",
+      "region": "GB",
+      "name": { "tr": "Paskalya Pazartesisi", "en": "Easter Monday" },
+      "type": "public",
+      "note": { "tr": "İngiltere, Galler ve Kuzey İrlanda Bank Holiday.", "en": "Bank holiday in England, Wales and Northern Ireland." }
+    },
+    {
+      "date": "2026-05-04",
+      "region": "GB",
+      "name": { "tr": "Mayıs Başı Bank Tatili", "en": "Early May Bank Holiday" },
+      "type": "public",
+      "note": { "tr": "Mayıs ayının ilk pazartesisi.", "en": "First Monday in May." }
+    },
+    {
+      "date": "2026-05-25",
+      "region": "GB",
+      "name": { "tr": "Bahar Bank Tatili", "en": "Spring Bank Holiday" },
+      "type": "public",
+      "note": { "tr": "Mayıs ayının son pazartesisi.", "en": "Last Monday in May." }
+    },
+    {
+      "date": "2026-08-31",
+      "region": "GB",
+      "name": { "tr": "Yaz Bank Tatili", "en": "Summer Bank Holiday" },
+      "type": "public",
+      "note": { "tr": "İngiltere, Galler ve Kuzey İrlanda'da ağustosun son pazartesisi.", "en": "Last Monday in August (England, Wales & NI)." }
+    },
+    {
+      "date": "2026-11-05",
+      "region": "GB",
+      "name": { "tr": "Guy Fawkes Gecesi", "en": "Bonfire Night (Guy Fawkes Night)" },
+      "type": "observance",
+      "note": { "tr": "Birleşik Krallık geleneksel anma gecesi.", "en": "Traditional UK observance." }
+    },
+    {
+      "date": "2026-12-25",
+      "region": "GB",
+      "name": { "tr": "Noel", "en": "Christmas Day" },
+      "type": "public",
+      "note": { "tr": "Birleşik Krallık Bank Holiday.", "en": "UK bank holiday." }
+    },
+    {
+      "date": "2026-12-26",
+      "region": "GB",
+      "name": { "tr": "Boxing Day", "en": "Boxing Day" },
+      "type": "public",
+      "note": { "tr": "Birleşik Krallık Bank Holiday (2026'da hafta sonu nedeniyle 28 Aralık ikame günüdür).", "en": "UK bank holiday (substitute day on 28 December in 2026)." }
+    }
+  ]
+}

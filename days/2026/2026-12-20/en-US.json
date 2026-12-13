@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-20",
+  "locale": "en-US",
+  "word": {
+    "term": "eloquent",
+    "pronunciation": "/ˈɛl.ə.kwənt/",
+    "partOfSpeech": "adjective",
+    "definition": "Marked by forceful and fluent expression, or vividly and movingly expressive.",
+    "example": "She delivered an eloquent defense of public libraries at the town hall meeting.",
+    "origin": "Entered Middle English in the 14th century via Anglo-French from Latin 'ēloquens' ('speaking out fluently'), from 'ē-' ('out') + 'loquī' ('to speak').",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/eloquent"
+  },
+  "idiom": {
+    "expression": "the whole nine yards",
+    "meaning": "Everything; all the way; the full extent or every possible detail of something.",
+    "example": "They served turkey, stuffing, mashed potatoes, cranberry sauce, and pie—the whole nine yards.",
+    "origin": "Its exact origin remains uncertain. Although often linked in folklore to WWII fighter-plane ammunition belts, pre-WWII print uses have debunked that story.",
+    "equivalentInOtherLang": "baştan sona her şey / tam tekmil",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/the%20whole%20nine%20yards"
+  },
+  "proverb": {
+    "text": "When in Rome, do as the Romans do",
+    "meaning": "When visiting another place or culture, you should follow the customs of the people who live there.",
+    "usage": "Used to encourage adaptability and respect for local habits when traveling or joining a new group.",
+    "equivalentInOtherLang": "Gittiğin yerin âdetine uy",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/when-in-rome-do-as-the-romans-do"
+  },
+  "quote": {
+    "text": "\"Hope\" is the thing with feathers – That perches in the soul – And sings the tune without the words – And never stops – at all –",
+    "author": "Emily Dickinson",
+    "authorNote": "American poet (1830–1886)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Emily_Dickinson"
+  },
+  "etymology": {
+    "word": "disaster",
+    "rootLanguage": "Ancient Greek via Italian and French",
+    "chain": [
+      "Ancient Greek 'astron' (star)",
+      "Latin 'astrum' (star)",
+      "Italian 'disastro' (ill-starred)",
+      "Middle French 'désastre'",
+      "English 'disaster'"
+    ],
+    "explanation": "Entering English around 1590 from Middle French and Italian ('dis-' bad + 'astro' star), it originally meant an unfavorable alignment of the stars—literally being 'ill-starred.'",
+    "sourceUrl": "https://www.etymonline.com/word/disaster"
+  },
+  "quiz": {
+    "question": "On December 20, 1803, in which city did the formal transfer ceremony for the Louisiana Purchase take place?",
+    "options": [
+      "St. Louis",
+      "New Orleans",
+      "Philadelphia",
+      "Washington, D.C."
+    ],
+    "correctIndex": 1,
+    "explanation": "The formal handover of the Louisiana Territory from France to the United States was held in New Orleans on December 20, 1803."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Canyon Trail Progression",
+    "prompt": "A hiker descends a Grand Canyon trail over 4 days. She covers 4 miles on day one, and each day after that she hikes 2 miles farther than the day before. How many miles does she hike in total over the 4 days?",
+    "hints": [
+      "List each day's distance: Day 1 is 4 miles, Day 2 is 6 miles, and so on.",
+      "Add 4 + 6 + 8 + 10."
+    ],
+    "answer": "28",
+    "acceptedAnswers": ["28", "28 miles"],
+    "explanation": "Her daily distances are 4, 6, 8, and 10 miles. Summing them gives 4 + 6 + 8 + 10 = 28 miles."
+  },
+  "wordGame": {
+    "answer": "AXIAL",
+    "hint": "Describes Earth's ~23.4° tilt that drives the changing seasons."
+  }
+}

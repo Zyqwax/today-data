@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-18",
+  "locale": "en-US",
+  "word": {
+    "term": "luminous",
+    "pronunciation": "/ˈluːmənəs/",
+    "partOfSpeech": "adjective",
+    "definition": "Emitting or reflecting steady, glowing light; also used figuratively to mean remarkably clear or enlightening.",
+    "example": "The winter sky turned a luminous shade of cobalt just before sunset.",
+    "origin": "Entered Middle English from Middle French or Latin 'luminosus' ('full of light'), derived from Latin 'lumen' ('light').",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/luminous"
+  },
+  "idiom": {
+    "expression": "under the weather",
+    "meaning": "Feeling somewhat ill, run-down, or not in one's usual good health.",
+    "example": "I'm feeling a little under the weather today, so I'll join the meeting remotely.",
+    "origin": "A nautical expression from the age of sail: crew members who fell seasick or ill went below deck—sheltered from the harsh 'weather' above—or endured the exposed 'weather bow' side of the ship.",
+    "equivalentInOtherLang": "keyifsiz / biraz kırgın hissetmek",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/under%20the%20weather"
+  },
+  "proverb": {
+    "text": "Practice makes perfect",
+    "meaning": "Repeating a skill or activity regularly is the surest way to master it and perform it well.",
+    "usage": "Used to encourage persistence when someone is learning an instrument, sport, language, or craft.",
+    "equivalentInOtherLang": "İşleyen demir ışıldar",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/practice%20makes%20perfect"
+  },
+  "quote": {
+    "text": "It isn't enough to talk about peace. One must believe in it. And it isn't enough to believe in it. One must work at it.",
+    "author": "Eleanor Roosevelt",
+    "authorNote": "American diplomat, activist, and First Lady (1884–1962), Voice of America broadcast (1951)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Eleanor_Roosevelt"
+  },
+  "etymology": {
+    "word": "hurricane",
+    "rootLanguage": "Arawakan (via Spanish)",
+    "chain": [
+      "Arawakan / Taíno (West Indies)",
+      "Spanish 'huracán' / 'furacán'",
+      "English 'hurricane' (1550s)"
+    ],
+    "explanation": "Recorded in English from the 1550s as an adoption of Spanish 'huracán' (from an indigenous Arawakan language of the Caribbean). Early English writers used dozens of spellings before 'hurricane' became standard after 1688.",
+    "sourceUrl": "https://www.etymonline.com/word/hurricane"
+  },
+  "quiz": {
+    "question": "Which U.S. president's voice was broadcast from space by Project SCORE, the world's first communications satellite launched on December 18, 1958?",
+    "options": [
+      "Harry S. Truman",
+      "Dwight D. Eisenhower",
+      "John F. Kennedy",
+      "Lyndon B. Johnson"
+    ],
+    "correctIndex": 1,
+    "explanation": "On December 19, 1958, Project SCORE transmitted a pre-recorded Christmas message of peace from President Dwight D. Eisenhower."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Kyoto Lantern Circle",
+    "prompt": "Twenty-four stone lanterns stand in a circle numbered 1 through 24 clockwise. A caretaker lights lantern 1, then advances clockwise by 5 each time (from 1 to 6, 6 to 11, and so on). Counting lantern 1 as the first, which lantern number is the 7th one lit?",
+    "hints": [
+      "From the 1st lantern to the 7th, the caretaker makes 6 jumps of 5.",
+      "Compute 1 + (6 × 5) = 31, then wrap around the 24-lantern circle."
+    ],
+    "answer": "7",
+    "acceptedAnswers": ["7", "#7", "lantern 7"],
+    "explanation": "Starting at 1 and making 6 steps of 5 gives 1 + 30 = 31. Wrapping around a 24-lantern circle gives 31 - 24 = 7 (the sequence is 1, 6, 11, 16, 21, 2, 7)."
+  },
+  "wordGame": {
+    "answer": "DENSE",
+    "hint": "Liquid water is most compact and _____ around 4 °C, which is why ice floats."
+  }
+}

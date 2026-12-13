@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-19",
+  "locale": "en-US",
+  "word": {
+    "term": "tenacious",
+    "pronunciation": "/təˈneɪ.ʃəs/",
+    "partOfSpeech": "adjective",
+    "definition": "Tending to hold fast; persistent and unwilling to give up or let go.",
+    "example": "Her tenacious reporting uncovered public records that everyone else had overlooked.",
+    "origin": "Entered English in the early 1600s from Latin 'tenax' ('holding fast'), derived from 'tenere' ('to hold').",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/tenacious"
+  },
+  "idiom": {
+    "expression": "bite the bullet",
+    "meaning": "To face a difficult, unpleasant, or unavoidable situation with resolve after hesitating.",
+    "example": "We decided to bite the bullet and replace the aging server over the weekend.",
+    "origin": "Rooted in the old military-medical practice of having a wounded patient clench a soft lead bullet between their teeth to endure pain before anesthesia; the figurative phrase is recorded in Rudyard Kipling's 1891 novel 'The Light That Failed'.",
+    "equivalentInOtherLang": "dişini sıkmak / acı gerçeği göğüslemek",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/bite%20the%20bullet"
+  },
+  "proverb": {
+    "text": "Better late than never",
+    "meaning": "It is preferable to do or achieve something later than expected rather than not doing it at all.",
+    "usage": "Used to offer reassurance when someone finishes a task, arrives, or apologizes behind schedule.",
+    "equivalentInOtherLang": "Geç olsun güç olmasın",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/better-late-than-never"
+  },
+  "quote": {
+    "text": "With malice toward none, with charity for all, with firmness in the right as God gives us to see the right, let us strive on to finish the work we are in, to bind up the nation's wounds.",
+    "author": "Abraham Lincoln",
+    "authorNote": "16th President of the United States, Second Inaugural Address (March 4, 1865)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Abraham_Lincoln"
+  },
+  "etymology": {
+    "word": "muscle",
+    "rootLanguage": "Latin",
+    "chain": [
+      "Latin 'mus' (mouse)",
+      "Latin 'musculus' (little mouse)",
+      "English 'muscle'"
+    ],
+    "explanation": "Entered English in the late 14th century from Latin 'musculus', literally 'a little mouse'—inspired by how a flexing biceps looks like a small mouse moving beneath the skin.",
+    "sourceUrl": "https://www.etymonline.com/word/muscle"
+  },
+  "quiz": {
+    "question": "On December 19, 1972, which NASA spacecraft splashed down in the South Pacific to end the Apollo lunar program?",
+    "options": [
+      "Apollo 11",
+      "Apollo 13",
+      "Apollo 15",
+      "Apollo 17"
+    ],
+    "correctIndex": 3,
+    "explanation": "Apollo 17, crewed by Eugene Cernan, Ronald Evans, and Harrison Schmitt, splashed down on December 19, 1972, concluding the final crewed mission to the Moon."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Thunder Distance Estimate",
+    "prompt": "A storm spotter sees a lightning flash and hears the thunder 15 seconds later. Using the standard rule of thumb that sound takes about 5 seconds to travel 1 mile in air, roughly how many miles away did the lightning strike?",
+    "hints": [
+      "Divide the number of seconds between the flash and the thunder by 5.",
+      "15 seconds ÷ 5 seconds per mile gives the distance in miles."
+    ],
+    "answer": "3",
+    "acceptedAnswers": ["3", "3 miles", "three", "three miles"],
+    "explanation": "At roughly 5 seconds per mile, a 15-second delay corresponds to 15 ÷ 5 = 3 miles."
+  },
+  "wordGame": {
+    "answer": "PETRA",
+    "hint": "Ancient Nabataean 'Rose City' carved into sandstone cliffs in southern Jordan."
+  }
+}

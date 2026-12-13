@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-12",
+  "locale": "en-US",
+  "word": {
+    "term": "serendipity",
+    "pronunciation": "/ˌsɛr.ənˈdɪp.ɪ.ti/",
+    "partOfSpeech": "noun",
+    "definition": "The faculty or phenomenon of finding valuable or agreeable things not sought for.",
+    "example": "Browsing the back shelf of a small bookshop led to a moment of pure serendipity.",
+    "origin": "Coined in 1754 by English writer Horace Walpole after the Persian fairy tale 'The Three Princes of Serendip', whose heroes kept making fortunate discoveries by accident.",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/serendipity"
+  },
+  "idiom": {
+    "expression": "hit the ground running",
+    "meaning": "To begin a new project, job, or activity immediately at full speed and effectiveness.",
+    "example": "Because she had studied the codebase beforehand, she hit the ground running on her first week.",
+    "origin": "Likely rooted in mid-20th-century U.S. military paratrooper and railroading usage, referring to landing and moving forward without losing momentum.",
+    "equivalentInOtherLang": "hızlı bir başlangıç yapmak",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/hit%20the%20ground%20running"
+  },
+  "proverb": {
+    "text": "A stitch in time saves nine",
+    "meaning": "Fixing a small problem promptly prevents it from growing into a far larger repair later.",
+    "usage": "Used when encouraging routine maintenance, early bug fixes, or timely communication.",
+    "equivalentInOtherLang": "Erken tedbir büyük zahmetten kurtarır",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/a-stitch-in-time-saves-nine"
+  },
+  "quote": {
+    "text": "Somewhere, something incredible is waiting to be known.",
+    "author": "Carl Sagan",
+    "authorNote": "American astronomer, planetary scientist, and author (1934–1996)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Carl_Sagan"
+  },
+  "etymology": {
+    "word": "quarantine",
+    "rootLanguage": "Italian (Venetian)",
+    "chain": [
+      "Latin 'quadraginta' (forty)",
+      "Venetian 'quarantena' (forty days)",
+      "English 'quarantine'"
+    ],
+    "explanation": "In 14th-century Venice, arriving ships suspected of carrying plague had to anchor offshore for forty days—'quaranta giorni'—before passengers or cargo could come ashore.",
+    "sourceUrl": "https://www.etymonline.com/word/quarantine"
+  },
+  "quiz": {
+    "question": "On December 12, 1901, which Morse code letter did Guglielmo Marconi receive across the Atlantic?",
+    "options": [
+      "The letter A (· —)",
+      "The letter S (· · ·)",
+      "The letter M (— —)",
+      "The letter E (·)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Marconi and assistant George Kemp listened in Newfoundland for three crisp dots—the Morse code letter 'S'—sent from Poldhu in Cornwall."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Two Beacon Intervals",
+    "prompt": "A coastal radio beacon pulses every 12 minutes and a nearby harbor bell rings every 18 minutes. If both sound together at 9:00 AM, at what time will they next sound together? (Format: H:MM or HH:MM)",
+    "hints": [
+      "Look for the least common multiple (LCM) of 12 and 18.",
+      "The LCM of 12 and 18 is 36 minutes."
+    ],
+    "answer": "9:36",
+    "acceptedAnswers": ["9:36", "09:36", "9:36 am", "09:36 am"],
+    "explanation": "The least common multiple of 12 and 18 is 36. Adding 36 minutes to 9:00 gives 9:36."
+  },
+  "wordGame": {
+    "answer": "RADIO",
+    "hint": "Technology that carried Marconi's transatlantic signal in 1901."
+  }
+}

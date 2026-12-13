@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-12",
+  "locale": "tr-TR",
+  "word": {
+    "term": "mütevazı",
+    "pronunciation": "mü-te-va-zı",
+    "partOfSpeech": "sıfat",
+    "definition": "Alçak gönüllü, gösterişsiz, ölçülü davranan kimse veya sade nitelikli şey.",
+    "example": "Büyük başarısına rağmen herkesi dinleyen mütevazı bir tutumu vardı.",
+    "origin": "Arapça 'tevâzu' (alçak gönüllülük) kökünden türemiştir; sonundaki kalın 'ı' harfi nedeniyle sıkça 'mütevazi' (paralel) sözcüğüyle karıştırılır.",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "idiom": {
+    "expression": "kulak kabartmak",
+    "meaning": "Belli etmemeye çalışarak, dikkatle konuşulanları dinlemek.",
+    "example": "Yan masada yeni serginin tarihini konuşurlarken ister istemez kulak kabarttı.",
+    "origin": "Hayvanların çevreden gelen sesleri daha iyi toplamak için kulaklarını dikip öne doğru yöneltmesi gözleminden Türkçeye yerleşmiştir.",
+    "equivalentInOtherLang": "prick up one's ears",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "proverb": {
+    "text": "Damlaya damlaya göl olur",
+    "meaning": "Küçük ve düzenli katkılar zamanla büyük bir birikime dönüşür; küçük şeylerin önemi küçümsenmemelidir.",
+    "usage": "Düzenli tasarruf, günlük okuma alışkanlığı veya uzun soluklu çalışmalarda sabrı vurgulamak için kullanılır.",
+    "equivalentInOtherLang": "Many a little makes a mickle",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "quote": {
+    "text": "İlim ilim bilmektir, ilim kendin bilmektir; sen kendini bilmezsin, ya nice okumaktır.",
+    "author": "Yunus Emre",
+    "authorNote": "13–14. yüzyıl Anadolu mutasavvıfı ve Türk halk şairi",
+    "sourceUrl": "https://tr.wikipedia.org/wiki/Yunus_Emre"
+  },
+  "etymology": {
+    "word": "pencere",
+    "rootLanguage": "Farsça",
+    "chain": [
+      "Farsça 'pencer' (delik, kafes)",
+      "Osmanlı Türkçesi 'pencere'",
+      "Türkiye Türkçesi 'pencere'"
+    ],
+    "explanation": "Türkçeye Farsçadan geçen sözcük, erken dönem yapılarında ışık ve hava girmesi için bırakılan kafesli açıklıkları tanımlıyordu; zamanla camlı yapı öğesinin genel adı oldu.",
+    "sourceUrl": "https://www.nisanyansozluk.com/kelime/pencere"
+  },
+  "quiz": {
+    "question": "12 Aralık 1901'de Guglielmo Marconi'nin Atlas Okyanusu üzerinden aldığı ilk radyo sinyali Mors alfabesinde hangi harfti?",
+    "options": [
+      "A harfi (· —)",
+      "S harfi (· · ·)",
+      "M harfi (— —)",
+      "E harfi (·)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Marconi ve yardımcısı George Kemp, Cornwall'dan gönderilen üç kısa noktadan oluşan 'S' sinyalini Newfoundland'da dinledi."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "İki Radyo İstasyonu",
+    "prompt": "Bir kıyı radyo istasyonu her 12 dakikada bir, komşu deniz feneri ise her 18 dakikada bir kısa sinyal veriyor. Saat 09:00'da ikisi aynı anda sinyal verdiğine göre bir sonraki eş zamanlı sinyal saat kaçta olur? (HH:MM biçiminde yaz)",
+    "hints": [
+      "İki periyodun en küçük ortak katını (EKOK) bulman gerekiyor.",
+      "12 ve 18 sayılarının EKOK'u 36'dır."
+    ],
+    "answer": "09:36",
+    "acceptedAnswers": ["09:36", "9:36", "09.36", "9.36"],
+    "explanation": "12 ile 18'in en küçük ortak katı 36 dakikadır. Saat 09:00'dan 36 dakika sonra saat 09:36'da iki sinyal yeniden çakışır."
+  },
+  "wordGame": {
+    "answer": "RADYO",
+    "hint": "Marconi'nin 1901'de okyanusu aşan sinyaliyle tarih yazan iletişim aracı."
+  }
+}

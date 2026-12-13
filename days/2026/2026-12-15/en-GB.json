@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-15",
+  "locale": "en-GB",
+  "word": {
+    "term": "cheeky",
+    "pronunciation": "/ˈtʃiː.ki/",
+    "partOfSpeech": "adjective (British informal)",
+    "definition": "Slightly rude or showing a lack of respect, often in a playful, amusing, or endearing way.",
+    "example": "He gave a cheeky grin before slipping the last biscuit onto his saucer.",
+    "origin": "Derived from 'cheek' in the sense of impudence or audacity, recorded in colloquial British English from the 19th century.",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/cheeky"
+  },
+  "idiom": {
+    "expression": "put a spanner in the works",
+    "meaning": "To do something that disrupts or prevents a plan or activity from succeeding.",
+    "example": "A sudden rail strike put a spanner in the works for our weekend trip to Edinburgh.",
+    "origin": "Draws on early 20th-century industrial imagery of dropping a metal spanner into moving machinery gears ('the works'), jamming the mechanism; the US equivalent is 'throw a wrench in the works'.",
+    "equivalentInOtherLang": "çomak sokmak / işi bozmak",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/put-a-spanner-in-the-works"
+  },
+  "proverb": {
+    "text": "Many hands make light work",
+    "meaning": "A task becomes much quicker and easier to complete when several people share the effort.",
+    "usage": "Commonly used when rallying friends, colleagues, or family members to pitch in on a big job.",
+    "equivalentInOtherLang": "Birlikten kuvvet doğar",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/many-hands-make-light-work"
+  },
+  "quote": {
+    "text": "Have a heart that never hardens, and a temper that never tires, and a touch that never hurts.",
+    "author": "Charles Dickens",
+    "authorNote": "English novelist (1812–1870), from 'Our Mutual Friend' (1864–1865)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Charles_Dickens"
+  },
+  "etymology": {
+    "word": "sterling",
+    "rootLanguage": "Old English via Middle English",
+    "chain": [
+      "Old English 'steorra' (star)",
+      "Middle English 'sterre' + '-ling' -> 'sterling' (c. 1300)",
+      "English 'pound sterling' (late 14th century)"
+    ],
+    "explanation": "Appearing around 1300 for an English silver penny, the OED notes it presumably derives from Middle English 'sterre' (star) plus '-ling', referring to small stars stamped on certain Norman coins. By the late 14th century it meant standard lawful currency, and by the 1640s extended figuratively to mean 'capable of standing a test'.",
+    "sourceUrl": "https://www.etymonline.com/word/sterling"
+  },
+  "quiz": {
+    "question": "On 15 December 1970, which planet did the Soviet Venera 7 lander touch down on to transmit the first telemetry from another planet's surface?",
+    "options": [
+      "Mars",
+      "Venus",
+      "Mercury",
+      "Jupiter"
+    ],
+    "correctIndex": 1,
+    "explanation": "Venera 7 landed on Venus on 15 December 1970 and transmitted weak radio signals back to Earth for 23 minutes."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Planetary Telemetry Total",
+    "prompt": "A planetary lander transmits data from a planet's surface for 23 minutes. During the first 8 minutes it sends 12 kilobytes per minute, and for the remaining 15 minutes it sends 8 kilobytes per minute. How many kilobytes does it transmit in total? (Number only)",
+    "hints": [
+      "Calculate the data sent in each interval separately, then sum them.",
+      "8 × 12 = 96 and 15 × 8 = 120."
+    ],
+    "answer": "216",
+    "acceptedAnswers": ["216", "216 KB", "216 kb", "216 kilobytes"],
+    "explanation": "In the first 8 minutes, 8 × 12 = 96 kilobytes are sent; in the remaining 15 minutes, 15 × 8 = 120 kilobytes are sent. In total, 96 + 120 = 216 kilobytes."
+  },
+  "wordGame": {
+    "answer": "SPACE",
+    "hint": "On 15 December 1965, Gemini 6A and Gemini 7 achieved the first crewed rendezvous in this domain."
+  }
+}

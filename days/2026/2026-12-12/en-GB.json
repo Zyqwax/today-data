@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-12",
+  "locale": "en-GB",
+  "word": {
+    "term": "chuffed",
+    "pronunciation": "/tʃʌft/",
+    "partOfSpeech": "adjective (British informal)",
+    "definition": "Very pleased, delighted, or proud about something.",
+    "example": "She was properly chuffed to see her local bookshop win the regional prize.",
+    "origin": "19th-century British northern dialect, likely related to 'chuff' meaning puffed up with pride or contentment.",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/chuffed"
+  },
+  "idiom": {
+    "expression": "take the biscuit",
+    "meaning": "To be the most surprising, exasperating, or absurd thing of its kind (roughly equivalent to U.S. 'take the cake').",
+    "example": "Forgetting the umbrella was bad enough, but leaving the keys inside really takes the biscuit.",
+    "origin": "Originates from ancient and modern traditions where a prize cake or biscuit was awarded to the standout performer—later flipped into ironic British usage.",
+    "equivalentInOtherLang": "pes dedirtmek / bardağı taşırmak",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/take-the-biscuit"
+  },
+  "proverb": {
+    "text": "Too many cooks spoil the broth",
+    "meaning": "When too many people attempt to direct or alter the same task, the final outcome suffers.",
+    "usage": "Commonly said when a team lacks a clear decision-maker on a creative or editorial piece.",
+    "equivalentInOtherLang": "Çok başın olduğu yerde iş yürümez",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/too-many-cooks-spoil-the-broth"
+  },
+  "quote": {
+    "text": "Lock up your libraries if you like; but there is no gate, no lock, no bolt that you can set upon the freedom of my mind.",
+    "author": "Virginia Woolf",
+    "authorNote": "English modernist writer, from 'A Room of One's Own' (1929)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Virginia_Woolf"
+  },
+  "etymology": {
+    "word": "biscuit",
+    "rootLanguage": "Latin via Old French",
+    "chain": [
+      "Latin 'bis coctus' (twice baked)",
+      "Old French 'bescuit'",
+      "Middle English 'biscuit'"
+    ],
+    "explanation": "Early sea rations were baked twice to drive out every drop of moisture so they would keep on long voyages—hence literally 'twice-cooked', which became the British 'biscuit'.",
+    "sourceUrl": "https://www.etymonline.com/word/biscuit"
+  },
+  "quiz": {
+    "question": "On 12 December 1901, which Morse code letter did Guglielmo Marconi receive from Cornwall in Newfoundland?",
+    "options": [
+      "The letter A (· —)",
+      "The letter S (· · ·)",
+      "The letter M (— —)",
+      "The letter E (·)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Transmitted from Poldhu Wireless Station in Cornwall, three crisp dots forming the Morse letter 'S' marked the first transatlantic radio reception."
+  },
+  "puzzle": {
+    "type": "logic",
+    "title": "Two Harbour Signals",
+    "prompt": "A coastal wireless station transmits a chime every 12 minutes and a harbour bell rings every 18 minutes. Both sound together at 09:00. At what time will they next coincide? (Format: HH:MM)",
+    "hints": [
+      "Find the lowest common multiple (LCM) of 12 and 18.",
+      "12 × 3 = 36 and 18 × 2 = 36."
+    ],
+    "answer": "09:36",
+    "acceptedAnswers": ["09:36", "9:36"],
+    "explanation": "The lowest common multiple of 12 and 18 minutes is 36 minutes, so the next simultaneous signal occurs at 09:36."
+  },
+  "wordGame": {
+    "answer": "SPARK",
+    "hint": "Early wireless transmitters relied on a high-voltage electric arc of this kind."
+  }
+}
