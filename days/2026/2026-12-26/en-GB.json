@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-26",
+  "locale": "en-GB",
+  "word": {
+    "term": "polymath",
+    "pronunciation": "/ˈpɒl.i.mæθ/",
+    "partOfSpeech": "noun",
+    "definition": "A person of wide-ranging knowledge or learning across many subjects.",
+    "example": "Charles Babbage was a true polymath, contributing to mathematics, economics, and engineering.",
+    "origin": "From Greek 'polymathēs' ('having learned much'), from 'polys' ('much') + 'manthanein' ('to learn').",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/polymath"
+  },
+  "idiom": {
+    "expression": "back to the drawing board",
+    "meaning": "Starting a plan or design again from scratch because the previous attempt failed.",
+    "example": "When the brass cog jammed, the engineers went back to the drawing board.",
+    "origin": "From an architect's or engineer's drafting board, popularised by a 1941 New Yorker cartoon.",
+    "equivalentInOtherLang": "başa dönmek / sıfırdan başlamak",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/back-to-the-drawing-board"
+  },
+  "proverb": {
+    "text": "Rome was not built in a day",
+    "meaning": "Ambitious, lasting achievements take patience and steady work.",
+    "usage": "Used to reassure someone frustrated by slow progress on a big project.",
+    "equivalentInOtherLang": "Büyük işler bir günde bitmez",
+    "sourceUrl": "https://www.collinsdictionary.com/dictionary/english/rome-was-not-built-in-a-day"
+  },
+  "quote": {
+    "text": "On two occasions I have been asked, 'Pray, Mr. Babbage, if you put into the machine wrong figures, will the right answers come out?' I am not able rightly to apprehend the kind of confusion of ideas that could provoke such a question.",
+    "author": "Charles Babbage",
+    "authorNote": "English mathematician and inventor (1791–1871)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Charles_Babbage"
+  },
+  "etymology": {
+    "word": "computer",
+    "rootLanguage": "Latin via French",
+    "chain": [
+      "Latin 'computāre' ('com-' together + 'putāre' to reckon)",
+      "17th-century English 'computer' (a person who calculates)",
+      "20th-century English 'computer' (electronic calculating machine)"
+    ],
+    "explanation": "For more than 300 years, a 'computer' was a human job title for someone employed to carry out mathematical calculations.",
+    "sourceUrl": "https://www.etymonline.com/word/computer"
+  },
+  "quiz": {
+    "question": "In Charles Babbage's Analytical Engine, what were the processor and memory called?",
+    "options": [
+      "Heart and Brain",
+      "Mill and Store",
+      "Engine and Vault",
+      "Gear and Tape"
+    ],
+    "correctIndex": 1,
+    "explanation": "Borrowing textile-mill terminology, Babbage named the arithmetic unit the 'Mill' and the memory the 'Store'."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Binary Switches",
+    "prompt": "How many distinct numbers can be represented using 5 binary bits (each bit either 0 or 1)?",
+    "hints": [
+      "Calculate 2 to the power of 5."
+    ],
+    "answer": "32",
+    "acceptedAnswers": [
+      "32",
+      "32 numbers"
+    ],
+    "explanation": "With 5 bits, there are 2⁵ = 32 distinct combinations (0 through 31)."
+  },
+  "wordGame": {
+    "answer": "LOGIC",
+    "hint": "The formal rules of reasoning at the heart of computing."
+  }
+}

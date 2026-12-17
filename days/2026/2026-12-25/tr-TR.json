@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-25",
+  "locale": "tr-TR",
+  "word": {
+    "term": "keşif",
+    "pronunciation": "ke-şif",
+    "partOfSpeech": "isim",
+    "definition": "Var olduğu hâlde bilinmeyen bir şeyi ortaya çıkarma, bulma.",
+    "example": "Uzay teleskopları her yıl evrenin derinliklerinde yeni keşiflere imza atıyor.",
+    "origin": "Arapça 'kaşf' (örtüyü kaldırma, açığa çıkarma) kökünden Türkçeye geçmiştir.",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "idiom": {
+    "expression": "göz kamaştırmak",
+    "meaning": "Güzelliği, parlaklığı veya başarısıyla büyük hayranlık uyandırmak.",
+    "example": "Teleskobun gönderdiği ilk derin uzay görüntüleri tüm dünyayı göz kamaştırıcı bir hayranlığa boğdu.",
+    "origin": "Çok parlak ışığın gözü geçici olarak kamaştırmasından mecaza dönüşmüştür.",
+    "equivalentInOtherLang": "dazzle the eye",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "proverb": {
+    "text": "Bakarsan bağ, bakmazsan dağ olur",
+    "meaning": "Emek ve özen gösterilen her iş verimli sonuç verir; ihmal edilen ise bozulup dağılır.",
+    "usage": "Düzenli bakım ve özenin değerini hatırlatmak için kullanılır.",
+    "equivalentInOtherLang": "You reap what you sow",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "quote": {
+    "text": "Daha uzağı görebildiysem, bunu devlerin omuzlarına çıkmış olmama borçluyum.",
+    "author": "Isaac Newton",
+    "authorNote": "İngiliz fizikçi ve matematikçi (1642–1727)",
+    "sourceUrl": "https://tr.wikiquote.org/wiki/Isaac_Newton"
+  },
+  "etymology": {
+    "word": "teleskop",
+    "rootLanguage": "Eski Yunanca kökenli Yeni Latince",
+    "chain": [
+      "Eski Yunanca 'tēle' (uzak) + 'skopein' (bakmak)",
+      "Yeni Latince 'telescopium' (1611)",
+      "Fransızca 'télescope'",
+      "Türkçe 'teleskop'"
+    ],
+    "explanation": "1611'de İtalyan bilgin Giovanni Demisiani tarafından Galileo'nun aygıtını adlandırmak için türetilmiştir.",
+    "sourceUrl": "https://www.nisanyansozluk.com/kelime/teleskop"
+  },
+  "quiz": {
+    "question": "25 Aralık 2021'de fırlatılan James Webb Uzay Teleskobu ağırlıklı olarak hangi dalga boyunda gözlem yapar?",
+    "options": [
+      "Gama ışını",
+      "Kızılötesi",
+      "Ses dalgası",
+      "Radyo dalgası"
+    ],
+    "correctIndex": 1,
+    "explanation": "James Webb Uzay Teleskobu, evrenin en eski galaksilerini incelemek için kızılötesi dalga boyunda çalışır."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Altıgen Ayna Parçaları",
+    "prompt": "Bir uzay teleskobunun aynası merkezde boşluk bırakılarak çevresine 2 halkada yerleştirilen altıgen parçalardan oluşuyor: iç halkada 6, dış halkada 12 parça var. Toplam kaç ayna parçası vardır?",
+    "hints": [
+      "İç halkadaki 6 ile dış halkadaki 12'yi topla."
+    ],
+    "answer": "18",
+    "acceptedAnswers": [
+      "18",
+      "18 parça"
+    ],
+    "explanation": "6 + 12 = 18 ayna parçası bulunur (gerçek JWST aynası da 18 altıgen parçadan oluşur)."
+  },
+  "wordGame": {
+    "answer": "KÜTLE",
+    "hint": "Newton'un evrensel çekim yasasında cisimlerin birbirini çekmesini belirleyen büyüklük."
+  }
+}

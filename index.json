@@ -1,7 +1,14 @@
 {
-  "generatedAt": "2026-12-13T08:01:00.290Z",
-  "latestDate": "2026-12-20",
+  "generatedAt": "2026-12-17T19:16:17.313Z",
+  "latestDate": "2026-12-27",
   "dates": [
+    "2026-12-27",
+    "2026-12-26",
+    "2026-12-25",
+    "2026-12-24",
+    "2026-12-23",
+    "2026-12-22",
+    "2026-12-21",
     "2026-12-20",
     "2026-12-19",
     "2026-12-18",
@@ -13,6 +20,398 @@
     "2026-12-12"
   ],
   "entries": [
+    {
+      "date": "2026-12-27",
+      "locales": {
+        "tr-TR": {
+          "word": "gözlem",
+          "idiom": "yelken açmak",
+          "proverb": "Gezen tilki, yatan aslandan yeğdir",
+          "quoteAuthor": "Louis Pasteur",
+          "geography": "Galápagos Adaları, Büyük Okyanus · Ekvador",
+          "scienceTitle": "Kepler, gezegenlerin çember değil elips yörüngelerde döndüğünü kanıtladı",
+          "keywords": [
+            "gözlem",
+            "yelken açmak",
+            "Gezen tilki, yatan aslandan yeğdir",
+            "Louis Pasteur",
+            "elips",
+            "Galápagos Adaları",
+            "Kepler, gezegenlerin çember değil elips yörüngelerde döndüğünü kanıtladı"
+          ]
+        },
+        "en-US": {
+          "word": "fastidious",
+          "idiom": "set sail",
+          "proverb": "Fortune favors the prepared mind",
+          "quoteAuthor": "Louis Pasteur",
+          "geography": "Galápagos Islands, Pacific Ocean · Ecuador",
+          "scienceTitle": "Kepler proved planets orbit in ellipses, not perfect circles",
+          "keywords": [
+            "fastidious",
+            "set sail",
+            "Fortune favors the prepared mind",
+            "Louis Pasteur",
+            "vaccine",
+            "Galápagos Islands",
+            "Kepler proved planets orbit in ellipses, not perfect circles"
+          ]
+        },
+        "en-GB": {
+          "word": "voyage",
+          "idiom": "weather the storm",
+          "proverb": "Smooth seas do not make skilful sailors",
+          "quoteAuthor": "Charles Darwin",
+          "geography": "Galápagos Islands, Pacific Ocean · Ecuador",
+          "scienceTitle": "Kepler demonstrated that planetary orbits are ellipses rather than perfect circles",
+          "keywords": [
+            "voyage",
+            "weather the storm",
+            "Smooth seas do not make skilful sailors",
+            "Charles Darwin",
+            "beagle",
+            "Galápagos Islands",
+            "Kepler demonstrated that planetary orbits are ellipses rather than perfect circles"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "locales": {
+        "tr-TR": {
+          "word": "öngörü",
+          "idiom": "çağının ötesinde olmak",
+          "proverb": "Akıl akıldan üstündür",
+          "quoteAuthor": "Ahmet Hamdi Tanpınar",
+          "geography": "Milford Sound (Piopiotahi), Fiordland · Yeni Zelanda",
+          "scienceTitle": "1837'de tasarlanan Analitik Makine, modern bilgisayarların tüm temel bileşenlerini içeriyordu",
+          "keywords": [
+            "öngörü",
+            "çağının ötesinde olmak",
+            "Akıl akıldan üstündür",
+            "Ahmet Hamdi Tanpınar",
+            "algoritma",
+            "Milford Sound (Piopiotahi)",
+            "1837'de tasarlanan Analitik Makine, modern bilgisayarların tüm temel bileşenlerini içeriyordu"
+          ]
+        },
+        "en-US": {
+          "word": "pioneer",
+          "idiom": "ahead of one's time",
+          "proverb": "Two heads are better than one",
+          "quoteAuthor": "Charles Babbage",
+          "geography": "Milford Sound (Piopiotahi), Fiordland · New Zealand",
+          "scienceTitle": "Designed in 1837, Babbage's Analytical Engine already had CPU, memory, and loops",
+          "keywords": [
+            "pioneer",
+            "ahead of one's time",
+            "Two heads are better than one",
+            "Charles Babbage",
+            "algorithm",
+            "Milford Sound (Piopiotahi)",
+            "Designed in 1837, Babbage's Analytical Engine already had CPU, memory, and loops"
+          ]
+        },
+        "en-GB": {
+          "word": "polymath",
+          "idiom": "back to the drawing board",
+          "proverb": "Rome was not built in a day",
+          "quoteAuthor": "Charles Babbage",
+          "geography": "Milford Sound (Piopiotahi), Fiordland · New Zealand",
+          "scienceTitle": "Babbage's 1837 Analytical Engine anticipated the core architecture of modern computers",
+          "keywords": [
+            "polymath",
+            "back to the drawing board",
+            "Rome was not built in a day",
+            "Charles Babbage",
+            "computer",
+            "Milford Sound (Piopiotahi)",
+            "Babbage's 1837 Analytical Engine anticipated the core architecture of modern computers"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "locales": {
+        "tr-TR": {
+          "word": "keşif",
+          "idiom": "göz kamaştırmak",
+          "proverb": "Bakarsan bağ, bakmazsan dağ olur",
+          "quoteAuthor": "Isaac Newton",
+          "geography": "Kourou (Guyana Uzay Merkezi), Fransız Guyanası · Güney Amerika",
+          "scienceTitle": "James Webb Teleskobu evreni kızılötesi ışıkla görerek ilk galaksilere bakar",
+          "keywords": [
+            "keşif",
+            "göz kamaştırmak",
+            "Bakarsan bağ, bakmazsan dağ olur",
+            "Isaac Newton",
+            "teleskop",
+            "Kourou (Guyana Uzay Merkezi)",
+            "James Webb Teleskobu evreni kızılötesi ışıkla görerek ilk galaksilere bakar"
+          ]
+        },
+        "en-US": {
+          "word": "celestial",
+          "idiom": "on cloud nine",
+          "proverb": "Every good gift comes from above",
+          "quoteAuthor": "Isaac Newton",
+          "geography": "Kourou (Guiana Space Centre), French Guiana · South America",
+          "scienceTitle": "The James Webb Space Telescope observes the early universe in infrared light",
+          "keywords": [
+            "celestial",
+            "on cloud nine",
+            "Every good gift comes from above",
+            "Isaac Newton",
+            "gravity",
+            "Kourou (Guiana Space Centre)",
+            "The James Webb Space Telescope observes the early universe in infrared light"
+          ]
+        },
+        "en-GB": {
+          "word": "festive",
+          "idiom": "all the bells and whistles",
+          "proverb": "It is more blessed to give than to receive",
+          "quoteAuthor": "Charlie Chaplin",
+          "geography": "Kourou (Guiana Space Centre), French Guiana · South America",
+          "scienceTitle": "The James Webb Space Telescope peers into the early cosmos using infrared light",
+          "keywords": [
+            "festive",
+            "all the bells and whistles",
+            "It is more blessed to give than to receive",
+            "Charlie Chaplin",
+            "starlight",
+            "Kourou (Guiana Space Centre)",
+            "The James Webb Space Telescope peers into the early cosmos using infrared light"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "locales": {
+        "tr-TR": {
+          "word": "ufuk",
+          "idiom": "barış çubuğu yakmak",
+          "proverb": "Güneş balçıkla sıvanmaz",
+          "quoteAuthor": "William Anders",
+          "geography": "Innsbruck, Tirol · Avusturya",
+          "scienceTitle": "Enerji birimi 'Joule', mekanik işin ısıya dönüşebildiğini kanıtlayan fizikçiden gelir",
+          "keywords": [
+            "ufuk",
+            "barış çubuğu yakmak",
+            "Güneş balçıkla sıvanmaz",
+            "William Anders",
+            "ateşkes",
+            "Innsbruck",
+            "Enerji birimi 'Joule', mekanik işin ısıya dönüşebildiğini kanıtlayan fizikçiden gelir"
+          ]
+        },
+        "en-US": {
+          "word": "perspective",
+          "idiom": "bury the hatchet",
+          "proverb": "Peace begins with a smile",
+          "quoteAuthor": "William Anders",
+          "geography": "Innsbruck, Tyrol · Austria",
+          "scienceTitle": "The SI unit of energy is named after James Prescott Joule, who linked work and heat",
+          "keywords": [
+            "perspective",
+            "bury the hatchet",
+            "Peace begins with a smile",
+            "William Anders",
+            "truce",
+            "Innsbruck",
+            "The SI unit of energy is named after James Prescott Joule, who linked work and heat"
+          ]
+        },
+        "en-GB": {
+          "word": "fragile",
+          "idiom": "extend an olive branch",
+          "proverb": "Goodwill is better than gold",
+          "quoteAuthor": "J. R. R. Tolkien",
+          "geography": "Innsbruck, Tyrol · Austria",
+          "scienceTitle": "The energy unit 'joule' honours James Prescott Joule's proof linking work and heat",
+          "keywords": [
+            "fragile",
+            "extend an olive branch",
+            "Goodwill is better than gold",
+            "J. R. R. Tolkien",
+            "carol",
+            "Innsbruck",
+            "The energy unit 'joule' honours James Prescott Joule's proof linking work and heat"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "locales": {
+        "tr-TR": {
+          "word": "muamma",
+          "idiom": "çorap söküğü gibi gelmek",
+          "proverb": "Bilmemek ayıp değil, öğrenmemek ayıp",
+          "quoteAuthor": "Halil İnalcık",
+          "geography": "Reşid (Rosetta), Nil Deltası · Mısır",
+          "scienceTitle": "İlk transistör avuç içi kadardı; bugün tek bir çipte milyarlarcası bulunuyor",
+          "keywords": [
+            "muamma",
+            "çorap söküğü gibi gelmek",
+            "Bilmemek ayıp değil, öğrenmemek ayıp",
+            "Halil İnalcık",
+            "hiyeroglif",
+            "Reşid (Rosetta)",
+            "İlk transistör avuç içi kadardı; bugün tek bir çipte milyarlarcası bulunuyor"
+          ]
+        },
+        "en-US": {
+          "word": "decipher",
+          "idiom": "crack the code",
+          "proverb": "Where there's smoke, there's fire",
+          "quoteAuthor": "Jean-François Champollion",
+          "geography": "Rosetta (Rashid), Nile Delta · Egypt",
+          "scienceTitle": "The first transistor fit in a palm; today billions fit on a single chip",
+          "keywords": [
+            "decipher",
+            "crack the code",
+            "Where there's smoke, there's fire",
+            "Jean-François Champollion",
+            "transistor",
+            "Rosetta (Rashid)",
+            "The first transistor fit in a palm; today billions fit on a single chip"
+          ]
+        },
+        "en-GB": {
+          "word": "enigmatic",
+          "idiom": "read between the lines",
+          "proverb": "Truth will out",
+          "quoteAuthor": "Oliver Wendell Holmes Sr.",
+          "geography": "Rosetta (Rashid), Nile Delta · Egypt",
+          "scienceTitle": "The first transistor fit in a hand; today billions sit on a single silicon chip",
+          "keywords": [
+            "enigmatic",
+            "read between the lines",
+            "Truth will out",
+            "Oliver Wendell Holmes Sr.",
+            "cipher",
+            "Rosetta (Rashid)",
+            "The first transistor fit in a hand; today billions sit on a single silicon chip"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "locales": {
+        "tr-TR": {
+          "word": "dehâ",
+          "idiom": "çığır açmak",
+          "proverb": "İşleyen demir pas tutmaz",
+          "quoteAuthor": "Srinivasa Ramanujan",
+          "geography": "Geiranger Fiyordu, Møre og Romsdal · Norveç",
+          "scienceTitle": "66 milyon yıldır soyu tükendiği sanılan sölakant 1938'de canlı bulundu",
+          "keywords": [
+            "dehâ",
+            "çığır açmak",
+            "İşleyen demir pas tutmaz",
+            "Srinivasa Ramanujan",
+            "fiyort",
+            "Geiranger Fiyordu",
+            "66 milyon yıldır soyu tükendiği sanılan sölakant 1938'de canlı bulundu"
+          ]
+        },
+        "en-US": {
+          "word": "prodigy",
+          "idiom": "break new ground",
+          "proverb": "Necessity is the mother of invention",
+          "quoteAuthor": "George Eliot",
+          "geography": "Geirangerfjord, Møre og Romsdal · Norway",
+          "scienceTitle": "Thought extinct for 66 million years, a living coelacanth was found in 1938",
+          "keywords": [
+            "prodigy",
+            "break new ground",
+            "Necessity is the mother of invention",
+            "George Eliot",
+            "fjord",
+            "Geirangerfjord",
+            "Thought extinct for 66 million years, a living coelacanth was found in 1938"
+          ]
+        },
+        "en-GB": {
+          "word": "ingenious",
+          "idiom": "a bolt from the blue",
+          "proverb": "Great minds think alike",
+          "quoteAuthor": "George Eliot",
+          "geography": "Geirangerfjord, Møre og Romsdal · Norway",
+          "scienceTitle": "Thought extinct for 66 million years, a living coelacanth was identified in 1938",
+          "keywords": [
+            "ingenious",
+            "a bolt from the blue",
+            "Great minds think alike",
+            "George Eliot",
+            "cabinet",
+            "Geirangerfjord",
+            "Thought extinct for 66 million years, a living coelacanth was identified in 1938"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "locales": {
+        "tr-TR": {
+          "word": "sebat",
+          "idiom": "iğneyle kuyu kazmak",
+          "proverb": "Sabır acıdır, meyvesi tatlıdır",
+          "quoteAuthor": "Cahit Arf",
+          "geography": "Machu Picchu, Cusco · Peru",
+          "scienceTitle": "Kış gündönümünde Güneş gökyüzünde yılın en alçak yayını çizer",
+          "keywords": [
+            "sebat",
+            "iğneyle kuyu kazmak",
+            "Sabır acıdır, meyvesi tatlıdır",
+            "Cahit Arf",
+            "kış",
+            "Machu Picchu",
+            "Kış gündönümünde Güneş gökyüzünde yılın en alçak yayını çizer"
+          ]
+        },
+        "en-US": {
+          "word": "resilient",
+          "idiom": "break the ice",
+          "proverb": "Slow and steady wins the race",
+          "quoteAuthor": "Albert Camus",
+          "geography": "Machu Picchu, Cusco · Peru",
+          "scienceTitle": "On the winter solstice, the Sun traces its lowest arc across the northern sky",
+          "keywords": [
+            "resilient",
+            "break the ice",
+            "Slow and steady wins the race",
+            "Albert Camus",
+            "solstice",
+            "Machu Picchu",
+            "On the winter solstice, the Sun traces its lowest arc across the northern sky"
+          ]
+        },
+        "en-GB": {
+          "word": "wintry",
+          "idiom": "keep your chin up",
+          "proverb": "More haste, less speed",
+          "quoteAuthor": "Vita Sackville-West",
+          "geography": "Machu Picchu, Cusco · Peru",
+          "scienceTitle": "At the winter solstice, the Sun follows its lowest path across the northern sky",
+          "keywords": [
+            "wintry",
+            "keep your chin up",
+            "More haste, less speed",
+            "Vita Sackville-West",
+            "winter",
+            "Machu Picchu",
+            "At the winter solstice, the Sun follows its lowest path across the northern sky"
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-20",
       "locales": {

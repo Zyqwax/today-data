@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-21",
+  "locale": "en-US",
+  "word": {
+    "term": "resilient",
+    "pronunciation": "/rɪˈzɪl.jənt/",
+    "partOfSpeech": "adjective",
+    "definition": "Able to withstand or recover quickly from difficult conditions, stress, or change.",
+    "example": "The coastal marsh proved remarkably resilient after the winter storm.",
+    "origin": "From Latin 'resiliens', present participle of 'resilīre' ('to spring back, rebound').",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/resilient"
+  },
+  "idiom": {
+    "expression": "break the ice",
+    "meaning": "To initiate conversation or ease tension in an unfamiliar or awkward social setting.",
+    "example": "A quick trivia question helped break the ice at the start of the workshop.",
+    "origin": "Derived from ships breaking through winter ice to clear a navigable passage.",
+    "equivalentInOtherLang": "buzları eritmek",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/break%20the%20ice"
+  },
+  "proverb": {
+    "text": "Slow and steady wins the race",
+    "meaning": "Consistent, patient effort outperforms hasty bursts of speed over the long run.",
+    "usage": "Used to remind someone not to rush a complex project.",
+    "equivalentInOtherLang": "Ağır giden yol alır",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/slow-and-steady-wins-the-race"
+  },
+  "quote": {
+    "text": "In the depth of winter, I finally learned that within me there lay an invincible summer.",
+    "author": "Albert Camus",
+    "authorNote": "French philosopher and Nobel laureate (1913–1960)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Albert_Camus"
+  },
+  "etymology": {
+    "word": "solstice",
+    "rootLanguage": "Latin via Old French",
+    "chain": [
+      "Latin 'sōl' (sun) + 'sistere' (to stand still)",
+      "Latin 'sōlstitium'",
+      "Old French 'solstice'",
+      "English 'solstice'"
+    ],
+    "explanation": "Named because the Sun appears to pause at its northernmost or southernmost point in the sky before reversing direction.",
+    "sourceUrl": "https://www.etymonline.com/word/solstice"
+  },
+  "quiz": {
+    "question": "Which element did Marie and Pierre Curie announce discovering on December 21, 1898?",
+    "options": [
+      "Uranium",
+      "Radium",
+      "Thorium",
+      "Cobalt"
+    ],
+    "correctIndex": 1,
+    "explanation": "Marie and Pierre Curie announced the discovery of radium to the French Academy of Sciences on December 21, 1898."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Solstice Steps",
+    "prompt": "A stone staircase at Machu Picchu has 120 steps. If a visitor climbs 3 steps every 2 seconds, how many seconds will it take to reach the top?",
+    "hints": [
+      "Divide 120 steps by 3 to find how many 2-second intervals are needed.",
+      "Multiply 40 by 2."
+    ],
+    "answer": "80",
+    "acceptedAnswers": [
+      "80",
+      "80 seconds"
+    ],
+    "explanation": "At 3 steps per 2 seconds, 120 / 3 = 40 intervals are required, taking 40 × 2 = 80 seconds."
+  },
+  "wordGame": {
+    "answer": "ORBIT",
+    "hint": "The curved path Apollo 8 left when heading toward the Moon."
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-25",
+  "locale": "en-GB",
+  "word": {
+    "term": "festive",
+    "pronunciation": "/ˈfes.tɪv/",
+    "partOfSpeech": "adjective",
+    "definition": "Relating to a festival or celebration; cheerful and joyful.",
+    "example": "Lanterns along the high street gave the town a warm, festive glow.",
+    "origin": "From Latin 'fēstīvus' ('joyous, belonging to a feast'), from 'fēstum' ('feast').",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/festive"
+  },
+  "idiom": {
+    "expression": "all the bells and whistles",
+    "meaning": "Every extra feature or attractive detail added to something.",
+    "example": "The observatory's new spectrograph came with all the bells and whistles.",
+    "origin": "From old fairground organs and steam locomotives equipped with extra noisemakers.",
+    "equivalentInOtherLang": "yok yok / tam donanımlı",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/bells-and-whistles"
+  },
+  "proverb": {
+    "text": "It is more blessed to give than to receive",
+    "meaning": "Generosity brings deeper satisfaction than getting things for oneself.",
+    "usage": "Often quoted during charitable drives and holiday seasons.",
+    "equivalentInOtherLang": "Vermek almaktan daha hayırlıdır",
+    "sourceUrl": "https://www.collinsdictionary.com/dictionary/english/blessed"
+  },
+  "quote": {
+    "text": "A day without laughter is a day wasted.",
+    "author": "Charlie Chaplin",
+    "authorNote": "English comic actor and filmmaker (1889–1977)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Charlie_Chaplin"
+  },
+  "etymology": {
+    "word": "starlight",
+    "rootLanguage": "Old English compound",
+    "chain": [
+      "Old English 'steorra' (star) + 'lēoht' (light)",
+      "Middle English 'sterrelight'",
+      "Modern English 'starlight'"
+    ],
+    "explanation": "A native Germanic compound; 'steorra' also shares an Indo-European ancestor with Greek 'astron' and Latin 'stella'.",
+    "sourceUrl": "https://www.etymonline.com/word/star"
+  },
+  "quiz": {
+    "question": "Which English scientist was born on 25 December 1642 (Old Style) in Woolsthorpe, Lincolnshire?",
+    "options": [
+      "Robert Hooke",
+      "Isaac Newton",
+      "Edmond Halley",
+      "Robert Boyle"
+    ],
+    "correctIndex": 1,
+    "explanation": "Isaac Newton was born on 25 December 1642 under the Julian calendar then used in England."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "L2 Distance Check",
+    "prompt": "If radio signals travel at 300,000 km/s, how many seconds does it take a signal to travel 1,500,000 km from the James Webb Space Telescope to Earth?",
+    "hints": [
+      "Divide 1,500,000 by 300,000."
+    ],
+    "answer": "5",
+    "acceptedAnswers": [
+      "5",
+      "5 seconds"
+    ],
+    "explanation": "1,500,000 / 300,000 = 5 seconds."
+  },
+  "wordGame": {
+    "answer": "APPLE",
+    "hint": "The fruit famously linked to Isaac Newton's insight on gravity."
+  }
+}

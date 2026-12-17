@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-27",
+  "status": "draft",
+  "generatedBy": "agent-research-v1",
+  "onThisDay": {
+    "events": [
+      {
+        "year": 1831,
+        "text": {
+          "tr-TR": "Charles Darwin, doğabilimci olarak görev aldığı HMS Beagle gemisiyle Plymouth'tan beş yıllık dünya yolculuğuna çıktı.",
+          "en-US": "Charles Darwin set sail from Plymouth, England, aboard HMS Beagle on a five-year scientific voyage around the world.",
+          "en-GB": "Charles Darwin embarked from Plymouth aboard HMS Beagle on a five-year surveying voyage."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Second_voyage_of_HMS_Beagle"
+      },
+      {
+        "year": 1945,
+        "text": {
+          "tr-TR": "Uluslararası Para Fonu (IMF), 29 ülkenin anlaşmayı imzalamasıyla resmen kuruldu.",
+          "en-US": "The International Monetary Fund (IMF) was formally established with the signing of its Articles of Agreement by 29 countries.",
+          "en-GB": "The International Monetary Fund (IMF) was formally established after 29 nations signed its Articles of Agreement."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/International_Monetary_Fund"
+      }
+    ],
+    "births": [
+      {
+        "year": 1571,
+        "name": "Johannes Kepler",
+        "note": {
+          "tr-TR": "Gezegen hareketlerinin üç yasasını keşfeden Alman astronom ve matematikçi.",
+          "en-US": "German astronomer and mathematician who discovered the three laws of planetary motion.",
+          "en-GB": "German astronomer and mathematician who formulated the laws of planetary motion."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Johannes_Kepler"
+      },
+      {
+        "year": 1822,
+        "name": "Louis Pasteur",
+        "note": {
+          "tr-TR": "Mikrobiyoloji ve pastörizasyonun öncüsü Fransız kimyager ve biyolog.",
+          "en-US": "French chemist and microbiologist renowned for vaccination, microbial fermentation, and pasteurization.",
+          "en-GB": "French chemist and microbiologist celebrated for germ theory, vaccination, and pasteurisation."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Louis_Pasteur"
+      }
+    ],
+    "deaths": [
+      {
+        "year": 1923,
+        "name": "Gustave Eiffel",
+        "note": {
+          "tr-TR": "Eyfel Kulesi'nin tasarımcısı Fransız inşaat mühendisi.",
+          "en-US": "French civil engineer best known for the Eiffel Tower in Paris.",
+          "en-GB": "French civil engineer famous for designing the Eiffel Tower."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Gustave_Eiffel"
+      }
+    ]
+  },
+  "scienceFact": {
+    "category": "Astronomy",
+    "sourceName": "Wikipedia · Kepler's laws of planetary motion",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion",
+    "text": {
+      "tr-TR": {
+        "title": "Kepler, gezegenlerin çember değil elips yörüngelerde döndüğünü kanıtladı",
+        "summary": "Johannes Kepler, Tycho Brahe'nin hassas Mars gözlemlerini analiz ederek gezegenlerin Güneş etrafında elips biçimli yörüngelerde hareket ettiğini ve Güneş'e yaklaştıkça hızlandığını ortaya koydu.",
+        "whyItMatters": "Kepler yasaları, Newton'un evrensel kütleçekim kuramına giden yolu açtı ve günümüzde uydu yörüngelerini hesaplamakta hâlâ kullanılır."
+      },
+      "en-US": {
+        "title": "Kepler proved planets orbit in ellipses, not perfect circles",
+        "summary": "Analyzing Tycho Brahe's meticulous observations of Mars, Johannes Kepler showed that planets travel in elliptical orbits with the Sun at one focus, sweeping out equal areas in equal times.",
+        "whyItMatters": "Kepler's laws paved the way for Newton's law of gravity and still guide spacecraft trajectories today."
+      },
+      "en-GB": {
+        "title": "Kepler demonstrated that planetary orbits are ellipses rather than perfect circles",
+        "summary": "Using Tycho Brahe's precise observations of Mars, Johannes Kepler proved that planets follow elliptical paths with the Sun at one focus and move faster when closer to the Sun.",
+        "whyItMatters": "Kepler's three laws laid the groundwork for Newtonian gravity and remain essential for plotting satellite orbits."
+      }
+    }
+  },
+  "geography": {
+    "countryCode": "EC",
+    "coordinates": {
+      "lat": -0.9538,
+      "lng": -90.9656
+    },
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gal%C3%A1pagos_Islands",
+    "text": {
+      "tr-TR": {
+        "place": "Galápagos Adaları",
+        "region": "Büyük Okyanus · Ekvador",
+        "summary": "Güney Amerika kıyılarından yaklaşık 1.000 kilometre açıkta yer alan volkanik Galápagos Takımadaları, yalnızca burada yaşayan dev kaplumbağalar ve deniz iguanaları gibi endemik türleriyle tanınır.",
+        "funFact": "Charles Darwin'in 1835'te bu adalardaki ispinoz gagalarını gözlemlemesi, doğal seçilim kuramına ilham vermiştir."
+      },
+      "en-US": {
+        "place": "Galápagos Islands",
+        "region": "Pacific Ocean · Ecuador",
+        "summary": "Lying roughly 600 miles off Ecuador's coast, the volcanic Galápagos archipelago is famed for endemic wildlife found nowhere else, including giant tortoises and marine iguanas.",
+        "funFact": "Darwin's 1835 observations of island-to-island differences among finches helped inspire his theory of natural selection."
+      },
+      "en-GB": {
+        "place": "Galápagos Islands",
+        "region": "Pacific Ocean · Ecuador",
+        "summary": "Situated around 1,000 kilometres off the coast of Ecuador, the volcanic Galápagos archipelago hosts extraordinary endemic species such as giant tortoises and marine iguanas.",
+        "funFact": "Charles Darwin's 1835 survey of the islands' finches and mockingbirds became a cornerstone of evolutionary biology."
+      }
+    }
+  }
+}

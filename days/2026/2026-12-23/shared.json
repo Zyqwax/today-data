@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-23",
+  "status": "draft",
+  "generatedBy": "agent-research-v1",
+  "onThisDay": {
+    "events": [
+      {
+        "year": 1947,
+        "text": {
+          "tr-TR": "John Bardeen, Walter Brattain ve William Shockley, Bell Laboratuvarları'nda ilk çalışan transistörü tanıtarak modern elektroniğin temelini attı.",
+          "en-US": "John Bardeen, Walter Brattain, and William Shockley demonstrated the first working transistor at Bell Labs, launching modern electronics.",
+          "en-GB": "John Bardeen, Walter Brattain, and William Shockley demonstrated the first working transistor at Bell Labs, ushering in modern electronics."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Transistor"
+      },
+      {
+        "year": 1972,
+        "text": {
+          "tr-TR": "And Dağları'nda uçak kazası geçiren Uruguay ragbi takımından sağ kalan 16 kişi, 72 gün sonra kurtarıldı.",
+          "en-US": "Sixteen survivors of the Uruguayan Air Force Flight 571 crash in the Andes were rescued after 72 days.",
+          "en-GB": "Sixteen survivors of the Andes air crash involving a Uruguayan rugby team were rescued after 72 days."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Uruguayan_Air_Force_Flight_571"
+      }
+    ],
+    "births": [
+      {
+        "year": 1790,
+        "name": "Jean-François Champollion",
+        "note": {
+          "tr-TR": "Rosetta Taşı'ndan yararlanarak Mısır hiyerogliflerini çözen Fransız dilbilimci.",
+          "en-US": "French philologist who deciphered Egyptian hieroglyphs using the Rosetta Stone.",
+          "en-GB": "French scholar who deciphered Egyptian hieroglyphs with the help of the Rosetta Stone."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Champollion"
+      }
+    ],
+    "deaths": [
+      {
+        "year": 2013,
+        "name": "Mikhail Kalashnikov",
+        "note": {
+          "tr-TR": "Rus silah tasarımcısı ve mühendis.",
+          "en-US": "Russian general, inventor, and small-arms designer.",
+          "en-GB": "Russian military engineer and small-arms designer."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mikhail_Kalashnikov"
+      }
+    ]
+  },
+  "scienceFact": {
+    "category": "Technology",
+    "sourceName": "Wikipedia · Transistor",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Transistor",
+    "text": {
+      "tr-TR": {
+        "title": "İlk transistör avuç içi kadardı; bugün tek bir çipte milyarlarcası bulunuyor",
+        "summary": "1947'de Bell Laboratuvarları'nda germanyum kristalinden yapılan ilk nokta temaslı transistör, kırılgan vakum tüplerinin yerini aldı. Modern mikroişlemcilerde bir saç telinin binde biri kalınlığında milyarlarca transistör saniyede milyarlarca kez açılıp kapanır.",
+        "whyItMatters": "Transistör olmasaydı bilgisayarlar, akıllı telefonlar ve internet altyapısı bugünkü ölçeğine ulaşamazdı."
+      },
+      "en-US": {
+        "title": "The first transistor fit in a palm; today billions fit on a single chip",
+        "summary": "Built from germanium at Bell Labs in 1947, the point-contact transistor replaced bulky, fragile vacuum tubes. Modern silicon processors pack billions of microscopic transistors that switch billions of times per second.",
+        "whyItMatters": "Every computer, smartphone, and data center depends on transistors as its fundamental building block."
+      },
+      "en-GB": {
+        "title": "The first transistor fit in a hand; today billions sit on a single silicon chip",
+        "summary": "Demonstrated at Bell Labs in 1947 using germanium, the first transistor replaced bulky glass vacuum valves. Modern processors contain billions of nanometre-scale transistors switching billions of times every second.",
+        "whyItMatters": "The transistor is the foundational switch behind all modern computing, telecommunications, and digital electronics."
+      }
+    }
+  },
+  "geography": {
+    "countryCode": "EG",
+    "coordinates": {
+      "lat": 31.4017,
+      "lng": 30.4167
+    },
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rosetta",
+    "text": {
+      "tr-TR": {
+        "place": "Reşid (Rosetta)",
+        "region": "Nil Deltası · Mısır",
+        "summary": "Akdeniz kıyısında, Nil Nehri'nin batı kolunun denize döküldüğü noktada yer alan Reşid kenti, 1799'da bulunan ünlü Rosetta Taşı'na adını vermiştir.",
+        "funFact": "Üç farklı yazı sistemini yan yana taşıyan Rosetta Taşı, antik Mısır yazısının çözülmesini sağlayan anahtar olmuştur."
+      },
+      "en-US": {
+        "place": "Rosetta (Rashid)",
+        "region": "Nile Delta · Egypt",
+        "summary": "Located near the Mediterranean where the western branch of the Nile meets the sea, the Egyptian port city of Rashid—known as Rosetta—gave its name to the famous Rosetta Stone discovered nearby in 1799.",
+        "funFact": "Inscribed in three scripts, the stone enabled Champollion to unlock ancient Egyptian hieroglyphs."
+      },
+      "en-GB": {
+        "place": "Rosetta (Rashid)",
+        "region": "Nile Delta · Egypt",
+        "summary": "Situated where the western arm of the Nile reaches the Mediterranean, the Egyptian port city of Rashid—historically called Rosetta—gave its name to the Rosetta Stone unearthed in 1799.",
+        "funFact": "The trilingual decree carved into the granodiorite slab became the key to reading ancient Egyptian hieroglyphs."
+      }
+    }
+  }
+}

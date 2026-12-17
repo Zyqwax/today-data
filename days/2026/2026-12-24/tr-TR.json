@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-24",
+  "locale": "tr-TR",
+  "word": {
+    "term": "ufuk",
+    "pronunciation": "u-fuk",
+    "partOfSpeech": "isim",
+    "definition": "Açık arazide veya denizde gökle yerin birleşir gibi göründüğü sınır çizgisi; anlayış ve görüş genişliği.",
+    "example": "Ay yüzeyinin üzerinden yükselen Dünya, uzay çağının ufkunu değiştirdi.",
+    "origin": "Arapça 'ufuḳ' (gökyüzü sınırı, kenar) sözcüğünden Türkçeye geçmiştir.",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "idiom": {
+    "expression": "barış çubuğu yakmak",
+    "meaning": "Anlaşmazlığa son verip barışmak, uzlaşma sağlamak.",
+    "example": "İki rakip ekip yıl sonu toplantısında nihayet barış çubuğu yaktı.",
+    "origin": "Kuzey Amerika yerlilerinin barış antlaşmalarında ortak pipo içme geleneğinden Türkçeye çevrilerek yerleşmiştir.",
+    "equivalentInOtherLang": "bury the hatchet",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "proverb": {
+    "text": "Güneş balçıkla sıvanmaz",
+    "meaning": "Herkesin açıkça görebildiği gerçekler, yalan ve bahanelerle gizlenemez.",
+    "usage": "Açık bir gerçeği inkâr etmeye çalışanlara karşı söylenir.",
+    "equivalentInOtherLang": "You cannot hide the sun with a sieve",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "quote": {
+    "text": "Ay'ı keşfetmek için yola çıktık ama asıl keşfettiğimiz şey Dünya oldu.",
+    "author": "William Anders",
+    "authorNote": "Apollo 8 astronotu ve 'Earthrise' fotoğrafının çekicisi (1933–2024)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/William_Anders"
+  },
+  "etymology": {
+    "word": "ateşkes",
+    "rootLanguage": "Farsça + Türkçe birleşik sözcük",
+    "chain": [
+      "Farsça 'āteş' (ateş)",
+      "Türkçe 'kes-' (durdurmak)",
+      "Cumhuriyet dönemi Türkçe 'ateşkes' (silah bırakışması)"
+    ],
+    "explanation": "Fransızca 'cessez-le-feu' (ateşi kesin) ifadesinin Türkçeye birebir karşılığı olarak türetilmiştir.",
+    "sourceUrl": "https://www.nisanyansozluk.com/kelime/ate%C5%9Fkes"
+  },
+  "quiz": {
+    "question": "1968'de Apollo 8 görevinde Ay yörüngesinden çekilen ünlü 'Earthrise' fotoğrafını kim çekmiştir?",
+    "options": [
+      "Neil Armstrong",
+      "William Anders",
+      "Buzz Aldrin",
+      "Jim Lovell"
+    ],
+    "correctIndex": 1,
+    "explanation": "Astronot William Anders, 24 Aralık 1968'de Ay ufkundan doğan Dünya'yı fotoğrafladı."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Enerji Hesabı",
+    "prompt": "1 kalori yaklaşık 4,2 Joule'dür. 10 kalorilik bir enerji kaç Joule eder?",
+    "hints": [
+      "4,2 ile 10'u çarp."
+    ],
+    "answer": "42",
+    "acceptedAnswers": [
+      "42",
+      "42 J",
+      "42 Joule"
+    ],
+    "explanation": "10 × 4,2 = 42 Joule olur."
+  },
+  "wordGame": {
+    "answer": "BİLİM",
+    "hint": "Deney ve gözleme dayalı düzenli bilgi birikimi."
+  }
+}

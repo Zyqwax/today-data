@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-26",
+  "locale": "tr-TR",
+  "word": {
+    "term": "öngörü",
+    "pronunciation": "ön-gö-rü",
+    "partOfSpeech": "isim",
+    "definition": "Bir işin veya durumun ilerisini kestirebilme, önceden görebilme yeteneği; basiret.",
+    "example": "Babbage'ın mekanik hesaplama konusundaki öngörüsü çağının çok ötesindeydi.",
+    "origin": "Türkçe 'ön' + 'gör-' kökünden türetilmiştir.",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "idiom": {
+    "expression": "çağının ötesinde olmak",
+    "meaning": "Düşünce, tasarım veya buluşlarıyla yaşadığı dönemin anlayışından çok ileride bulunmak.",
+    "example": "Analitik Makine tasarımı, 19. yüzyıl sanayi teknolojisine göre çağının ötesindeydi.",
+    "origin": "Zaman sınırını aşan yenilikçiliği ifade eden yerleşik deyim.",
+    "equivalentInOtherLang": "ahead of one's time",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "proverb": {
+    "text": "Akıl akıldan üstündür",
+    "meaning": "Başkalarının görüş ve deneyimlerinden yararlanmak, tek başına düşünmekten daha iyi çözümler üretir.",
+    "usage": "Ekip çalışmasının ve danışmanın önemini vurgulamak için söylenir.",
+    "equivalentInOtherLang": "Two heads are better than one",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "quote": {
+    "text": "Hata yapmaktan korkmayan insan, hiçbir zaman yeni bir şey öğrenemez.",
+    "author": "Ahmet Hamdi Tanpınar",
+    "authorNote": "Türk şair, romancı ve edebiyat tarihçisi (1901–1962)",
+    "sourceUrl": "https://tr.wikiquote.org/wiki/Ahmet_Hamdi_Tanp%C4%B1nar"
+  },
+  "etymology": {
+    "word": "algoritma",
+    "rootLanguage": "Arapça kişi adından Ortaçağ Latincesi",
+    "chain": [
+      "Harezmî (Muhammed bin Musa el-Harezmî, 9. yy)",
+      "Latince 'Algorismi' (Harezmî'nin yöntemi)",
+      "Fransızca 'algorithme'",
+      "Türkçe 'algoritma'"
+    ],
+    "explanation": "Hint-Arap rakamlarıyla hesaplama yöntemini Avrupa'ya tanıtan büyük matematikçi Harezmî'nin Latinceleşmiş adından türemiştir.",
+    "sourceUrl": "https://www.nisanyansozluk.com/kelime/algoritma"
+  },
+  "quiz": {
+    "question": "1791'de doğan ve 'Analitik Makine' tasarımıyla bilgisayarın öncüsü kabul edilen İngiliz matematikçi kimdir?",
+    "options": [
+      "Alan Turing",
+      "Charles Babbage",
+      "George Boole",
+      "John Napier"
+    ],
+    "correctIndex": 1,
+    "explanation": "Charles Babbage, 26 Aralık 1791'de doğmuş ve programlanabilir mekanik bilgisayar fikrini geliştirmiştir."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Delikli Kartlar",
+    "prompt": "Bir makine her delikli kartta 8 satır bilgi okuyor. 12 karttaki toplam satır sayısı kaçtır?",
+    "hints": [
+      "8 ile 12'yi çarp."
+    ],
+    "answer": "96",
+    "acceptedAnswers": [
+      "96",
+      "96 satır"
+    ],
+    "explanation": "12 × 8 = 96 satır bilgi okunur."
+  },
+  "wordGame": {
+    "answer": "ÇARKI",
+    "hint": "Mekanik hesap makinelerinde dişli hareketini sağlayan dönen parça (yalın hâlde 5 harfli)."
+  }
+}

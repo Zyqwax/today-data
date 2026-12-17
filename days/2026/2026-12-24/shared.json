@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-24",
+  "status": "draft",
+  "generatedBy": "agent-research-v1",
+  "onThisDay": {
+    "events": [
+      {
+        "year": 1968,
+        "text": {
+          "tr-TR": "Apollo 8 mürettebatı Ay yörüngesindeyken William Anders ünlü 'Earthrise' (Dünya Doğuşu) fotoğrafını çekti.",
+          "en-US": "While orbiting the Moon aboard Apollo 8, astronaut William Anders captured the iconic 'Earthrise' photograph.",
+          "en-GB": "While orbiting the Moon on Apollo 8, astronaut William Anders took the famous 'Earthrise' photograph."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Earthrise"
+      },
+      {
+        "year": 1914,
+        "text": {
+          "tr-TR": "I. Dünya Savaşı'nın Batı Cephesi'nde İngiliz ve Alman askerleri arasında kendiliğinden gelişen Noel Ateşkesi yaşandı.",
+          "en-US": "Soldiers along the Western Front in World War I observed an unofficial Christmas Truce, singing carols and meeting in no man's land.",
+          "en-GB": "British and German soldiers along the Western Front observed an unofficial Christmas Truce in the trenches."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Christmas_truce"
+      }
+    ],
+    "births": [
+      {
+        "year": 1818,
+        "name": "James Prescott Joule",
+        "note": {
+          "tr-TR": "Enerjinin korunumu yasasına ve termodinamiğe öncülük eden İngiliz fizikçi.",
+          "en-US": "English physicist whose work on heat and mechanical work laid the basis for the conservation of energy.",
+          "en-GB": "English physicist whose experiments on heat and work underpinned the first law of thermodynamics."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/James_Prescott_Joule"
+      }
+    ],
+    "deaths": [
+      {
+        "year": 1524,
+        "name": "Vasco da Gama",
+        "note": {
+          "tr-TR": "Avrupa'dan Hindistan'a deniz yoluyla ulaşan ilk Portekizli kâşif.",
+          "en-US": "Portuguese explorer who was the first European to reach India by sea.",
+          "en-GB": "Portuguese navigator who pioneered the sea route from Europe to India."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vasco_da_Gama"
+      }
+    ]
+  },
+  "scienceFact": {
+    "category": "Physics",
+    "sourceName": "Wikipedia · Joule",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Joule",
+    "text": {
+      "tr-TR": {
+        "title": "Enerji birimi 'Joule', mekanik işin ısıya dönüşebildiğini kanıtlayan fizikçiden gelir",
+        "summary": "James Prescott Joule, 1840'larda düşen ağırlıklarla su içindeki bir çarkı döndürerek mekanik enerjinin doğrudan ısı enerjisine dönüştüğünü ölçtü. Bugün Uluslararası Birimler Sistemi'nde (SI) enerji birimi onun adını taşır.",
+        "whyItMatters": "Enerjinin yoktan var edilemediği ve yok edilemediği ilkesi, modern fizik ve mühendisliğin temel direğidir."
+      },
+      "en-US": {
+        "title": "The SI unit of energy is named after James Prescott Joule, who linked work and heat",
+        "summary": "In the 1840s, Joule used falling weights to spin paddles in water, proving that a fixed amount of mechanical work always produces a fixed amount of heat. The SI unit of energy honors his discovery.",
+        "whyItMatters": "The law of conservation of energy governs everything from power plants to cellular metabolism."
+      },
+      "en-GB": {
+        "title": "The energy unit 'joule' honours James Prescott Joule's proof linking work and heat",
+        "summary": "Through precision paddle-wheel experiments in the 1840s, Joule demonstrated that mechanical work converts into heat at a constant ratio, helping establish the conservation of energy.",
+        "whyItMatters": "Energy conservation underpins all modern physics, engineering, and climate science."
+      }
+    }
+  },
+  "geography": {
+    "countryCode": "AT",
+    "coordinates": {
+      "lat": 47.2692,
+      "lng": 11.4041
+    },
+    "sourceUrl": "https://en.wikipedia.org/wiki/Innsbruck",
+    "text": {
+      "tr-TR": {
+        "place": "Innsbruck",
+        "region": "Tirol · Avusturya",
+        "summary": "Alplerin kalbinde, Inn Nehri kıyısında kurulu Innsbruck, tarihi kent dokusunu 2.300 metreyi aşan karlı dağ zirveleriyle birleştirir. İki kez Kış Olimpiyatları'na ev sahipliği yapmıştır.",
+        "funFact": "Şehrin adı Almancada 'Inn Nehri üzerindeki köprü' anlamına gelir."
+      },
+      "en-US": {
+        "place": "Innsbruck",
+        "region": "Tyrol · Austria",
+        "summary": "Nestled along the Inn River in the Austrian Alps, Innsbruck pairs medieval streets with towering peaks over 7,500 feet high. It has hosted the Winter Olympics twice.",
+        "funFact": "The city's name literally means 'bridge over the Inn.'"
+      },
+      "en-GB": {
+        "place": "Innsbruck",
+        "region": "Tyrol · Austria",
+        "summary": "Set on the River Inn in the Austrian Alps, Innsbruck combines historic architecture with dramatic peaks rising above 2,300 metres. It has twice hosted the Winter Olympic Games.",
+        "funFact": "Its name translates directly as 'bridge over the Inn'."
+      }
+    }
+  }
+}

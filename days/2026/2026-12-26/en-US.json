@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-26",
+  "locale": "en-US",
+  "word": {
+    "term": "pioneer",
+    "pronunciation": "/ˌpaɪ.əˈnɪr/",
+    "partOfSpeech": "noun",
+    "definition": "A person who is among the first to explore, develop, or apply a new area of knowledge or activity.",
+    "example": "Charles Babbage was a pioneer of mechanical computing long before electronic circuits existed.",
+    "origin": "From Old French 'peonier' ('foot soldier, trench digger'), from 'peon' ('foot soldier').",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/pioneer"
+  },
+  "idiom": {
+    "expression": "ahead of one's time",
+    "meaning": "Having ideas or creations too advanced to be fully appreciated in one's own era.",
+    "example": "Babbage's Analytical Engine was decades ahead of its time.",
+    "origin": "From the metaphor of moving faster along a timeline than contemporaries.",
+    "equivalentInOtherLang": "çağının ötesinde olmak",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/ahead%20of%20one%27s%20time"
+  },
+  "proverb": {
+    "text": "Two heads are better than one",
+    "meaning": "Working together with someone else often produces better ideas than working alone.",
+    "usage": "Used when inviting collaboration on a tough problem.",
+    "equivalentInOtherLang": "Akıl akıldan üstündür",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/two-heads-are-better-than-one"
+  },
+  "quote": {
+    "text": "Errors using inadequate data are much less than those using no data at all.",
+    "author": "Charles Babbage",
+    "authorNote": "English mathematician and inventor (1791–1871)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Charles_Babbage"
+  },
+  "etymology": {
+    "word": "algorithm",
+    "rootLanguage": "Arabic personal name via Medieval Latin",
+    "chain": [
+      "Arabic 'al-Khwārizmī' (9th-century mathematician)",
+      "Medieval Latin 'algorismus'",
+      "English 'algorithm'"
+    ],
+    "explanation": "Named after Persian-born scholar Muhammad ibn Musa al-Khwarizmi, whose treatise introduced decimal arithmetic to Europe.",
+    "sourceUrl": "https://www.etymonline.com/word/algorithm"
+  },
+  "quiz": {
+    "question": "Who wrote the first published computer algorithm for Charles Babbage's Analytical Engine?",
+    "options": [
+      "Grace Hopper",
+      "Ada Lovelace",
+      "Hedy Lamarr",
+      "Katherine Johnson"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ada Lovelace published an algorithm for computing Bernoulli numbers on Babbage's Analytical Engine in 1843."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Punched Card Rows",
+    "prompt": "A mechanical loom reads 12 rows per punched card. How many rows are read across 15 cards?",
+    "hints": [
+      "Multiply 12 by 15."
+    ],
+    "answer": "180",
+    "acceptedAnswers": [
+      "180",
+      "180 rows"
+    ],
+    "explanation": "12 × 15 = 180 rows."
+  },
+  "wordGame": {
+    "answer": "GEARS",
+    "hint": "Toothed wheels that powered Babbage's mechanical calculators."
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-21",
+  "locale": "tr-TR",
+  "word": {
+    "term": "sebat",
+    "pronunciation": "se-bat",
+    "partOfSpeech": "isim",
+    "definition": "Sözünden veya kararlarından dönmeme, bir işi sonuna kadar sürdürme kararlılığı.",
+    "example": "Zorlu çalışma temposuna rağmen gösterdiği sebat sayesinde projesini başarıyla tamamladı.",
+    "origin": "Arapça 'ṯabāt' (sağlam durma, yerinden oynamama) kökünden Türkçeye geçmiştir.",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "idiom": {
+    "expression": "iğneyle kuyu kazmak",
+    "meaning": "Çok yetersiz imkânlarla, büyük sabır ve emek isteyen son derece güç bir işi başarmaya çalışmak.",
+    "example": "Eski arşiv belgelerini tek tek taramak âdeta iğneyle kuyu kazmak gibiydi.",
+    "origin": "Küçük bir araçla büyük bir kazı yapma imgesinden doğarak sabırlı emeği anlatan bir deyime dönüşmüştür.",
+    "equivalentInOtherLang": "an uphill battle",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "proverb": {
+    "text": "Sabır acıdır, meyvesi tatlıdır",
+    "meaning": "Güçlüklere katlanmak başta zor gelse de sonunda beklenen güzel ve değerli sonuca ulaşılır.",
+    "usage": "Uzun soluklu bir çabanın ortasında yorulan birine moral vermek için söylenir.",
+    "equivalentInOtherLang": "Patience is bitter, but its fruit is sweet",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "quote": {
+    "text": "Bilim, gerçeği aramaktan başka bir şey değildir.",
+    "author": "Cahit Arf",
+    "authorNote": "Türk matematikçi (1910–1997)",
+    "sourceUrl": "https://tr.wikiquote.org/wiki/Cahit_Arf"
+  },
+  "etymology": {
+    "word": "kış",
+    "rootLanguage": "Ön Türkçe",
+    "chain": [
+      "Ön Türkçe '*kïš' (kış mevsimi)",
+      "Eski Türkçe 'kış'",
+      "Türkiye Türkçesi 'kış'"
+    ],
+    "explanation": "Türkçenin en eski dönemlerinden beri bilinen temel mevsim adlarından biridir; Orhun Yazıtları'nda da aynı anlamda geçer.",
+    "sourceUrl": "https://www.nisanyansozluk.com/kelime/k%C4%B1%C5%9F"
+  },
+  "quiz": {
+    "question": "21 Aralık 1968'de fırlatılan ve Dünya'nın alçak yörüngesinden ayrılarak Ay'a giden ilk insanlı uzay görevi hangisidir?",
+    "options": [
+      "Apollo 7",
+      "Apollo 8",
+      "Apollo 10",
+      "Apollo 11"
+    ],
+    "correctIndex": 1,
+    "explanation": "Apollo 8, 21 Aralık 1968'de fırlatılarak Ay yörüngesine giren ilk insanlı uzay aracı oldu."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Gündönümü Mumları",
+    "prompt": "En uzun gecede yakılan 3 mumdan biri her saat 2 cm, diğer ikisi her saat 1'er cm kısalıyor. 5 saatin sonunda 3 mum toplam kaç cm kısalmış olur?",
+    "hints": [
+      "Her saatte toplam kısalma 2 + 1 + 1 = 4 cm'dir.",
+      "4 cm ile 5 saati çarp."
+    ],
+    "answer": "20",
+    "acceptedAnswers": [
+      "20",
+      "20 cm"
+    ],
+    "explanation": "Saatlik toplam kısalma 2 + 1 + 1 = 4 cm'dir. 5 saatte 4 × 5 = 20 cm kısalır."
+  },
+  "wordGame": {
+    "answer": "RADYO",
+    "hint": "Radyum ile aynı kökten adını alan kablosuz yayın aracı."
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-22",
+  "status": "draft",
+  "generatedBy": "agent-research-v1",
+  "onThisDay": {
+    "events": [
+      {
+        "year": 1885,
+        "text": {
+          "tr-TR": "İto Hirobumi, Japonya'nın ilk başbakanı olarak göreve başladı ve modern kabine sistemi kuruldu.",
+          "en-US": "Itō Hirobumi took office as the first Prime Minister of Japan, establishing the nation's modern cabinet system.",
+          "en-GB": "Itō Hirobumi became the first Prime Minister of Japan, inaugurating the country's modern cabinet system."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/It%C5%8D_Hirobumi"
+      },
+      {
+        "year": 1989,
+        "text": {
+          "tr-TR": "Berlin Duvarı'nın simge kapılarından Brandenburg Kapısı, yaklaşık 30 yıl aradan sonra Doğu ve Batı Berlin arasında yeniden açıldı.",
+          "en-US": "Berlin's Brandenburg Gate reopened between East and West Berlin after nearly 30 years of Cold War division.",
+          "en-GB": "The Brandenburg Gate in Berlin reopened to pedestrians between East and West Berlin after nearly three decades."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Brandenburg_Gate"
+      }
+    ],
+    "births": [
+      {
+        "year": 1887,
+        "name": "Srinivasa Ramanujan",
+        "note": {
+          "tr-TR": "Sayılar kuramı ve sonsuz serilere olağanüstü katkılar yapan Hint matematikçi.",
+          "en-US": "Indian mathematician renowned for profound contributions to number theory and infinite series.",
+          "en-GB": "Indian mathematician celebrated for extraordinary discoveries in number theory and infinite series."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan"
+      }
+    ],
+    "deaths": [
+      {
+        "year": 1880,
+        "name": "George Eliot",
+        "note": {
+          "tr-TR": "Middlemarch romanıyla tanınan İngiliz yazar Mary Ann Evans'ın kalem adı.",
+          "en-US": "Pen name of English novelist Mary Ann Evans, author of Middlemarch.",
+          "en-GB": "Pen name of English novelist Mary Ann Evans, author of Middlemarch."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/George_Eliot"
+      }
+    ]
+  },
+  "scienceFact": {
+    "category": "Physics",
+    "sourceName": "Wikipedia · Coelacanth",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coelacanth",
+    "text": {
+      "tr-TR": {
+        "title": "66 milyon yıldır soyu tükendiği sanılan sölakant 1938'de canlı bulundu",
+        "summary": "22 Aralık 1938'de Güney Afrika kıyılarında yakalanan bir balık, bilim dünyasında şok etkisi yarattı. Fosil kayıtlarına göre Kretase döneminden beri yok olduğu düşünülen lob yüzgeçli sölakant hâlâ derin denizlerde yaşıyordu.",
+        "whyItMatters": "Sölakant, omurgalıların sudan karaya geçiş evrimini anlamak için yaşayan en önemli fosil örneklerinden biridir."
+      },
+      "en-US": {
+        "title": "Thought extinct for 66 million years, a living coelacanth was found in 1938",
+        "summary": "On December 22, 1938, a fishing trawler off South Africa brought up a lobe-finned fish known only from fossils dating back to the Cretaceous period, astonishing marine biologists worldwide.",
+        "whyItMatters": "As a 'living fossil,' the coelacanth offers vital clues about how early lobe-finned fishes evolved into land-dwelling tetrapods."
+      },
+      "en-GB": {
+        "title": "Thought extinct for 66 million years, a living coelacanth was identified in 1938",
+        "summary": "On 22 December 1938, a trawler off South Africa landed a lobe-finned fish previously known only from Cretaceous fossils, prompting a landmark moment in zoology.",
+        "whyItMatters": "Studying the coelacanth helps evolutionary biologists trace the transition from aquatic vertebrates to four-limbed land animals."
+      }
+    }
+  },
+  "geography": {
+    "countryCode": "NO",
+    "coordinates": {
+      "lat": 62.1048,
+      "lng": 7.2059
+    },
+    "sourceUrl": "https://en.wikipedia.org/wiki/Geirangerfjord",
+    "text": {
+      "tr-TR": {
+        "place": "Geiranger Fiyordu",
+        "region": "Møre og Romsdal · Norveç",
+        "summary": "Norveç'in batısında yer alan Geiranger Fiyordu, 15 kilometre uzunluğunda S biçimli bir buzul vadisidir. Sarp kayalıklardan dökülen Yedi Kız Kardeş Şelalesi ve berrak sularıyla UNESCO Dünya Mirası listesindedir.",
+        "funFact": "Fiyordun yan duvarları su seviyesinden 1.400 metreye kadar dik yükselir."
+      },
+      "en-US": {
+        "place": "Geirangerfjord",
+        "region": "Møre og Romsdal · Norway",
+        "summary": "Carved by glaciers in western Norway, Geirangerfjord is a 9-mile-long S-shaped sea inlet flanked by sheer cliffs and plunging waterfalls such as the Seven Sisters. It is a UNESCO World Heritage Site.",
+        "funFact": "Surrounding mountain walls rise nearly 4,600 feet (1,400 meters) straight above the water."
+      },
+      "en-GB": {
+        "place": "Geirangerfjord",
+        "region": "Møre og Romsdal · Norway",
+        "summary": "Located in western Norway, Geirangerfjord is a 15-kilometre S-shaped glacial inlet framed by steep cliffs and dramatic waterfalls including the Seven Sisters. It holds UNESCO World Heritage status.",
+        "funFact": "Its granite walls tower up to 1,400 metres directly above the fjord's surface."
+      }
+    }
+  }
+}

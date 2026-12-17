@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-27",
+  "locale": "en-US",
+  "word": {
+    "term": "fastidious",
+    "pronunciation": "/fæsˈtɪd.i.əs/",
+    "partOfSpeech": "adjective",
+    "definition": "Very attentive to and concerned about accuracy and detail.",
+    "example": "Kepler relied on Tycho Brahe's fastidious astronomical tables to deduce elliptical orbits.",
+    "origin": "From Latin 'fastīdiōsus' ('disdainful, squeamish, over-particular'), from 'fastīdium' ('loathing, delicacy').",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/fastidious"
+  },
+  "idiom": {
+    "expression": "set sail",
+    "meaning": "To begin a voyage or embark on a major new endeavor.",
+    "example": "Darwin set sail aboard HMS Beagle at just 22 years old.",
+    "origin": "From raising a ship's sails to catch the wind and leave port.",
+    "equivalentInOtherLang": "yelken açmak",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/set%20sail"
+  },
+  "proverb": {
+    "text": "Fortune favors the prepared mind",
+    "meaning": "People who study and prepare thoroughly are best positioned to recognize and seize lucky breakthroughs.",
+    "usage": "Often paraphrased from Louis Pasteur to encourage readiness.",
+    "equivalentInOtherLang": "Şans hazırlıklı zihne güler",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Louis_Pasteur"
+  },
+  "quote": {
+    "text": "In the fields of observation chance favors only the prepared mind.",
+    "author": "Louis Pasteur",
+    "authorNote": "French chemist and microbiologist (1822–1895)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Louis_Pasteur"
+  },
+  "etymology": {
+    "word": "vaccine",
+    "rootLanguage": "Latin via French",
+    "chain": [
+      "Latin 'vacca' (cow)",
+      "Latin 'variolae vaccīnae' (cowpox)",
+      "French 'vaccin'",
+      "English 'vaccine'"
+    ],
+    "explanation": "Coined from Edward Jenner's use of cowpox to protect against smallpox; Pasteur later generalized the term to honor Jenner.",
+    "sourceUrl": "https://www.etymonline.com/word/vaccine"
+  },
+  "quiz": {
+    "question": "What shape did Johannes Kepler prove planetary orbits actually follow?",
+    "options": [
+      "Perfect circles",
+      "Ellipses",
+      "Parabolas",
+      "Squares"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kepler's First Law states that every planet's orbit is an ellipse with the Sun at one focus."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Voyage Log",
+    "prompt": "A research vessel sails 420 nautical miles in week one, half as far in week two, and three times week two's distance in week three. What is the total distance sailed over the three weeks?",
+    "hints": [
+      "Week 2 = 210 miles.",
+      "Week 3 = 630 miles."
+    ],
+    "answer": "1260",
+    "acceptedAnswers": [
+      "1260",
+      "1260 miles",
+      "1260 nautical miles"
+    ],
+    "explanation": "420 + 210 + 630 = 1,260 nautical miles."
+  },
+  "wordGame": {
+    "answer": "FINCH",
+    "hint": "Small Galápagos bird whose beak variations inspired Darwin."
+  }
+}

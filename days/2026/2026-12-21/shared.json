@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-21",
+  "status": "draft",
+  "generatedBy": "agent-research-v1",
+  "onThisDay": {
+    "events": [
+      {
+        "year": 1898,
+        "text": {
+          "tr-TR": "Marie ve Pierre Curie, radyoaktif bir element olan radyumu keşfettiklerini Paris Bilimler Akademisi'ne bildirdi.",
+          "en-US": "Marie and Pierre Curie announced their discovery of the radioactive element radium to the French Academy of Sciences.",
+          "en-GB": "Marie and Pierre Curie announced their discovery of the radioactive element radium to the French Academy of Sciences."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Radium"
+      },
+      {
+        "year": 1968,
+        "text": {
+          "tr-TR": "Apollo 8 uzay aracı fırlatıldı; insanlar ilk kez Dünya'nın alçak yörüngesinden ayrılarak Ay'a doğru yola çıktı.",
+          "en-US": "Apollo 8 launched from Kennedy Space Center, becoming the first crewed spacecraft to leave low Earth orbit and travel to the Moon.",
+          "en-GB": "Apollo 8 launched from Florida, becoming the first crewed spacecraft to leave low Earth orbit and journey to the Moon."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Apollo_8"
+      },
+      {
+        "year": 1913,
+        "text": {
+          "tr-TR": "Arthur Wynne tarafından hazırlanan ilk modern kare bulmaca, New York World gazetesinin pazar ekinde yayımlandı.",
+          "en-US": "Arthur Wynne's 'Word-Cross' puzzle, widely recognized as the first modern crossword puzzle, appeared in the New York World.",
+          "en-GB": "Arthur Wynne's 'Word-Cross', widely regarded as the first modern crossword puzzle, was published in the New York World."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Crossword"
+      }
+    ],
+    "births": [
+      {
+        "year": 1917,
+        "name": "Heinrich Böll",
+        "note": {
+          "tr-TR": "1972 Nobel Edebiyat Ödülü sahibi Alman yazar.",
+          "en-US": "German writer and recipient of the 1972 Nobel Prize in Literature.",
+          "en-GB": "German author who won the 1972 Nobel Prize in Literature."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Heinrich_B%C3%B6ll"
+      }
+    ],
+    "deaths": [
+      {
+        "year": 1375,
+        "name": "Giovanni Boccaccio",
+        "note": {
+          "tr-TR": "Decameron adlı eseriyle tanınan İtalyan yazar ve hümanist.",
+          "en-US": "Italian writer, poet, and Renaissance humanist best known for The Decameron.",
+          "en-GB": "Italian writer and humanist celebrated for The Decameron."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Giovanni_Boccaccio"
+      }
+    ]
+  },
+  "scienceFact": {
+    "category": "Astronomy",
+    "sourceName": "Wikipedia · Winter solstice",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Winter_solstice",
+    "text": {
+      "tr-TR": {
+        "title": "Kış gündönümünde Güneş gökyüzünde yılın en alçak yayını çizer",
+        "summary": "21 Aralık civarında gerçekleşen kış gündönümünde Kuzey Yarımküre Güneş'ten en uzak açıyla eğilir. Bu nedenle Güneş öğle vaktinde ufuktan en düşük yüksekliğe çıkar ve yılın en kısa gündüzü ile en uzun gecesi yaşanır.",
+        "whyItMatters": "Gündönümleri antik çağlardan beri tarım takvimlerinin ve astronomik gözlemlerin temel referans noktası olmuştur."
+      },
+      "en-US": {
+        "title": "On the winter solstice, the Sun traces its lowest arc across the northern sky",
+        "summary": "Around December 21, the Northern Hemisphere reaches its maximum tilt away from the Sun. As a result, the noonday Sun sits at its lowest elevation of the year, producing the shortest period of daylight.",
+        "whyItMatters": "Solstices have anchored agricultural calendars and astronomical timekeeping for thousands of years."
+      },
+      "en-GB": {
+        "title": "At the winter solstice, the Sun follows its lowest path across the northern sky",
+        "summary": "Around 21 December, the Northern Hemisphere tilts furthest away from the Sun. The midday Sun reaches its lowest point in the sky, bringing the shortest day and longest night of the year.",
+        "whyItMatters": "Solstice alignments shaped prehistoric monuments such as Stonehenge and remain key markers in solar astronomy."
+      }
+    }
+  },
+  "geography": {
+    "countryCode": "PE",
+    "coordinates": {
+      "lat": -13.1631,
+      "lng": -72.545
+    },
+    "sourceUrl": "https://en.wikipedia.org/wiki/Machu_Picchu",
+    "text": {
+      "tr-TR": {
+        "place": "Machu Picchu",
+        "region": "Cusco · Peru",
+        "summary": "And Dağları'nın 2.430 metre yüksekliğindeki bir sırtına kurulan Machu Picchu, 15. yüzyılda İnka İmparatorluğu tarafından inşa edildi. Harç kullanılmadan birbirine kilitlenen taş duvarları depremlere karşı olağanüstü dayanıklılık gösterir.",
+        "funFact": "İnkalar bu taşları keserken demir aletler yerine daha sert taş çekiçler ve bronz keskiler kullanmıştır."
+      },
+      "en-US": {
+        "place": "Machu Picchu",
+        "region": "Cusco · Peru",
+        "summary": "Perched 7,970 feet (2,430 meters) high on an Andean mountain ridge, Machu Picchu was built by the Inca Empire in the 15th century. Its dry-stone walls fit together without mortar, allowing them to flex and survive earthquakes.",
+        "funFact": "Inca masons shaped the granite blocks without iron tools, using harder river stones and bronze chisels."
+      },
+      "en-GB": {
+        "place": "Machu Picchu",
+        "region": "Cusco · Peru",
+        "summary": "Set 2,430 metres above sea level on an Andean ridge, Machu Picchu was built by the Inca Empire in the 15th century. Its precisely cut dry-stone walls lock together without mortar, giving remarkable resilience against earthquakes.",
+        "funFact": "Inca builders dressed the granite blocks using harder stone hammers rather than iron tools."
+      }
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-24",
+  "locale": "en-GB",
+  "word": {
+    "term": "fragile",
+    "pronunciation": "/ˈfrædʒ.aɪl/",
+    "partOfSpeech": "adjective",
+    "definition": "Easily broken, damaged, or delicate.",
+    "example": "From lunar orbit, Earth looked both vivid and remarkably fragile.",
+    "origin": "From Latin 'fragilis' ('easily broken'), related to 'frangere' ('to break').",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/fragile"
+  },
+  "idiom": {
+    "expression": "extend an olive branch",
+    "meaning": "To make a gesture of peace or reconciliation.",
+    "example": "He extended an olive branch by inviting his rival to the festive dinner.",
+    "origin": "From ancient Greek and biblical symbolism where an olive branch represented peace.",
+    "equivalentInOtherLang": "zeytin dalı uzatmak",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/olive-branch"
+  },
+  "proverb": {
+    "text": "Goodwill is better than gold",
+    "meaning": "Kindness and friendly relations are more valuable than material wealth.",
+    "usage": "Used to remind people that trust and harmony outlast money.",
+    "equivalentInOtherLang": "İyi niyet altından değerlidir",
+    "sourceUrl": "https://www.collinsdictionary.com/dictionary/english/goodwill"
+  },
+  "quote": {
+    "text": "There is nothing like looking, if you want to find something.",
+    "author": "J. R. R. Tolkien",
+    "authorNote": "English writer and philologist (1892–1973)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/J._R._R._Tolkien"
+  },
+  "etymology": {
+    "word": "carol",
+    "rootLanguage": "Old French via Greek",
+    "chain": [
+      "Ancient Greek 'choraules' (flute player for a ring dance)",
+      "Old French 'carole' (round dance with singing)",
+      "English 'carol'"
+    ],
+    "explanation": "Originally a joyful ring dance accompanied by song, 'carol' narrowed over the centuries to mean a festive hymn.",
+    "sourceUrl": "https://www.etymonline.com/word/carol"
+  },
+  "quiz": {
+    "question": "Which physicist born on 24 December 1818 gave his name to the SI unit of energy?",
+    "options": [
+      "Michael Faraday",
+      "James Prescott Joule",
+      "Lord Kelvin",
+      "James Clerk Maxwell"
+    ],
+    "correctIndex": 1,
+    "explanation": "James Prescott Joule, born in Salford on 24 December 1818, is honoured by the SI unit of energy, the joule."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Alpine Bridge Lamps",
+    "prompt": "A footbridge in Innsbruck has lamps spaced every 15 metres along both sides, including both ends. If the bridge is 60 metres long, how many lamps are there in total?",
+    "hints": [
+      "On one side, 60 / 15 = 4 gaps means 5 lamps.",
+      "Double 5 for both sides."
+    ],
+    "answer": "10",
+    "acceptedAnswers": [
+      "10",
+      "10 lamps"
+    ],
+    "explanation": "Each side has 60/15 + 1 = 5 lamps, so both sides together have 5 × 2 = 10 lamps."
+  },
+  "wordGame": {
+    "answer": "JOULE",
+    "hint": "The SI unit of energy named after the physicist born on Christmas Eve 1818."
+  }
+}

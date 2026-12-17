@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-25",
+  "status": "draft",
+  "generatedBy": "agent-research-v1",
+  "onThisDay": {
+    "events": [
+      {
+        "year": 800,
+        "text": {
+          "tr-TR": "Şarlman, Roma'da Papa III. Leo tarafından Kutsal Roma İmparatoru olarak taçlandırıldı.",
+          "en-US": "Charlemagne was crowned Emperor of the Romans by Pope Leo III in St. Peter's Basilica in Rome.",
+          "en-GB": "Charlemagne was crowned Emperor by Pope Leo III in Rome."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Charlemagne"
+      },
+      {
+        "year": 2021,
+        "text": {
+          "tr-TR": "James Webb Uzay Teleskobu (JWST), Fransız Guyanası'ndan Ariane 5 roketiyle başarıyla fırlatıldı.",
+          "en-US": "The James Webb Space Telescope launched aboard an Ariane 5 rocket from French Guiana.",
+          "en-GB": "The James Webb Space Telescope launched on an Ariane 5 rocket from Kourou, French Guiana."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope"
+      }
+    ],
+    "births": [
+      {
+        "year": 1642,
+        "name": "Isaac Newton",
+        "note": {
+          "tr-TR": "Klasik mekaniğin ve evrensel kütleçekim yasasının kurucusu İngiliz fizikçi ve matematikçi (Jülyen takvimine göre 25 Aralık).",
+          "en-US": "English physicist and mathematician who formulated the laws of motion and universal gravitation (Dec 25 Old Style).",
+          "en-GB": "English physicist and mathematician who formulated the laws of motion and gravity (25 December Old Style)."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Isaac_Newton"
+      }
+    ],
+    "deaths": [
+      {
+        "year": 1977,
+        "name": "Charlie Chaplin",
+        "note": {
+          "tr-TR": "Sessiz sinemanın efsanevi İngiliz oyuncusu, yönetmeni ve bestecisi.",
+          "en-US": "Iconic English comic actor, filmmaker, and composer of the silent film era.",
+          "en-GB": "Legendary English comic actor and filmmaker of the silent cinema era."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Charlie_Chaplin"
+      }
+    ]
+  },
+  "scienceFact": {
+    "category": "Astronomy",
+    "sourceName": "Wikipedia · James Webb Space Telescope",
+    "sourceUrl": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+    "text": {
+      "tr-TR": {
+        "title": "James Webb Teleskobu evreni kızılötesi ışıkla görerek ilk galaksilere bakar",
+        "summary": "6,5 metrelik altın kaplı berilyum aynasıyla James Webb Uzay Teleskobu, Dünya'dan 1,5 milyon kilometre uzaktaki L2 noktasında görev yapar. Evrenin genişlemesi nedeniyle kırmızıya kaymış en eski galaksi ışıklarını yakalar.",
+        "whyItMatters": "Kızılötesi gözlemler, yıldızların doğduğu toz bulutlarının içini ve ötegezegenlerin atmosferlerini incelememizi sağlar."
+      },
+      "en-US": {
+        "title": "The James Webb Space Telescope observes the early universe in infrared light",
+        "summary": "With a 6.5-meter gold-coated beryllium mirror orbiting 1 million miles from Earth at Lagrange Point 2, JWST captures ancient starlight stretched into infrared wavelengths by cosmic expansion.",
+        "whyItMatters": "Infrared astronomy peers through cosmic dust to reveal star formation and analyze exoplanet atmospheres."
+      },
+      "en-GB": {
+        "title": "The James Webb Space Telescope peers into the early cosmos using infrared light",
+        "summary": "Operating 1.5 million kilometres from Earth at the Sun–Earth L2 point, JWST's 6.5-metre gold-coated mirror detects ancient light redshifted into the infrared by the expansion of the universe.",
+        "whyItMatters": "Infrared observations penetrate dense dust clouds to study stellar nurseries and exoplanet atmospheres."
+      }
+    }
+  },
+  "geography": {
+    "countryCode": "GF",
+    "coordinates": {
+      "lat": 5.1673,
+      "lng": -52.6836
+    },
+    "sourceUrl": "https://en.wikipedia.org/wiki/Guiana_Space_Centre",
+    "text": {
+      "tr-TR": {
+        "place": "Kourou (Guyana Uzay Merkezi)",
+        "region": "Fransız Guyanası · Güney Amerika",
+        "summary": "Ekvator'a yalnızca 5 derece uzaklıktaki Kourou, Dünya'nın kendi ekseni etrafındaki dönüş hızından en fazla yararlanılan uzay limanlarından biridir.",
+        "funFact": "Ekvator'a yakın fırlatmalar roketlere doğuya doğru ek hız kazandırarak yakıt tasarrufu sağlar."
+      },
+      "en-US": {
+        "place": "Kourou (Guiana Space Centre)",
+        "region": "French Guiana · South America",
+        "summary": "Located just 5 degrees north of the Equator, Kourou serves as Europe's primary spaceport, taking advantage of Earth's maximum rotational speed near the equatorial belt.",
+        "funFact": "Launching eastward near the Equator gives rockets an extra boost of roughly 1,000 mph from Earth's spin."
+      },
+      "en-GB": {
+        "place": "Kourou (Guiana Space Centre)",
+        "region": "French Guiana · South America",
+        "summary": "Positioned just 5 degrees north of the Equator, Kourou is Europe's main spaceport, exploiting Earth's rapid equatorial spin for orbital launches.",
+        "funFact": "An eastward launch from Kourou gains a natural speed boost of over 1,600 km/h from Earth's rotation."
+      }
+    }
+  }
+}

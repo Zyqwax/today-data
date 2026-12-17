@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-25",
+  "locale": "en-US",
+  "word": {
+    "term": "celestial",
+    "pronunciation": "/səˈles.tʃəl/",
+    "partOfSpeech": "adjective",
+    "definition": "Positioned in or relating to the sky or outer space as observed in astronomy.",
+    "example": "Astronomers calibrated the mirror to capture faint celestial objects billions of light-years away.",
+    "origin": "From Latin 'caelestis' ('heavenly, of the sky'), from 'caelum' ('sky, heaven').",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/celestial"
+  },
+  "idiom": {
+    "expression": "on cloud nine",
+    "meaning": "Extremely happy or elated.",
+    "example": "The engineering team was on cloud nine after the mirror unfolded without a hitch.",
+    "origin": "Likely derived from the 1896 International Cloud Atlas classifying cumulonimbus as cloud type 9, the highest.",
+    "equivalentInOtherLang": "havalara uçmak",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/on%20cloud%20nine"
+  },
+  "proverb": {
+    "text": "Every good gift comes from above",
+    "meaning": "Gratitude for blessings and good fortune reminds us to appreciate what we receive.",
+    "usage": "Spoken in moments of thankfulness and celebration.",
+    "equivalentInOtherLang": "Her iyilik yukarıdan gelir",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/blessing"
+  },
+  "quote": {
+    "text": "If I have seen further it is by standing on the shoulders of Giants.",
+    "author": "Isaac Newton",
+    "authorNote": "English physicist and mathematician (1642–1727)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Isaac_Newton"
+  },
+  "etymology": {
+    "word": "gravity",
+    "rootLanguage": "Latin via Old French",
+    "chain": [
+      "Latin 'gravis' (heavy, weighty)",
+      "Latin 'gravitās' (heaviness, seriousness)",
+      "Old French 'gravité'",
+      "English 'gravity'"
+    ],
+    "explanation": "Originally meaning 'seriousness of manner', it gained its physical sense of gravitational attraction in the 17th century.",
+    "sourceUrl": "https://www.etymonline.com/word/gravity"
+  },
+  "quiz": {
+    "question": "From which spaceport was the James Webb Space Telescope launched on December 25, 2021?",
+    "options": [
+      "Cape Canaveral",
+      "Kourou, French Guiana",
+      "Baikonur Cosmodrome",
+      "Vandenberg"
+    ],
+    "correctIndex": 1,
+    "explanation": "JWST launched aboard an Ariane 5 rocket from the Guiana Space Centre in Kourou, French Guiana."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Hexagonal Mirror Array",
+    "prompt": "A telescope's primary mirror has 6 hexagonal segments in an inner ring and 12 segments in an outer ring, with an open center. How many mirror segments are there in total?",
+    "hints": [
+      "Add the inner ring (6) and outer ring (12)."
+    ],
+    "answer": "18",
+    "acceptedAnswers": [
+      "18",
+      "18 segments"
+    ],
+    "explanation": "6 + 12 = 18 hexagonal mirror segments—the exact layout of the James Webb Space Telescope."
+  },
+  "wordGame": {
+    "answer": "PRISM",
+    "hint": "A glass block Newton used to split white light into a rainbow spectrum."
+  }
+}

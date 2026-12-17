@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-26",
+  "status": "draft",
+  "generatedBy": "agent-research-v1",
+  "onThisDay": {
+    "events": [
+      {
+        "year": 1898,
+        "text": {
+          "tr-TR": "Marie ve Pierre Curie, polonyumdan sonra keşfettikleri ikinci yeni radyoaktif elementi 'radyum' olarak adlandırdı.",
+          "en-US": "Marie and Pierre Curie formally named the newly isolated radioactive element radium.",
+          "en-GB": "Marie and Pierre Curie named their newly discovered radioactive element radium."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Marie_Curie"
+      },
+      {
+        "year": 1991,
+        "text": {
+          "tr-TR": "Sovyetler Birliği Yüksek Sovyet Meclisi, SSCB'nin resmen dağıldığını ilan etti.",
+          "en-US": "The Supreme Soviet of the Soviet Union formally dissolved the USSR, ending the Soviet state.",
+          "en-GB": "The Supreme Soviet formally voted to dissolve the Soviet Union."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union"
+      }
+    ],
+    "births": [
+      {
+        "year": 1791,
+        "name": "Charles Babbage",
+        "note": {
+          "tr-TR": "Programlanabilir mekanik bilgisayar kavramının öncüsü İngiliz matematikçi ve mucit.",
+          "en-US": "English mathematician and inventor who originated the concept of a programmable mechanical computer.",
+          "en-GB": "English polymath and inventor who conceived the first programmable mechanical computer."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Charles_Babbage"
+      }
+    ],
+    "deaths": [
+      {
+        "year": 1972,
+        "name": "Harry S. Truman",
+        "note": {
+          "tr-TR": "Amerika Birleşik Devletleri'nin 33. başkanı.",
+          "en-US": "33rd President of the United States.",
+          "en-GB": "33rd President of the United States."
+        },
+        "sourceUrl": "https://en.wikipedia.org/wiki/Harry_S._Truman"
+      }
+    ]
+  },
+  "scienceFact": {
+    "category": "Computing",
+    "sourceName": "Wikipedia · Analytical Engine",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Analytical_Engine",
+    "text": {
+      "tr-TR": {
+        "title": "1837'de tasarlanan Analitik Makine, modern bilgisayarların tüm temel bileşenlerini içeriyordu",
+        "summary": "Charles Babbage'ın tasarladığı buharla çalışan Analitik Makine, aritmetik işlem birimi (Mill), bellek (Store), koşullu dallanma ve delikli kartlarla girdi-çıktı sistemine sahipti. Ada Lovelace bu makine için ilk algoritmayı yazdı.",
+        "whyItMatters": "Modern bilgisayar mimarisi, Babbage ve Lovelace'ın 19. yüzyılda ortaya koyduğu mantıksal yapıyı hâlâ korur."
+      },
+      "en-US": {
+        "title": "Designed in 1837, Babbage's Analytical Engine already had CPU, memory, and loops",
+        "summary": "Charles Babbage's mechanical Analytical Engine featured an arithmetic unit ('the Mill'), memory ('the Store'), conditional branching, and punched-card input. Ada Lovelace wrote the first published algorithm for it.",
+        "whyItMatters": "Modern computer architecture still follows the separation of processing, memory, and control first sketched in the 1830s."
+      },
+      "en-GB": {
+        "title": "Babbage's 1837 Analytical Engine anticipated the core architecture of modern computers",
+        "summary": "Designed by Charles Babbage, the mechanical Analytical Engine included a processor ('the Mill'), memory ('the Store'), conditional branching, and punched-card input. Ada Lovelace authored its first algorithm.",
+        "whyItMatters": "Every modern digital computer still relies on the logical separation of memory and processing pioneered by Babbage and Lovelace."
+      }
+    }
+  },
+  "geography": {
+    "countryCode": "NZ",
+    "coordinates": {
+      "lat": -44.6414,
+      "lng": 167.8974
+    },
+    "sourceUrl": "https://en.wikipedia.org/wiki/Milford_Sound",
+    "text": {
+      "tr-TR": {
+        "place": "Milford Sound (Piopiotahi)",
+        "region": "Fiordland · Yeni Zelanda",
+        "summary": "Yeni Zelanda'nın Güney Adası'nda yer alan Milford Sound, yağmur ormanlarıyla kaplı dik kayalıkların arasından Tasman Denizi'ne açılan görkemli bir fiyorttur.",
+        "funFact": "Yılda yaklaşık 6.400 mm yağış alması sayesinde yağmur yağdığında kayalıklardan yüzlerce geçici şelale dökülür."
+      },
+      "en-US": {
+        "place": "Milford Sound (Piopiotahi)",
+        "region": "Fiordland · New Zealand",
+        "summary": "Carved into New Zealand's South Island, Milford Sound is a dramatic fiord flanked by rainforest-clad cliffs rising to Mitre Peak above the Tasman Sea.",
+        "funFact": "Receiving over 250 inches of rain a year, its steep walls sprout hundreds of temporary waterfalls after every downpour."
+      },
+      "en-GB": {
+        "place": "Milford Sound (Piopiotahi)",
+        "region": "Fiordland · New Zealand",
+        "summary": "Located on New Zealand's South Island, Milford Sound is a dramatic fiord framed by steep, rainforest-draped cliffs and Mitre Peak.",
+        "funFact": "With roughly 6,400 mm of annual rainfall, heavy showers create hundreds of temporary waterfalls cascading down the rock faces."
+      }
+    }
+  }
+}

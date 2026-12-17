@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-21",
+  "locale": "en-GB",
+  "word": {
+    "term": "wintry",
+    "pronunciation": "/ˈwɪn.tri/",
+    "partOfSpeech": "adjective",
+    "definition": "Characteristic of winter, especially cold, bleak, or snowy; or metaphorically chilly and unfriendly.",
+    "example": "A wintry gust swept across the moor just before dusk.",
+    "origin": "From Old English 'wintrig', formed from 'winter' + '-ig' ('-y').",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/wintry"
+  },
+  "idiom": {
+    "expression": "keep your chin up",
+    "meaning": "To remain cheerful and determined in a difficult situation.",
+    "example": "Keep your chin up—the days start getting longer after today.",
+    "origin": "Popularised in early 20th-century English from the image of holding one's head high.",
+    "equivalentInOtherLang": "moralini yüksek tutmak",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/keep-your-chin-up"
+  },
+  "proverb": {
+    "text": "More haste, less speed",
+    "meaning": "Rushing carelessly often causes mistakes that slow you down in the end.",
+    "usage": "Used as a gentle warning when someone is hurrying through delicate work.",
+    "equivalentInOtherLang": "Acele işe şeytan karışır",
+    "sourceUrl": "https://www.collinsdictionary.com/dictionary/english/more-haste-less-speed"
+  },
+  "quote": {
+    "text": "The shortest day has passed, and whatever nastiness of weather we may look forward to in January and February, at least we notice that the days are getting longer.",
+    "author": "Vita Sackville-West",
+    "authorNote": "English author and garden designer (1892–1962)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Vita_Sackville-West"
+  },
+  "etymology": {
+    "word": "winter",
+    "rootLanguage": "Proto-Germanic",
+    "chain": [
+      "Proto-Germanic '*wintruz' (winter, possibly 'wet season')",
+      "Old English 'winter'",
+      "Modern English 'winter'"
+    ],
+    "explanation": "In Old English, 'winter' was also used to count years—for example, saying someone was 'twenty winters old'.",
+    "sourceUrl": "https://www.etymonline.com/word/winter"
+  },
+  "quiz": {
+    "question": "Which newspaper published Arthur Wynne's first modern crossword puzzle on 21 December 1913?",
+    "options": [
+      "The Times",
+      "New York World",
+      "The Guardian",
+      "Chicago Tribune"
+    ],
+    "correctIndex": 1,
+    "explanation": "Arthur Wynne's 'Word-Cross' puzzle appeared in the Sunday supplement of the New York World on 21 December 1913."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Andean Terrace Count",
+    "prompt": "An agricultural terrace system has 5 levels. The top level has 14 plots, and each lower level has 4 more plots than the one above it. How many plots are there in total?",
+    "hints": [
+      "Write the five numbers: 14, 18, 22, 26, 30.",
+      "Sum 14 + 18 + 22 + 26 + 30."
+    ],
+    "answer": "110",
+    "acceptedAnswers": [
+      "110",
+      "110 plots"
+    ],
+    "explanation": "The five levels hold 14 + 18 + 22 + 26 + 30 = 110 plots."
+  },
+  "wordGame": {
+    "answer": "FROST",
+    "hint": "Thin ice crystals that form on cold winter mornings."
+  }
+}

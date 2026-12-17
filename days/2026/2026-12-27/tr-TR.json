@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-27",
+  "locale": "tr-TR",
+  "word": {
+    "term": "gözlem",
+    "pronunciation": "göz-lem",
+    "partOfSpeech": "isim",
+    "definition": "Bir nesneyi, olayı veya doğa gerçeğini niteliklerini anlamak amacıyla dikkatle inceleme.",
+    "example": "Tycho Brahe'nin yıllarca süren gökyüzü gözlemleri Kepler'in yasalarını mümkün kıldı.",
+    "origin": "Türkçe 'göz' adından türetilmiş 'gözle-' fiilinden '+m' ekiyle yapılmıştır.",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "idiom": {
+    "expression": "yelken açmak",
+    "meaning": "Yeni bir yolculuğa, işe veya döneme başlamak.",
+    "example": "Genç araştırmacılar yeni yıl öncesi uluslararası bir projeye yelken açtı.",
+    "origin": "Denizcilikte geminin rüzgârı yakalamak için yelkenlerini açmasından mecaza geçmiştir.",
+    "equivalentInOtherLang": "set sail",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "proverb": {
+    "text": "Gezen tilki, yatan aslandan yeğdir",
+    "meaning": "Çaba gösteren ve araştıran kimse, yetenekli olup tembellik edenden daha başarılı olur.",
+    "usage": "Harekete geçmenin ve yerinde durmamanın önemini vurgulamak için kullanılır.",
+    "equivalentInOtherLang": "A rolling stone gathers no moss",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "quote": {
+    "text": "Şans, yalnızca hazırlıklı zihinlere güler.",
+    "author": "Louis Pasteur",
+    "authorNote": "Fransız kimyager ve mikrobiyolog (1822–1895)",
+    "sourceUrl": "https://tr.wikiquote.org/wiki/Louis_Pasteur"
+  },
+  "etymology": {
+    "word": "elips",
+    "rootLanguage": "Eski Yunanca",
+    "chain": [
+      "Eski Yunanca 'elleipsis' (eksik kalma, eksiklik)",
+      "Latince 'ellipsis'",
+      "Fransızca 'ellipse'",
+      "Türkçe 'elips'"
+    ],
+    "explanation": "Koninin ekseniyle kesişen düzlemin eğiminin koni yan doğrusundan 'eksik' kalması nedeniyle Pergeli Apollonios tarafından adlandırılmıştır.",
+    "sourceUrl": "https://www.nisanyansozluk.com/kelime/elips"
+  },
+  "quiz": {
+    "question": "27 Aralık 1831'de Charles Darwin'in beş yıllık dünya yolculuğuna çıktığı geminin adı nedir?",
+    "options": [
+      "HMS Endeavour",
+      "HMS Beagle",
+      "HMS Victory",
+      "HMS Challenger"
+    ],
+    "correctIndex": 1,
+    "explanation": "Charles Darwin, 27 Aralık 1831'de Plymouth'tan HMS Beagle gemisiyle yola çıktı."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Beagle Seyir Defteri",
+    "prompt": "Bir gemi ilk hafta 420 deniz mili, ikinci hafta bunun yarısı kadar, üçüncü hafta ise ikinci haftanın 3 katı kadar yol alıyor. Üç haftada toplam kaç deniz mili yol almıştır?",
+    "hints": [
+      "İkinci hafta: 420 / 2 = 210 mil.",
+      "Üçüncü hafta: 210 × 3 = 630 mil."
+    ],
+    "answer": "1260",
+    "acceptedAnswers": [
+      "1260",
+      "1260 mil",
+      "1260 deniz mili"
+    ],
+    "explanation": "420 + 210 + 630 = 1260 deniz mili yol almıştır."
+  },
+  "wordGame": {
+    "answer": "ELİPS",
+    "hint": "Kepler'in gezegen yörüngeleri için kanıtladığı geometrik şekil."
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-22",
+  "locale": "tr-TR",
+  "word": {
+    "term": "dehâ",
+    "pronunciation": "de-hâ",
+    "partOfSpeech": "isim",
+    "definition": "İnsan zekâsının, yaratıcı gücünün erişebileceği en yüksek düzey; olağanüstü yetenekli kimse.",
+    "example": "Ramanujan'ın formülleri matematik tarihinde eşsiz bir dehânın ürünü olarak görülür.",
+    "origin": "Arapça 'dahāʾ' (keskin zekâ, üstün akıl) sözcüğünden Türkçeye geçmiştir.",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "idiom": {
+    "expression": "çığır açmak",
+    "meaning": "Yeni bir yöntem, akım veya anlayış başlatarak kendisinden sonrakilere yol göstermek.",
+    "example": "Genç araştırmacının geliştirdiği algoritma, veri sıkıştırma alanında çığır açtı.",
+    "origin": "Karlı yolda yürüyerek arkadan gelenlere iz (çığır) açma benzetmesinden doğmuştur.",
+    "equivalentInOtherLang": "break new ground",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "proverb": {
+    "text": "İşleyen demir pas tutmaz",
+    "meaning": "Sürekli çalışan, üreten ve zihnini kullanan kimse körelmez, dinç ve yetenekli kalır.",
+    "usage": "Düzenli çalışmanın ve pratik yapmanın önemini vurgulamak için kullanılır.",
+    "equivalentInOtherLang": "Use it or lose it",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "quote": {
+    "text": "Bir denklem, Tanrı'nın bir düşüncesini ifade etmedikçe benim için hiçbir anlam taşımaz.",
+    "author": "Srinivasa Ramanujan",
+    "authorNote": "Hint matematikçi (1887–1920)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Srinivasa_Ramanujan"
+  },
+  "etymology": {
+    "word": "fiyort",
+    "rootLanguage": "Eski Norsça → Norveççe",
+    "chain": [
+      "Eski Norsça 'fjǫrðr' (dar deniz girintisi)",
+      "Norveççe 'fjord'",
+      "Fransızca üzerinden Türkçe 'fiyort'"
+    ],
+    "explanation": "Buzulların oyduğu dar ve derin deniz körfezlerini tanımlayan sözcük, Norveççeden Avrupa dillerine ve Türkçeye girmiştir.",
+    "sourceUrl": "https://www.nisanyansozluk.com/kelime/fiyort"
+  },
+  "quiz": {
+    "question": "1938 yılının 22 Aralık gününde Güney Afrika açıklarında canlı olarak yakalanan ve milyonlarca yıldır soyu tükendiği sanılan balık hangisidir?",
+    "options": [
+      "Köpekbalığı",
+      "Sölakant",
+      "Mersin balığı",
+      "Fener balığı"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lob yüzgeçli sölakant balığı 22 Aralık 1938'de canlı olarak yakalanarak bilim dünyasını şaşırttı."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Ramanujan'ın Taksi Sayısı",
+    "prompt": "Ünlü 1729 sayısı iki küpün toplamı olarak iki farklı yolla yazılabilir: 1³ + 12³ = 1729. Peki 9³ + 10³ toplamı kaçtır?",
+    "hints": [
+      "9³ = 729 ve 10³ = 1000.",
+      "İkisini topla."
+    ],
+    "answer": "1729",
+    "acceptedAnswers": [
+      "1729"
+    ],
+    "explanation": "9³ = 729 ve 10³ = 1000 olduğundan 729 + 1000 = 1729 elde edilir."
+  },
+  "wordGame": {
+    "answer": "BUZUL",
+    "hint": "Fiyortları oyan dev hareketli buz kütlesi."
+  }
+}

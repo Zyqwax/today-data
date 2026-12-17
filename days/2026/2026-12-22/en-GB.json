@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-22",
+  "locale": "en-GB",
+  "word": {
+    "term": "ingenious",
+    "pronunciation": "/ɪnˈdʒiː.ni.əs/",
+    "partOfSpeech": "adjective",
+    "definition": "Clever, original, and inventive in solving problems or designing things.",
+    "example": "Her ingenious proof reduced a ten-page calculation to three crisp lines.",
+    "origin": "From Latin 'ingeniōsus' ('gifted with intellect'), from 'ingenium' ('innate ability').",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/ingenious"
+  },
+  "idiom": {
+    "expression": "a bolt from the blue",
+    "meaning": "A sudden, completely unexpected event or piece of news.",
+    "example": "Finding a living coelacanth in 1938 came as a bolt from the blue for zoologists.",
+    "origin": "Refers to a lightning bolt striking unexpectedly from a clear blue sky.",
+    "equivalentInOtherLang": "beklenmedik şok / gökten düşmüş gibi",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/a-bolt-from-the-blue"
+  },
+  "proverb": {
+    "text": "Great minds think alike",
+    "meaning": "Intelligent people often arrive at the same idea independently.",
+    "usage": "Often said lightly when two people suggest the exact same solution at once.",
+    "equivalentInOtherLang": "Akıl akılla birdir",
+    "sourceUrl": "https://www.collinsdictionary.com/dictionary/english/great-minds-think-alike"
+  },
+  "quote": {
+    "text": "Adventure is not outside man; it is within.",
+    "author": "George Eliot",
+    "authorNote": "English novelist (1819–1880)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/George_Eliot"
+  },
+  "etymology": {
+    "word": "cabinet",
+    "rootLanguage": "Latin via Italian and French",
+    "chain": [
+      "Medieval Latin 'capanna' (hut, small room)",
+      "Italian 'gabinetto' (small private room)",
+      "French 'cabinet'",
+      "English 'cabinet'"
+    ],
+    "explanation": "Originally a small private study where a monarch met trusted advisers, the word came to mean the council of ministers itself.",
+    "sourceUrl": "https://www.etymonline.com/word/cabinet"
+  },
+  "quiz": {
+    "question": "Who became the first Prime Minister of Japan on 22 December 1885?",
+    "options": [
+      "Meiji",
+      "Itō Hirobumi",
+      "Saigō Takamori",
+      "Fukuzawa Yukichi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Itō Hirobumi took office as Japan's first Prime Minister on 22 December 1885."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Ferry Across the Fjord",
+    "prompt": "A ferry crosses a 15-kilometre fjord at 30 km/h and returns at 15 km/h. How many minutes does the entire round trip take?",
+    "hints": [
+      "Outbound time is 15 / 30 = 0.5 hours (30 minutes).",
+      "Return time is 15 / 15 = 1 hour (60 minutes)."
+    ],
+    "answer": "90",
+    "acceptedAnswers": [
+      "90",
+      "90 minutes"
+    ],
+    "explanation": "The outward crossing takes 30 minutes and the return takes 60 minutes, totalling 90 minutes."
+  },
+  "wordGame": {
+    "answer": "CUBES",
+    "hint": "Ramanujan's 1729 is famous as the sum of two of these powers in two ways."
+  }
+}

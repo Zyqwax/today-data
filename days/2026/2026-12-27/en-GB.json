@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-27",
+  "locale": "en-GB",
+  "word": {
+    "term": "voyage",
+    "pronunciation": "/ˈvɔɪ.ɪdʒ/",
+    "partOfSpeech": "noun",
+    "definition": "A long journey involving travel by sea or in space.",
+    "example": "HMS Beagle's five-year voyage transformed natural history.",
+    "origin": "From Latin 'viāticum' ('provisions for a journey'), via Old French 'veiage'.",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/voyage"
+  },
+  "idiom": {
+    "expression": "weather the storm",
+    "meaning": "To survive a difficult period without suffering lasting harm.",
+    "example": "The crew weathered the storm off Cape Horn before reaching calmer waters.",
+    "origin": "From maritime usage, meaning to steer a ship safely through rough seas.",
+    "equivalentInOtherLang": "fırtınayı atlatmak",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/weather-the-storm"
+  },
+  "proverb": {
+    "text": "Smooth seas do not make skilful sailors",
+    "meaning": "Challenges and adversity build real competence and resilience.",
+    "usage": "Used to encourage someone facing a steep learning curve.",
+    "equivalentInOtherLang": "Durgun deniz usta denizci yetiştirmez",
+    "sourceUrl": "https://www.collinsdictionary.com/dictionary/english/sailor"
+  },
+  "quote": {
+    "text": "I have called this principle, by which each slight variation, if useful, is preserved, by the term of Natural Selection.",
+    "author": "Charles Darwin",
+    "authorNote": "English naturalist (1809–1882)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Charles_Darwin"
+  },
+  "etymology": {
+    "word": "beagle",
+    "rootLanguage": "Old French",
+    "chain": [
+      "Old French 'beegueule' (wide-throated, loud-voiced)",
+      "Middle English 'begle'",
+      "Modern English 'beagle'"
+    ],
+    "explanation": "Named for the small scent hound's loud baying voice; the Royal Navy named the 10-gun brig HMS Beagle after the breed.",
+    "sourceUrl": "https://www.etymonline.com/word/beagle"
+  },
+  "quiz": {
+    "question": "Which French microbiologist was born on 27 December 1822 in Dole, France?",
+    "options": [
+      "Antoine Lavoisier",
+      "Louis Pasteur",
+      "Pierre Curie",
+      "Henri Becquerel"
+    ],
+    "correctIndex": 1,
+    "explanation": "Louis Pasteur was born on 27 December 1822 and went on to pioneer germ theory and pasteurisation."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Orbital Period Check",
+    "prompt": "A fictional dwarf planet orbits its star in 8 years. If it has completed 15 full orbits since discovery, how many years have passed?",
+    "hints": [
+      "Multiply 8 by 15."
+    ],
+    "answer": "120",
+    "acceptedAnswers": [
+      "120",
+      "120 years"
+    ],
+    "explanation": "8 × 15 = 120 years."
+  },
+  "wordGame": {
+    "answer": "ATOLL",
+    "hint": "A ring-shaped coral reef or island that Darwin studied on the Beagle voyage."
+  }
+}

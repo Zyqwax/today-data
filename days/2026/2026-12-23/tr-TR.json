@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-23",
+  "locale": "tr-TR",
+  "word": {
+    "term": "muamma",
+    "pronunciation": "mu-am-ma",
+    "partOfSpeech": "isim",
+    "definition": "Anlaşılmayan, sırrı çözülemeyen durum veya bilmece.",
+    "example": "Champollion'dan önce hiyeroglifler yüzyıllar boyunca büyük bir muamma olarak kalmıştı.",
+    "origin": "Arapça 'muʿammā' (gizlenmiş, örtülü söz) kelimesinden Türkçeye geçmiştir.",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "idiom": {
+    "expression": "çorap söküğü gibi gelmek",
+    "meaning": "Bir engelin aşılmasının ardından devamındaki işlerin peş peşe ve kolayca çözülmesi.",
+    "example": "İlk iki işareti çözdükten sonra diğerleri çorap söküğü gibi geldi.",
+    "origin": "Örgü çoraptaki tek bir ilmeğin kaçmasıyla bütün örgünün hızla çözülmesi benzetmesine dayanır.",
+    "equivalentInOtherLang": "fall into place like dominoes",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "proverb": {
+    "text": "Bilmemek ayıp değil, öğrenmemek ayıp",
+    "meaning": "Bir konuyu bilmemek doğal bir durumdur; asıl kusur, merak edip sormamak ve öğrenmekten kaçınmaktır.",
+    "usage": "Soru sormaktan çekinen birini cesaretlendirmek için söylenir.",
+    "equivalentInOtherLang": "He who asks is a fool for five minutes, he who does not ask remains a fool forever",
+    "sourceUrl": "https://sozluk.gov.tr/"
+  },
+  "quote": {
+    "text": "Geçmişi anlamak, bugünü aydınlatan en güçlü ışıktır.",
+    "author": "Halil İnalcık",
+    "authorNote": "Türk tarihçi (1916–2016)",
+    "sourceUrl": "https://tr.wikiquote.org/wiki/Halil_%C4%B0nalc%C4%B1k"
+  },
+  "etymology": {
+    "word": "hiyeroglif",
+    "rootLanguage": "Eski Yunanca",
+    "chain": [
+      "Eski Yunanca 'hieros' (kutsal) + 'glyphein' (oymak)",
+      "Yunanca 'hieroglyphikos' (kutsal oyma yazı)",
+      "Fransızca 'hiéroglyphe'",
+      "Türkçe 'hiyeroglif'"
+    ],
+    "explanation": "Yunanlılar, Mısır tapınaklarının duvarlarına oyulmuş resimli yazıyı 'kutsal oyma yazı' anlamına gelen bu terimle adlandırmıştır.",
+    "sourceUrl": "https://www.nisanyansozluk.com/kelime/hiyeroglif"
+  },
+  "quiz": {
+    "question": "1947 yılında Bell Laboratuvarları'nda tanıtılan ve modern elektroniğin temelini oluşturan yarı iletken devre elemanı nedir?",
+    "options": [
+      "Kapasitör",
+      "Transistör",
+      "Bobin",
+      "Sigorta"
+    ],
+    "correctIndex": 1,
+    "explanation": "John Bardeen, Walter Brattain ve William Shockley ilk çalışan transistörü 23 Aralık 1947'de tanıttı."
+  },
+  "puzzle": {
+    "type": "logic",
+    "title": "Üç Yazıt",
+    "prompt": "Bir müzede üç taş tablet yan yana duruyor: A, B ve C. A tableti B'nin solundadır. C tableti A'nın solunda değildir, ama B'nin de sağında değildir. Soldan sağa sıralama nasıldır?",
+    "hints": [
+      "C, A'nın solunda değilse A'nın sağındadır.",
+      "C, B'nin sağında değilse B'nin solundadır."
+    ],
+    "answer": "ACB",
+    "acceptedAnswers": [
+      "ACB",
+      "A-C-B",
+      "A, C, B"
+    ],
+    "explanation": "C, A'nın sağında ve B'nin solunda olduğuna göre tek sıralama soldan sağa A - C - B şeklindedir."
+  },
+  "wordGame": {
+    "answer": "TAŞIT",
+    "hint": "Kara, deniz veya havada yolcu ve yük taşıyan araç."
+  }
+}

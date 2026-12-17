@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-22",
+  "locale": "en-US",
+  "word": {
+    "term": "prodigy",
+    "pronunciation": "/ˈprɑː.də.dʒi/",
+    "partOfSpeech": "noun",
+    "definition": "A person, especially a young one, endowed with extraordinary talent or ability.",
+    "example": "Srinivasa Ramanujan was a mathematical prodigy who filled notebooks with original theorems.",
+    "origin": "From Latin 'prōdigium' ('omen, marvel, extraordinary thing').",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/prodigy"
+  },
+  "idiom": {
+    "expression": "break new ground",
+    "meaning": "To pioneer an original method, idea, or achievement never done before.",
+    "example": "The lab broke new ground by imaging proteins at atomic resolution.",
+    "origin": "From the literal act of plowing or digging untouched soil for the first time.",
+    "equivalentInOtherLang": "çığır açmak",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/break%20new%20ground"
+  },
+  "proverb": {
+    "text": "Necessity is the mother of invention",
+    "meaning": "When a pressing need arises, people find creative ways to solve the problem.",
+    "usage": "Spoken when limited resources inspire a clever workaround.",
+    "equivalentInOtherLang": "İhtiyaç icadın anasıdır",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/necessity-is-the-mother-of-invention"
+  },
+  "quote": {
+    "text": "It is never too late to be what you might have been.",
+    "author": "George Eliot",
+    "authorNote": "English novelist (1819–1880)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/George_Eliot"
+  },
+  "etymology": {
+    "word": "fjord",
+    "rootLanguage": "Old Norse via Norwegian",
+    "chain": [
+      "Proto-Germanic '*ferþuz' (inlet, crossing)",
+      "Old Norse 'fjǫrðr'",
+      "Norwegian 'fjord'",
+      "English 'fjord'"
+    ],
+    "explanation": "Related to the English word 'firth' and 'ford', all tracing back to an ancient root meaning a passage or crossing over water.",
+    "sourceUrl": "https://www.etymonline.com/word/fjord"
+  },
+  "quiz": {
+    "question": "Which Berlin landmark reopened between East and West Berlin on December 22, 1989?",
+    "options": [
+      "Checkpoint Charlie",
+      "Brandenburg Gate",
+      "Reichstag",
+      "Alexanderplatz Tower"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Brandenburg Gate reopened on December 22, 1989, symbolizing the end of Berlin's Cold War division."
+  },
+  "puzzle": {
+    "type": "math",
+    "title": "Ramanujan's Taxi Number",
+    "prompt": "The famous number 1729 equals 1³ + 12³. What is 9³ + 10³?",
+    "hints": [
+      "Calculate 9 × 9 × 9 = 729.",
+      "Add 10 × 10 × 10 = 1000."
+    ],
+    "answer": "1729",
+    "acceptedAnswers": [
+      "1729"
+    ],
+    "explanation": "9³ = 729 and 10³ = 1,000, so 729 + 1,000 = 1729—the smallest number expressible as the sum of two cubes in two ways."
+  },
+  "wordGame": {
+    "answer": "FJORD",
+    "hint": "A deep, narrow sea inlet carved by ancient glaciers."
+  }
+}

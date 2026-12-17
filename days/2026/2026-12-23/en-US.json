@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-23",
+  "locale": "en-US",
+  "word": {
+    "term": "decipher",
+    "pronunciation": "/dɪˈsaɪ.fər/",
+    "partOfSpeech": "verb",
+    "definition": "To succeed in understanding, interpreting, or converting coded or obscure writing into plain language.",
+    "example": "Champollion spent years comparing names in Greek and Egyptian scripts to decipher hieroglyphs.",
+    "origin": "From 'de-' + 'cipher' (zero, secret code), from Arabic 'ṣifr' ('empty, zero').",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/decipher"
+  },
+  "idiom": {
+    "expression": "crack the code",
+    "meaning": "To solve a difficult puzzle or figure out how a complex system works.",
+    "example": "After weeks of testing, the team finally cracked the code on battery longevity.",
+    "origin": "From cryptography and codebreaking, extended to any tough problem.",
+    "equivalentInOtherLang": "şifreyi çözmek / işin sırrını bulmak",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/crack%20the%20code"
+  },
+  "proverb": {
+    "text": "Where there's smoke, there's fire",
+    "meaning": "If there are persistent signs or rumors of something, there is usually some truth behind them.",
+    "usage": "Used when multiple clues point to an underlying cause.",
+    "equivalentInOtherLang": "Ateş olmayan yerden duman çıkmaz",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/where-there-s-smoke-there-s-fire"
+  },
+  "quote": {
+    "text": "It is a complex effort to read the past, yet every inscription is a voice waiting to be heard.",
+    "author": "Jean-François Champollion",
+    "authorNote": "French scholar and decipherer of hieroglyphs (1790–1832)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Jean-Fran%C3%A7ois_Champollion"
+  },
+  "etymology": {
+    "word": "transistor",
+    "rootLanguage": "English blend (coined 1948)",
+    "chain": [
+      "'transfer' + 'resistor'",
+      "Coined by John R. Pierce at Bell Labs (1948)",
+      "English 'transistor'"
+    ],
+    "explanation": "Bell Labs engineer John R. Pierce coined the portmanteau because the device transferred electrical signals across a resistor.",
+    "sourceUrl": "https://www.etymonline.com/word/transistor"
+  },
+  "quiz": {
+    "question": "Which artifact helped Jean-François Champollion decipher Egyptian hieroglyphs?",
+    "options": [
+      "Cyrus Cylinder",
+      "Rosetta Stone",
+      "Behistun Inscription",
+      "Dead Sea Scrolls"
+    ],
+    "correctIndex": 1,
+    "explanation": "The trilingual Rosetta Stone allowed Champollion to match Greek royal names to Egyptian hieroglyphic cartouches."
+  },
+  "puzzle": {
+    "type": "logic",
+    "title": "Three Tablets",
+    "prompt": "Three stone tablets—A, B, and C—sit in a row. A is to the left of B. C is not to the left of A, and C is not to the right of B. What is the order from left to right?",
+    "hints": [
+      "If C is not left of A, C is to the right of A.",
+      "If C is not right of B, C is to the left of B."
+    ],
+    "answer": "ACB",
+    "acceptedAnswers": [
+      "ACB",
+      "A-C-B",
+      "A, C, B"
+    ],
+    "explanation": "Since C sits between A on the left and B on the right, the order is A, C, B."
+  },
+  "wordGame": {
+    "answer": "GLYPH",
+    "hint": "A carved symbol or character in an ancient writing system."
+  }
+}

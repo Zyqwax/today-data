@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-23",
+  "locale": "en-GB",
+  "word": {
+    "term": "enigmatic",
+    "pronunciation": "/ˌen.ɪɡˈmæt.ɪk/",
+    "partOfSpeech": "adjective",
+    "definition": "Mysterious and difficult to interpret or understand.",
+    "example": "The museum's enigmatic stone slab drew curious visitors all afternoon.",
+    "origin": "From Greek 'ainigma' ('riddle'), via Latin 'aenigma'.",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/enigmatic"
+  },
+  "idiom": {
+    "expression": "read between the lines",
+    "meaning": "To infer an unstated or hidden meaning from what someone writes or says.",
+    "example": "Reading between the lines of the memo, it was clear the deadline would move.",
+    "origin": "Originally from steganography, where secret messages were written between lines of normal text.",
+    "equivalentInOtherLang": "satır aralarını okumak",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/read-between-the-lines"
+  },
+  "proverb": {
+    "text": "Truth will out",
+    "meaning": "Hidden facts or secrets will eventually become known.",
+    "usage": "Used when someone is confident that the real story will emerge over time.",
+    "equivalentInOtherLang": "Gerçek er geç ortaya çıkar",
+    "sourceUrl": "https://www.collinsdictionary.com/dictionary/english/truth-will-out"
+  },
+  "quote": {
+    "text": "Every language is a temple in which the soul of those who speak it is enshrined.",
+    "author": "Oliver Wendell Holmes Sr.",
+    "authorNote": "American physician and writer (1809–1894)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Oliver_Wendell_Holmes_Sr."
+  },
+  "etymology": {
+    "word": "cipher",
+    "rootLanguage": "Arabic via Medieval Latin and Old French",
+    "chain": [
+      "Arabic 'ṣifr' (zero, empty)",
+      "Medieval Latin 'cifra'",
+      "Old French 'cifre'",
+      "English 'cipher'"
+    ],
+    "explanation": "Originally meaning 'zero' in Arabic numerals, the word later came to mean any secret code or encoded message.",
+    "sourceUrl": "https://www.etymonline.com/word/cipher"
+  },
+  "quiz": {
+    "question": "At which research facility was the first working transistor demonstrated on 23 December 1947?",
+    "options": [
+      "Cavendish Laboratory",
+      "Bell Labs",
+      "CERN",
+      "MIT Radiation Lab"
+    ],
+    "correctIndex": 1,
+    "explanation": "The first point-contact transistor was demonstrated at Bell Labs in New Jersey on 23 December 1947."
+  },
+  "puzzle": {
+    "type": "logic",
+    "title": "Logic Gate Pair",
+    "prompt": "Two switches, P and Q, control a lamp. The lamp lights up only when P is ON and Q is OFF. If there are 4 possible ON/OFF combinations for (P, Q), how many combinations turn the lamp OFF?",
+    "hints": [
+      "Only 1 combination turns the lamp ON.",
+      "Subtract 1 from 4."
+    ],
+    "answer": "3",
+    "acceptedAnswers": [
+      "3",
+      "three"
+    ],
+    "explanation": "Out of the 4 combinations, only (ON, OFF) lights the lamp, so 3 combinations leave it OFF."
+  },
+  "wordGame": {
+    "answer": "VALVE",
+    "hint": "British term for the glass vacuum tube replaced by the transistor."
+  }
+}
